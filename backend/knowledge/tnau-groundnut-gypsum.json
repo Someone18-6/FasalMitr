@@ -1,0 +1,28 @@
+{
+ "id": "tnau-groundnut-gypsum",
+ "title": "Groundnut nutrient management: gypsum and pod formation (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/agriculture/crop_prot_crop_rainfed_nutrient%20mgmt.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "groundnut",
+ "aliases": [
+  "groundnut",
+  "peanut",
+  "moongfali",
+  "verusenaga"
+ ],
+ "region": "Tamil Nadu (rainfed groundnut)",
+ "text": {
+  "en": "TNAU advises testing the soil and applying fertilizers as per the recommendation. It says gypsum (calcium sulphate) encourages pod formation and better filling of the pods, is applied at about 40 to 45 days after sowing, and should be avoided in what the page calls 'calciferous' (lime-rich) soils. TNAU also recommends a nutrient spray at peak flowering and pod development. The quantities are on the TNAU page and from the local officer; they are deliberately not repeated here."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page after the corrections listed",
+  "corrections": [
+   "the page's own word 'calciferous' restored"
+  ]
+ }
+}

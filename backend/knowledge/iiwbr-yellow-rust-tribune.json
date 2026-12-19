@@ -1,0 +1,24 @@
+{
+ "id": "iiwbr-yellow-rust-tribune",
+ "title": "Watch out for yellow rust, scientists tell farmers (The Tribune, quoting the ICAR-IIWBR director)",
+ "publisher": "The Tribune, reporting statements by ICAR-IIWBR, Karnal (news report, not an ICAR publication)",
+ "url": "https://www.tribuneindia.com/news/archive/community/watch-out-for-yellow-rust-scientists-tell-farmers-350860",
+ "date": "15 January, year not shown on the page",
+ "crop": "wheat",
+ "symptom": [
+  "yellow",
+  "rust"
+ ],
+ "region": "Punjab / north-western plains",
+ "source_type": "news report",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "The ICAR-IIWBR director, quoted by The Tribune, said yellow rust forms yellow stripes on wheat leaves, reduces photosynthesis and shrinks the grain. He stressed that yellowing of leaves is not always stripe rust: if rubbing the leaves leaves a turmeric-like colour on your fingers or a white cloth, it is stripe rust. Farmers who see symptoms should contact an agriculture officer, a Krishi Vigyan Kendra or a wheat research institute for confirmation."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

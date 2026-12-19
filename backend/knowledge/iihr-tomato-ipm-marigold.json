@@ -1,0 +1,25 @@
+{
+ "id": "iihr-tomato-ipm-marigold",
+ "title": "Tomato IPM package: marigold trap crop and removal of bored fruits (ICAR-IIHR)",
+ "publisher": "ICAR-Indian Institute of Horticultural Research (IIHR), Bengaluru",
+ "url": "https://iihr.res.in/node/2145",
+ "date": "not stated on the page",
+ "crop": "tomato",
+ "aliases": [
+  "tomato",
+  "tamatar",
+  "thakkali"
+ ],
+ "region": "India (general tomato)",
+ "text": {
+  "en": "ICAR-IIHR describes a tomato IPM package aimed at fruit borer, leaf miner, mites and insect vectors. A nursery of tall African marigold is raised 15 to 20 days before the tomato nursery so that both crops flower together and fruit borer moths are drawn to the marigold flowers, where the larvae are destroyed. Bored fruits are collected and destroyed by hand three to four times after fruit set to keep fruit borer low."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

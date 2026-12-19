@@ -1,0 +1,24 @@
+{
+ "id": "tnau-orgfarm-paddy",
+ "title": "Organic farming: paddy diseases and nutrient deficiency (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_prac_agri_paddy_diseases.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "paddy",
+ "symptom": [
+  "nutrient",
+  "yellow"
+ ],
+ "region": "Tamil Nadu (general rice agronomy)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU's organic-farming page says nitrogen deficiency in rice shows as poor tillering and yellowing of leaves, while too much nitrogen makes plants highly susceptible to pest and disease attack. Zinc deficiency is more easily found in heavy clay, calcareous, highly alkaline soils and soils with improper drainage. It also describes tungro virus, which gives stunted plants with yellow to orange leaves."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

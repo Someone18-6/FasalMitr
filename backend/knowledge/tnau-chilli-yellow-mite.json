@@ -1,0 +1,27 @@
+{
+ "id": "tnau-chilli-yellow-mite",
+ "title": "Chilli yellow mite: symptoms (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/chilli/chilli_5.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "chilli",
+ "aliases": [
+  "chilli",
+  "mirchi",
+  "mirapa"
+ ],
+ "region": "Tamil Nadu (general chilli)",
+ "text": {
+  "en": "TNAU describes yellow mite damage on chilli as downward curling and crinkling of leaves, leaves with elongated stalks and stunted growth. The mites are very small; eggs are oval and white, young stages white and adults yellowish. TNAU advises encouraging the predatory mite Amblyseius ovalis. Note the contrast with thrips, where TNAU describes leaves curling upwards."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page after the corrections listed",
+  "corrections": [
+   "date corrected: the page shows no update date"
+  ]
+ }
+}

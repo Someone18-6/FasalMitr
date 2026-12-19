@@ -1,0 +1,25 @@
+{
+ "id": "tnau-chilli-thrips",
+ "title": "Chilli thrips: symptoms and non-chemical management (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/chilli/chilli_1.html",
+ "date": "not stated on the excerpt read (portal footer: copyright 2008-2024)",
+ "crop": "chilli",
+ "aliases": [
+  "chilli",
+  "mirchi",
+  "mirapa"
+ ],
+ "region": "Tamil Nadu (general chilli)",
+ "text": {
+  "en": "TNAU describes chilli thrips (Scirtothrips dorsalis) damage as leaves that crinkle and curl upwards, with elongated leaf stalks; buds turn brittle and drop, and an early attack stunts the plant and stops flowering and fruit set. The young insects are tiny, slender and straw-yellow. Non-chemical measures listed by TNAU: do not grow chilli and onion as a mixed crop because thrips attack both, do not grow chilli after sorghum, grow agathi (Sesbania grandiflora) as an intercrop for shade which holds down thrips, and sprinkle water over nursery seedlings to check thrips build-up."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

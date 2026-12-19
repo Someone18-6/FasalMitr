@@ -1,0 +1,25 @@
+{
+ "id": "tnau-paddy-nutrient-management",
+ "title": "Paddy expert system: nutrient management (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/expert_system/paddy/nutrientmanagement.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "paddy",
+ "symptom": [
+  "nutrient",
+  "yellow"
+ ],
+ "region": "Tamil Nadu (general rice agronomy)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU's paddy expert system says leaf yellowing in paddy indicates nitrogen deficiency, but the quantity of nitrogen to apply cannot be decided from how much yellowing is visible. It describes nitrogen deficiency as stunted, yellowish plants with older leaves yellowish green. For comparison, phosphorus deficiency is described as stunted plants with reduced tillering and older leaves turning brownish red or purple."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": [],
+  "note": "only the first 100,000 of the page's 122,876 characters were read"
+ }
+}

@@ -1,0 +1,179 @@
+# Oilseeds. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop groundnut
+category: oilseeds
+scientific: Arachis hypogaea
+names: en=groundnut,peanut; hi=मूंगफली; te=వేరుశనగ,వేరుసెనగ,పల్లీ; ta=நிலக்கடலை,வேர்க்கடலை; kn=ಕಡಲೆಕಾಯಿ,ಶೇಂಗಾ,ನೆಲಗಡಲೆ; ml=നിലക്കടല,കപ്പലണ്ടി
+roman: moongfali, mungfali, moongphali, verusenaga, verusanaga, pallilu, nilakadalai, verkadalai, kadlekai, kadalekayi, shenga, nilakkadala, kappalandi
+authority: ICAR-Directorate of Groundnut Research, Junagadh or your state agricultural university
+regions: Gujarat, Rajasthan, Andhra Pradesh, Tamil Nadu, Karnataka, Maharashtra and Telangana.
+climate: Warm crop needing about 25 to 30°C, good sunshine and well-spread rain. Dry weather is needed at maturity and harvest.
+soil: Loose, well-drained sandy loam and red loam soils so pegs can enter and pods can be lifted. Heavy, hard-setting clay gives poor pegging. Soil needs enough calcium.
+season: Kharif (June-July) is the main crop; rabi and summer crops (November to February sowing) are grown with irrigation in the south and in Gujarat.
+seed: Shell pods just before sowing and select bold, undamaged kernels. Treat seed with Trichoderma or a recommended fungicide and then Rhizobium culture.
+planting: Fine, loose seedbed; sow in lines, or on broad beds and furrows which improve drainage and pod yield. Do not disturb the soil once pegging starts.
+stages: Flowering starts at about 25 to 30 days. Flowers form pegs that grow down into the soil (pegging, about 40 to 50 days), then pods form and fill. Bunch types mature in 100 to 110 days and spreading types in 120 to 135 days.
+special: Pegging and pod development | After flowering the peg must reach loose, moist soil to form a pod. Earthing up lightly before pegging, keeping soil moist but not wet, and enough calcium in the pod zone (commonly supplied as gypsum at flowering, as advised from a soil test) help pods form and fill. Hoeing after pegs have entered the soil breaks them.
+water: Sensitive stages are flowering, pegging and pod development. A short dry period before flowering encourages a uniform flush of flowers. Stop irrigation as the crop matures; wet soil at maturity makes kernels sprout or rot.
+nutrient: Needs phosphorus, calcium and sulphur more than nitrogen (it fixes nitrogen). Calcium is taken up directly by the developing pods from the surrounding soil. Follow a soil test.
+deficiency: Calcium | Empty pods (pops), poorly filled or dark, shrivelled kernels although the plants look healthy. | Calcium supply in the pod zone at flowering to pegging, as advised locally.
+deficiency: Iron | Young leaves turn pale yellow to white with green veins, in calcareous or waterlogged soils. | Improve drainage; correction as advised locally.
+disorder: Poor pod formation | Many flowers but few pods. Causes: hard or dry soil at pegging, calcium shortage, too much nitrogen or irrigation giving leafy growth, very dense or shaded plants, high temperature, or peg damage from late hoeing. | Check soil hardness and moisture around pegs, pull a few plants to count pegs and pods, and get a soil test.
+weeds: Keep weed-free for the first 45 days with one or two hoeings and hand weeding, finishing before pegging begins.
+pest: Leaf miner | Brown blotches on leaflets, later leaflets folded and webbed; the crop looks burnt from a distance. | Light or pheromone traps, intercropping with pearl millet or cowpea, avoiding water stress.
+pest: Red hairy caterpillar and tobacco caterpillar | Leaves eaten, sometimes the whole field defoliated; hairy or smooth caterpillars moving in groups. | Light traps and bonfires after first rains, collecting egg masses and young caterpillars, a trench around the field.
+pest: White grub | Plants wilt in patches with roots and pods eaten; C-shaped white grubs in soil. | Deep summer ploughing, collecting beetles at first rains, treated seed.
+pest: Thrips, jassids and aphids | Leaves with white streaks, yellow V at leaf tips or curling; these also spread bud necrosis. | Intercropping, timely sowing and avoiding moisture stress.
+disease: Tikka (early and late leaf spot) | Round brown to black spots, with a yellow halo in early leaf spot; leaves fall before maturity. | Tolerant varieties, rotation, removing crop debris.
+disease: Rust | Small orange-red powdery pustules under the leaves; leaves dry but stay attached. | Tolerant varieties, avoid late sowing.
+disease: Stem rot and collar rot | White fungal threads and mustard-seed-like bodies at the stem base (stem rot), or blackened collar and seedling death (collar rot). | Seed treatment with Trichoderma, deep ploughing to bury debris, avoid injury and excess moisture.
+disease: Bud necrosis | Young leaves show ring spots, the growing bud dies and plants are stunted and bushy; spread by thrips. | Tolerant varieties, timely sowing, closer spacing, border crops.
+ipm: Deep summer ploughing, treated seed, timely sowing, intercrops (pearl millet, pigeon pea, cowpea), traps for monitoring, protecting natural enemies and removing virus-affected plants.
+weather: Dry spells at pegging and pod filling, heavy rain or waterlogging, and rain at harvest. Drought late in the season also raises the risk of aflatoxin.
+harvest: The crop is ready when leaves yellow and older leaves shed and, in most pods, the inside of the shell has turned dark and the kernels are full with their true skin colour. Pull a few plants to check before harvesting. Harvesting early gives shrivelled kernels; late harvest leaves pods in the ground.
+postharvest: Dry pods on the plants in small heaps or windrows with pods facing up, then strip and dry pods until kernels rattle. Damp pods develop mould and aflatoxin, a poison: store only dry, clean pods in dry, ventilated stores.
+lowyield: Hard or dry soil at pegging, calcium shortage, poor plant stand from bad seed, leaf spots and rust defoliation, weeds, and moisture stress at pod filling.
+sustainable: Broad-bed and furrow planting, intercropping with pigeon pea or millets, mulching, and rotation with cereals.
+
+@crop mustard
+category: oilseeds
+scientific: Brassica juncea, Brassica rapa
+names: en=mustard,rapeseed,sarson,toria,rapeseed-mustard; hi=सरसों,राई$,तोरिया; te=ఆవాలు,ఆవ పంట; ta=கடுகு; kn=ಸಾಸಿವೆ; ml=കടുക്
+roman: sarson, sarso, sarsoon, raya$, aavalu, kadugu, sasive
+authority: ICAR-Directorate of Rapeseed-Mustard Research, Bharatpur or your state agricultural university
+regions: Rajasthan, Haryana, Madhya Pradesh, Uttar Pradesh, West Bengal, Gujarat and Assam.
+climate: Cool, dry rabi weather with clear days. Frost at flowering and pod formation, and fog or cloud, cause damage and disease.
+soil: Light to medium loams; tolerates moderate salinity; sensitive to waterlogging.
+season: Rabi: sown from late September to the end of October. Timely sowing escapes most aphid damage.
+seed: Recommended variety or hybrid; treated seed.
+planting: Line sowing at shallow depth on a fine, moist seedbed; thin at 2 to 3 weeks to give plants space.
+stages: Rosette, branching, flowering, pod (siliqua) formation and seed filling; matures in about 110 to 150 days.
+water: One irrigation before flowering and one at pod formation are usually enough.
+nutrient: Responds strongly to sulphur (needed for oil), along with nitrogen and phosphorus as per soil test; boron helps in some soils.
+weeds: One weeding and thinning at 3 to 4 weeks. Orobanche (broomrape) is a root parasite in some areas: pull it before it seeds and rotate crops.
+pest: Mustard aphid | Dense grey-green colonies on flower stalks and pods from January; plants become weak and pods do not fill. | Timely sowing, breaking off the first infested twigs, protecting ladybirds and other natural enemies, need-based action.
+pest: Painted bug | Black and orange bugs suck young seedlings, which wilt and dry. | Early irrigation and clean field at sowing.
+pest: Sawfly | Dark larvae eat holes in seedling leaves. | Hand collection in the morning.
+disease: White rust | White raised blisters under leaves; swollen, twisted flower heads (stag head). | Timely sowing, treated seed, avoid excess irrigation.
+disease: Alternaria blight | Dark spots with rings on leaves and pods; seeds shrivel. | Clean seed, timely sowing, removing debris.
+disease: Sclerotinia stem rot | Bleached white patches on the stem with cottony growth; plants wilt and break. | Rotation with cereals, wider spacing, avoid irrigation at full flowering in prone fields.
+ipm: Timely sowing, treated seed, balanced fertilizer with sulphur, rotation, and watching for aphids from flowering.
+weather: Frost, fog and cloudy humid weather, and hail at maturity.
+harvest: Harvest when three-quarters of the pods turn yellow and seeds are firm; cut in the morning to avoid shattering.
+postharvest: Dry seed well before storage and keep it dry to preserve oil quality.
+lowyield: Late sowing, aphids, lack of sulphur, dense stand and frost.
+sustainable: Fits limited-water rabi rotations; bee-keeping alongside improves seed set and gives honey.
+
+@crop soybean
+category: oilseeds
+scientific: Glycine max
+names: en=soybean,soyabean,soya,soy; hi=सोयाबीन; te=సోయాబీన్,సోయా; ta=சோயா; kn=ಸೋಯಾ; ml=സോയ
+roman: soyabin
+authority: ICAR-Indian Institute of Soybean Research, Indore or your state agricultural university
+regions: Madhya Pradesh, Maharashtra and Rajasthan mainly; also Karnataka and Telangana.
+climate: Warm, moist monsoon crop. Dry spells at flowering and pod filling, or continuous rain at maturity, reduce yield.
+soil: Well-drained black soils and loams. Waterlogging harms the crop.
+season: Kharif: sow after the monsoon has set in and the soil is moist to a good depth, usually mid June to early July.
+seed: Seed loses germination quickly: test germination before sowing. Treat with fungicide or Trichoderma, then Rhizobium and PSB cultures.
+planting: Sow in lines on broad beds and furrows or ridges so excess rain drains and moisture is conserved. Sow shallow.
+stages: Flowers in about 35 to 45 days; most varieties mature in 90 to 110 days.
+water: Rainfed. If a dry spell comes at flowering or pod filling, one protective irrigation saves the crop.
+nutrient: Phosphorus, potassium and sulphur as per soil test; nitrogen need is small when nodules are active. Zinc is often needed.
+weeds: The first 45 days are critical: one or two hoeings and a hand weeding.
+pest: Stem fly | Tunnelled, reddish pith inside the stem; young plants may dry. | Treated seed, timely sowing.
+pest: Girdle beetle | Two rings cut around the stem or branch; the part above wilts and dries. | Remove and destroy wilted parts early, avoid dense sowing and excess nitrogen.
+pest: Leaf-eating caterpillars | Leaves skeletonised or eaten; looping green caterpillars or tobacco caterpillars in groups. | Collect egg masses and clustered larvae, pheromone traps, bird perches.
+pest: Whitefly | Small white flies; spread yellow mosaic. | Resistant varieties, sticky traps.
+disease: Yellow mosaic | Bright yellow patches on leaves, fewer pods. | Resistant varieties, early removal of affected plants.
+disease: Rust | Reddish-brown pustules under leaves and early leaf fall in humid areas. | Tolerant varieties, timely sowing.
+disease: Charcoal rot and collar rot | Plants dry in patches in hot dry spells or wilt with white fungal growth at the base in wet weather. | Seed treatment, drainage, rotation.
+ipm: Fresh treated seed, broad-bed sowing, right plant population, traps for monitoring, removing girdled or virus-affected plants and rotation with cereals.
+weather: Late monsoon onset, long dry spells, waterlogging and rain at harvest.
+harvest: Harvest when leaves have yellowed and fallen and pods are brown and dry; pods shatter if harvest is delayed.
+postharvest: Thresh gently, dry seed well and store dry; seed for sowing needs extra care because it is easily damaged.
+lowyield: Poor germination, wrong sowing time, waterlogging, weeds, girdle beetle and yellow mosaic.
+sustainable: Broad-bed and furrow system, intercropping with pigeon pea or maize, and rotation.
+
+@crop sunflower
+category: oilseeds
+scientific: Helianthus annuus
+names: en=sunflower; hi=सूरजमुखी; te=పొద్దుతిరుగుడు,ప్రొద్దుతిరుగుడు; ta=சூரியகாந்தி; kn=ಸೂರ್ಯಕಾಂತಿ; ml=സൂര്യകാന്തി
+roman: surajmukhi, poddutirugudu, suryakanthi, sooryakanthi, suryakanti
+authority: ICAR-Indian Institute of Oilseeds Research, Hyderabad or your state agricultural university
+regions: Karnataka, Maharashtra, Andhra Pradesh, Telangana, Odisha, Bihar and Punjab.
+climate: Not sensitive to day length, so it can be grown in any season; prefers dry, sunny weather at flowering and seed filling.
+soil: Deep, well-drained loams and black soils with near-neutral reaction.
+season: Kharif (June-July), rabi (September-November) and spring or summer (January-February).
+seed: Fresh hybrid seed each season; treated seed.
+planting: Dibble seed in rows on ridges; thin to one healthy plant per hill at 2 weeks.
+stages: Vegetative, bud (star) stage, flowering and seed filling; matures in 85 to 110 days.
+water: Sensitive stages are bud formation, flowering and seed filling. Avoid stress then.
+nutrient: Nitrogen, phosphorus and potassium as per soil test; sulphur and boron are important for seed setting.
+disorder: Poor seed setting (empty seeds) | Heads have many empty or chaffy seeds, mostly at the centre. Causes: too few bees at flowering, rain or heat at flowering, boron shortage or crowding. | Keep bee colonies nearby, avoid sprays during flowering hours, gentle hand pollination with a soft cloth in the morning helps on small plots.
+weeds: Weed and hoe at 3 and 6 weeks, with earthing-up at the second hoeing.
+pest: Head borer (Helicoverpa) | Caterpillars feed on the developing seeds in the head. | Pheromone traps, NPV or neem-based options, hand-picking.
+pest: Jassids and whitefly | Leaves yellow at the edges and curl. | Usually tolerated; treated seed.
+pest: Birds (parakeets) | Seeds eaten from maturing heads. | Bird scaring, reflective ribbons, sowing a whole area together.
+disease: Alternaria leaf spot | Dark brown spots with rings on leaves and stems in rainy weather. | Clean seed, rotation.
+disease: Necrosis disease | Leaf edges and the growing tip turn black and die, plants stunted; spread by thrips. | Border rows of sorghum, removing parthenium weed, treated seed.
+disease: Downy mildew and powdery mildew | Stunted plants with pale leaves and white growth below; or white powder on leaves late in the crop. | Resistant hybrids and treated seed.
+ipm: Fresh treated hybrid seed, rotation, border crops, traps for monitoring and protecting bees.
+weather: Rain at flowering, and strong wind that lodges heavy heads.
+harvest: Harvest when the back of the head turns lemon yellow to brown and seeds are hard.
+postharvest: Dry heads, thresh and dry seed well before storage.
+lowyield: Poor seed set, thin stand, bird damage and necrosis disease.
+sustainable: Works well with bee-keeping and in rotation after rice or pulses.
+
+@crop sesame
+category: oilseeds
+scientific: Sesamum indicum
+names: en=sesame,sesamum,gingelly,til; hi=तिल$; te=నువ్వులు,నువ్వుల; ta=எள்$,எள்ளு; kn=ಎಳ್ಳು; ml=എള്ള്
+roman: til$, nuvvulu, ellu$
+authority: ICAR-Indian Institute of Oilseeds Research, Hyderabad or your state agricultural university
+regions: West Bengal, Madhya Pradesh, Rajasthan, Uttar Pradesh, Gujarat, Tamil Nadu, Andhra Pradesh and Telangana.
+climate: Warm crop tolerant of drought but very sensitive to waterlogging and to heavy rain.
+soil: Light, well-drained sandy loams and loams.
+season: Kharif (June-July) in most states; rabi and summer crops in the south and east.
+seed: Recommended variety; treated seed. Mix the tiny seed with sand for even sowing.
+planting: Shallow line sowing on a fine seedbed; thin plants at 2 and 3 weeks.
+stages: Flowers in 30 to 40 days and matures in 80 to 100 days.
+water: Usually rainfed; irrigate summer crops at flowering and capsule formation. Never allow standing water.
+nutrient: Moderate nitrogen and phosphorus with sulphur as per soil test.
+weeds: Slow early growth: weed at 2 and 4 weeks.
+pest: Leaf webber and capsule borer | Top leaves webbed together, flowers and capsules bored. | Remove webbed shoots early, light traps.
+pest: Gall fly | Flower buds become swollen galls and do not form capsules. | Clip and destroy galls, timely sowing.
+disease: Phyllody | Flowers turn into green leafy structures and the plant top looks bushy; spread by leafhoppers. | Remove affected plants, timely sowing, intercropping.
+disease: Root and stem rot | Plants blacken at the base and dry suddenly. | Seed treatment and rotation, drainage.
+ipm: Timely sowing, treated seed, removing phyllody plants and webbed shoots, intercropping with pulses.
+weather: Heavy rain and waterlogging; rain at maturity.
+harvest: Harvest when lower capsules turn yellow and leaves start to drop, before capsules open, then stack bundles upright to dry and shake out seed.
+postharvest: Dry seed well; store dry and cool.
+lowyield: Broadcasting without thinning, waterlogging, phyllody and shattering at a late harvest.
+sustainable: A low-input crop suited to marginal land and intercropping.
+
+@crop safflower
+category: oilseeds
+scientific: Carthamus tinctorius
+names: en=safflower,kusum,kardi; hi=कुसुम,करडी; te=కుసుమ; ta=குசும்பா; kn=ಕುಸುಬೆ
+roman: kardai, kusube, kusuma
+authority: ICAR-Indian Institute of Oilseeds Research, Hyderabad or your state agricultural university
+regions: Maharashtra and Karnataka mainly; a little in Telangana and Andhra Pradesh.
+climate: Rabi crop of dry areas; deep roots make it drought-hardy. Rain and humidity at flowering cause disease.
+soil: Deep black soils that store monsoon moisture; sensitive to waterlogging.
+season: Rabi: sown from late September to mid October on stored soil moisture.
+seed: Recommended variety or hybrid; treated seed.
+planting: Line sowing into moisture; thin early.
+stages: Rosette stage for about a month, then stem elongation, branching, flowering and seed filling; matures in 120 to 150 days.
+water: Mostly unirrigated; one irrigation at branching or flowering increases yield where available.
+nutrient: Modest nitrogen and phosphorus by soil test.
+weeds: One or two hoeings in the first 5 weeks.
+pest: Safflower aphid | Black aphids crowd on shoots and leaves; plants dry. The main pest. | Early sowing escapes heavy attack; protect natural enemies.
+pest: Capsule borer | Bored flower heads. | Monitoring at bud stage.
+disease: Wilt | Plants yellow from one side and dry. | Resistant varieties, rotation.
+disease: Alternaria leaf spot | Brown spots with rings in humid weather. | Clean seed, avoid late sowing.
+ipm: Early sowing, treated seed, tolerant varieties and rotation.
+weather: Rain at flowering and frost.
+harvest: Harvest in the early morning when leaves and heads are dry and brown; spines are softer then.
+postharvest: Dry seed well before storage.
+lowyield: Late sowing with aphid attack, wilt and poor stand.
+sustainable: Uses stored moisture without irrigation; good in rotation with sorghum and chickpea.

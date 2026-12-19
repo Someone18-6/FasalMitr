@@ -1,0 +1,23 @@
+{
+ "id": "tnau-tomato-early-blight",
+ "title": "Tomato early blight: field diagnostic symptoms (TNAU Agritech, updated Jun 2023)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_2.html",
+ "date": "page states: updated Jun 2023",
+ "crop": "tomato",
+ "symptom": [
+  "spots"
+ ],
+ "region": "Tamil Nadu (general tomato)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU's field diagnostic symptoms for tomato early blight are brown spots with concentric rings in a bull's-eye pattern with a yellow margin on the leaves, and fruit infected through the calyx or stem attachment with brown concentric rings on the fruit."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

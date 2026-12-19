@@ -1,0 +1,90 @@
+{
+ "generated": "2026-12-11 13:47:24",
+ "api": "http://127.0.0.1:8081",
+ "clips": [
+  {
+   "file": "welcome-en.wav",
+   "language": "en",
+   "text": "Namaste! How can I help you? Share any problems or questions about your crop with me.",
+   "seconds": 8.14,
+   "generated_ms": 4183
+  },
+  {
+   "file": "welcome-hi.wav",
+   "language": "hi",
+   "text": "नमस्कार! मैं आपकी क्या सहायता कर सकता हूँ? अपनी फसल से जुड़ी समस्याएँ या सवाल मुझे बताइए।",
+   "seconds": 10.08,
+   "generated_ms": 1519
+  },
+  {
+   "file": "welcome-te.wav",
+   "language": "te",
+   "text": "నమస్కారం! మీకు ఏ విధంగా సహాయపడగలను? మీ పంటకు సంబంధించిన సమస్యలు లేదా సందేహాలను నాతో పంచుకోండి.",
+   "seconds": 9.72,
+   "generated_ms": 1269
+  },
+  {
+   "file": "welcome-ta.wav",
+   "language": "ta",
+   "text": "வணக்கம்! உங்களுக்கு நான் எப்படி உதவலாம்? உங்கள் பயிர் தொடர்பான பிரச்சனைகள் அல்லது சந்தேகங்களை என்னிடம் பகிருங்கள்.",
+   "seconds": 9.38,
+   "generated_ms": 1515
+  },
+  {
+   "file": "welcome-kn.wav",
+   "language": "kn",
+   "text": "ನಮಸ್ಕಾರ! ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ? ನಿಮ್ಮ ಬೆಳೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಮಸ್ಯೆಗಳು ಅಥವಾ ಸಂದೇಹಗಳನ್ನು ನನ್ನೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.",
+   "seconds": 10.08,
+   "generated_ms": 1900
+  },
+  {
+   "file": "welcome-ml.wav",
+   "language": "ml",
+   "text": "നമസ്കാരം! ഞാൻ നിങ്ങളെ എങ്ങനെ സഹായിക്കട്ടെ? നിങ്ങളുടെ വിളയുമായി ബന്ധപ്പെട്ട പ്രശ്നങ്ങളോ സംശയങ്ങളോ എന്നോട് പങ്കുവെക്കൂ.",
+   "seconds": 9.41,
+   "generated_ms": 1265
+  },
+  {
+   "file": "closing-en.wav",
+   "language": "en",
+   "text": "Annadaatha Sukhi Bhava",
+   "seconds": 2.63,
+   "generated_ms": 30
+  },
+  {
+   "file": "closing-hi.wav",
+   "language": "hi",
+   "text": "अन्नदाता सुखी भव",
+   "seconds": 2.89,
+   "generated_ms": 18
+  },
+  {
+   "file": "closing-te.wav",
+   "language": "te",
+   "text": "అన్నదాతా సుఖీ భవ",
+   "seconds": 1.98,
+   "generated_ms": 20
+  },
+  {
+   "file": "closing-ta.wav",
+   "language": "ta",
+   "text": "அன்னதாதா சுகீ பவ",
+   "seconds": 1.98,
+   "generated_ms": 20
+  },
+  {
+   "file": "closing-kn.wav",
+   "language": "kn",
+   "text": "ಅನ್ನದಾತಾ ಸುಖೀ ಭವ",
+   "seconds": 2.89,
+   "generated_ms": 21
+  },
+  {
+   "file": "closing-ml.wav",
+   "language": "ml",
+   "text": "അന്നദാതാ സുഖീ ഭവ",
+   "seconds": 2.56,
+   "generated_ms": 27
+  }
+ ]
+}

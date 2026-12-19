@@ -1,0 +1,242 @@
+# Cereals and millets. General reference text written for Annadaatha; NOT source-verified. No doses, no product names (enforced by tests). Format: see FORMAT.md
+
+@crop paddy
+category: cereals
+scientific: Oryza sativa
+names: en=rice,paddy; hi=धान,चावल; te=వరి; ta=நெல்; kn=ಭತ್ತ; ml=നെല്ല്
+roman: dhan$, dhaan, chawal, vari$, vari panta, nel$, nellu, bhatta, bhattha, nelkrishi, nel payir, dhanyam
+authority: ICAR-IIRR Hyderabad, ICAR-NRRI Cuttack or your state agricultural university
+regions: Grown in almost every state. The biggest areas are the eastern and southern states: West Bengal, Uttar Pradesh, Punjab, Odisha, Andhra Pradesh, Telangana, Tamil Nadu, Chhattisgarh, Bihar and Assam, mainly in river deltas, valleys and irrigated plains.
+climate: A warm, humid crop that grows best between about 21 and 37°C with plenty of sunshine and assured water. Cold nights below about 15°C or heat above about 35°C at flowering cause empty (sterile) grains.
+soil: Clay and clay-loam soils that hold water are best. Rice tolerates slightly acidic to mildly alkaline soil. Very sandy soils suit it only where water is assured.
+season: Kharif is the main season: sow with the monsoon in June-July and harvest in October-November. A rabi or summer crop (planted November to February) is grown where irrigation exists, mainly in the south and east. Local names differ, for example kuruvai, samba and navarai in Tamil Nadu and aus, aman and boro in the east.
+seed: Use certified seed of a variety recommended for your district and season length. Remove chaffy seed by floating it in salt water and keeping only the seed that sinks, then wash. Treat seed with a recommended fungicide or a bio-agent such as Trichoderma or Pseudomonas as advised locally.
+special: Nursery management | Raise seedlings on a levelled, well-drained wet bed with thin sowing so seedlings are sturdy. Keep only a film of water in the first days, weed the bed, and watch for yellowing (often iron or zinc shortage in upland nurseries). Seedlings are ready at about 3 to 4 weeks; old seedlings tiller poorly.
+planting: Puddle and level the field so water stands evenly. Transplant 2 to 3 seedlings per hill, shallow (about 2 to 3 cm deep), in rows. Deep planting delays tillering. Leave narrow alleyways for air movement and easy inspection.
+special: Direct seeding (DSR) | Rice can be sown directly, either dry with a seed drill or wet with sprouted seed on puddled soil. It saves labour and water and matures a little earlier, but weeds are the main risk, so the field must be very level and weeds controlled early.
+stages: Seedling, tillering, panicle initiation, booting, flowering, grain filling (milk and dough) and maturity. Short-duration varieties take roughly 100 to 120 days, medium 120 to 140 and long-duration 140 to 160 days.
+water: After seedlings establish keep shallow water (2 to 5 cm). The stages where water shortage hurts most are tillering, panicle initiation and flowering. Alternate wetting and drying (irrigating again a day or two after the standing water disappears) saves water without losing yield in most soils. Drain the field about 10 to 15 days before harvest.
+nutrient: Decide fertilizer from a soil test. Nitrogen works best split into several applications (at planting, active tillering and panicle initiation) instead of all at once. Green manure crops (dhaincha, sunn hemp), farmyard manure and returning straw improve soil health. Zinc shortage is common in flooded soils.
+deficiency: Nitrogen | Older leaves turn uniformly pale yellow-green starting from the tip, plants are short with few tillers, the whole field looks pale. | Usually corrected by a timely split nitrogen application; confirm the amount locally.
+deficiency: Zinc (khaira) | Two to four weeks after transplanting, rusty brown spots on lower leaves, pale base of the midrib on younger leaves, stunted plants in uneven patches. More common in alkaline, continuously flooded or newly levelled soils. | Draining the field for a few days helps; zinc application as advised from a soil test.
+deficiency: Iron | The youngest leaves turn yellow to almost white between the veins while older leaves stay green. Common in upland nurseries, direct-seeded rice and alkaline or sandy soils. | Keeping the soil moist or flooded usually improves it.
+deficiency: Potassium | Tips and edges of older leaves turn yellowish brown and dry, stems are weak and the crop lodges, grains fill poorly. | Balanced fertilizer and returning straw to the soil.
+weeds: Barnyard grass, sedges and broad-leaved weeds compete most in the first 30 to 40 days. Hand weed twice or run a cono or rotary weeder between rows, and keep a shallow water layer to suppress weeds. In direct-seeded rice use a stale seedbed and early weeding.
+pest: Stem borer | Central shoot dries and pulls out easily (dead heart) in the vegetative stage; white empty ear heads at flowering. | Clip seedling tips before transplanting to remove egg masses, use pheromone or light traps, avoid excess nitrogen, conserve natural enemies.
+pest: Brown planthopper | Round patches of plants dry and look burnt (hopper burn); many small brown insects at the base of the plants near the water. | Drain the field for 3 to 4 days, leave alleyways, avoid excess nitrogen and unnecessary early insecticide sprays that kill natural enemies.
+pest: Leaf folder | Leaves folded lengthwise with white scraped streaks; a small caterpillar inside the fold. | Usually tolerated early in the crop; avoid excess nitrogen and shade, remove grassy weeds from bunds.
+pest: Gall midge | The shoot turns into a hollow silvery tube like an onion leaf (silver shoot) and bears no ear. | Resistant varieties, early planting in endemic areas, removing alternate grass hosts.
+pest: Ear head (gundhi) bug | Bugs with a bad smell suck the milky grains; grains become chaffy or spotted. | Keep bunds weed-free, avoid staggered planting in an area, monitor from flowering.
+disease: Blast | Spindle-shaped spots with grey centre and brown edge on leaves; rotting of the neck so the ear breaks or stays empty. Favoured by cloudy, cool nights with dew and excess nitrogen. | Resistant varieties, treated seed, balanced nitrogen, avoid very late planting.
+disease: Bacterial leaf blight | Yellow to straw-coloured drying from the leaf tip and edges with a wavy margin; young plants may wilt (kresek). Spreads after storms and with flood water and excess nitrogen. | Resistant varieties, balanced nitrogen, do not clip leaf tips in infected nurseries, avoid field-to-field water flow.
+disease: Sheath blight | Oval greenish-grey patches on the leaf sheath near the water line that join like snake skin; worse in dense, heavily fertilized crops. | Wider spacing, balanced nitrogen, remove weed hosts, deep summer ploughing.
+disease: Brown spot | Many oval brown spots like sesame seeds on leaves and grains; typical of poor, nutrient-deficient soils and drought-stressed crops. | Healthy seed and correcting soil nutrition, especially potassium.
+disease: False smut | Individual grains turn into yellow-orange, later greenish-black velvety balls. Favoured by rain and high humidity at flowering. | Avoid excess nitrogen; use clean seed; consult locally before any spray at booting.
+ipm: Use a locally recommended resistant variety and treated seed; keep nitrogen balanced (excess nitrogen invites planthoppers, blast and blight); leave alleyways; keep bunds clean; watch the crop weekly; use light and pheromone traps to monitor; protect spiders, dragonflies and other natural enemies by avoiding unnecessary sprays; spray only when a pest crosses the threshold advised by the local extension officer.
+weather: Floods and long submergence (submergence-tolerant varieties exist), dry spells at flowering, cold nights or heat at flowering causing empty grains, lodging from wind and late rain, and cyclones near harvest. Stagger risk by choosing duration to fit the local rain pattern.
+harvest: Harvest when about four-fifths of the grains on the ear are straw-coloured and hard, roughly 30 to 35 days after flowering. Harvesting late causes shattering and broken grain; harvesting early gives chalky, immature grain.
+postharvest: Thresh soon after cutting and dry the grain gradually to a safe moisture for storage (grain should be hard and not dent under the teeth). Store clean, dry grain in clean bags on wooden platforms away from walls, and protect from storage insects, moisture and rodents.
+lowyield: Old seedlings or poor plant stand, deep planting, weeds in the first month, all nitrogen given at once or too much of it, zinc deficiency, water stress at flowering, unchecked pests and diseases, late planting and lodging.
+sustainable: System of Rice Intensification (young single seedlings, wide spacing, intermittent water), alternate wetting and drying, green manuring, returning straw instead of burning it, laser levelling, short-duration varieties and direct seeding where weeds can be managed.
+
+@crop wheat
+category: cereals
+scientific: Triticum aestivum
+names: en=wheat; hi=गेहूं, गेहु; te=గోధుమ; ta=கோதுமை; kn=ಗೋಧಿ; ml=ഗോതമ്പ്
+roman: gehun, gehu$, gehoon, godhuma, godhumai, kothumai, godhi$, gothambu, kanak$
+authority: ICAR-IIWBR Karnal or your state agricultural university
+regions: The Indo-Gangetic plains (Punjab, Haryana, Uttar Pradesh, Bihar), Madhya Pradesh, Rajasthan, Gujarat and Maharashtra; a little in the hills and in northern Karnataka.
+climate: A cool-season crop. It needs cool weather during tillering and mild, dry, sunny weather while the grain fills. A sudden rise in temperature in February-March (terminal heat) shrivels the grain.
+soil: Well-drained loam and clay-loam soils with near-neutral reaction are best. It does not tolerate waterlogging.
+season: Rabi crop. Timely sowing is in the first three weeks of November in the northern plains; late sowing up to December reduces yield. Harvest is in March-April.
+seed: Certified seed of a variety recommended for your zone and for timely or late sowing. Seed treatment against seed-borne diseases such as loose smut as advised locally.
+planting: Fine but firm seedbed; sow in lines with a seed drill at shallow depth (about 4 to 5 cm). Zero-tillage sowing directly into rice stubble with a suitable drill saves time, water and cost.
+stages: Crown root initiation (about 3 weeks after sowing), tillering, jointing, booting, heading and flowering, milk, dough and maturity. Most varieties take 120 to 150 days.
+water: The most important irrigation is at crown root initiation, about 20 to 25 days after sowing. Other sensitive stages are tillering, jointing, flowering and milk. A light irrigation during grain filling helps against heat. Avoid irrigating on windy days late in the season to prevent lodging.
+nutrient: Fertilizer from a soil test; give part of the nitrogen at sowing and the rest with the first and second irrigations. Fields after rice often respond to zinc and sometimes sulphur or manganese.
+deficiency: Nitrogen | Older leaves pale yellow from the tip, thin crop with few tillers. | Timely split nitrogen with irrigation.
+deficiency: Manganese | Greyish to pinkish-brown specks and streaks between veins on middle leaves, common on sandy soils after rice. | Correct after local diagnosis.
+deficiency: Zinc | Pale yellow band beside the midrib of younger leaves, stunted patches. | Soil-test-based zinc.
+weeds: Phalaris minor (gulli danda), wild oats and broad-leaved weeds such as bathua. The first 30 to 40 days are critical. Timely sowing, line sowing, crop rotation and one or two weedings reduce pressure; rotate control methods because Phalaris has developed herbicide resistance in places.
+pest: Aphids | Colonies of small green insects on ears and upper leaves in late winter; sticky honeydew. | Usually kept down by ladybird beetles; act only if colonies are heavy on most ears.
+pest: Termites | Patches of wilting, drying plants that pull out easily with roots eaten. More in light, dry soils. | Well-decomposed manure only, timely irrigation, seed treatment as advised locally.
+pest: Pink stem borer | Dead hearts in young plants, especially wheat sown after rice. | Managing rice stubble and timely sowing.
+disease: Yellow (stripe) rust | Yellow powdery stripes along the leaf veins; yellow powder rubs off on fingers. Starts in patches in cool, humid weather in the north and the foothills. | Resistant varieties; report early patches to the agriculture officer at once because it spreads by wind.
+disease: Brown (leaf) rust | Scattered round orange-brown powdery pustules on leaves. | Resistant varieties, timely sowing.
+disease: Loose smut | Ears emerge as black powdery masses with no grain. | Seed-borne: use certified or treated seed; remove smutted ears carefully in seed plots.
+disease: Karnal bunt | Part of the grain turns into black powder with a fishy smell. | Clean seed, avoid excess irrigation at flowering in prone areas.
+disease: Powdery mildew | White powdery growth on leaves and sheaths in cool, humid, shaded crops. | Avoid over-dense, over-fertilized stands.
+ipm: Resistant varieties suited to the zone, clean or treated seed, timely sowing, balanced nitrogen, watching for the first rust patches from January, and keeping field borders weed-free.
+weather: Terminal heat at grain filling, frost in January, hail and rain with wind at maturity (lodging, grain discolouration), and fog-related disease. Timely sowing and a light irrigation during hot spells reduce heat damage.
+harvest: Harvest when the plants and ears are golden yellow and dry and the grain is hard. Do not delay, because over-ripe ears shatter and are at risk from summer rain.
+postharvest: Dry the grain in the sun until it is hard and cracks under the teeth, cool it, and store in clean, dry bins or bags away from moisture. Check stored grain regularly for insects.
+lowyield: Late sowing, missing the crown-root irrigation, weeds (especially Phalaris), unbalanced fertilizer, rust on susceptible varieties, heat at grain filling and lodging.
+sustainable: Zero tillage and happy-seeder sowing into rice residue instead of burning, laser levelling, heat-tolerant and rust-resistant varieties, crop rotation with pulses or oilseeds.
+
+@crop maize
+category: cereals
+scientific: Zea mays
+names: en=maize,corn; hi=मक्का,मकई,भुट्टा; te=మొక్కజొన్న; ta=மக்காச்சோளம்; kn=ಮೆಕ್ಕೆಜೋಳ,ಮುಸುಕಿನ ಜೋಳ; ml=ചോളം
+roman: makka, makai, bhutta, mokkajonna, makkacholam, mekkejola, musukina jola
+authority: ICAR-IIMR Ludhiana or your state agricultural university
+regions: Karnataka, Madhya Pradesh, Maharashtra, Bihar, Telangana, Andhra Pradesh, Tamil Nadu, Rajasthan and Uttar Pradesh; also the hills.
+climate: Warm-season crop growing best around 21 to 30°C. It is sensitive to frost and to waterlogging, and very hot dry weather at tasselling harms pollination.
+soil: Deep, fertile, well-drained loams. Standing water even for a day or two damages young plants.
+season: Kharif (June-July sowing) is the main season; rabi maize (October-November) is important in Bihar, Andhra Pradesh, Telangana and Tamil Nadu; spring maize is grown in the north.
+seed: Hybrid seed must be bought fresh each season from a reliable source. Seed is usually sold treated; otherwise treat as advised locally.
+planting: Sow on ridges or raised beds in kharif so water drains away. Keep recommended row and plant spacing so each plant has room; thin extra plants early.
+stages: Emergence, knee-high, tasselling, silking, grain filling (milk, dough, dent) and maturity. Most hybrids take 90 to 120 days in kharif and longer in rabi.
+water: The most sensitive stages are tasselling, silking and early grain filling; stress then causes poor seed set. Drain excess water quickly in kharif.
+nutrient: Maize is a heavy feeder. Apply fertilizer from a soil test with nitrogen in splits (at sowing, knee-high and tasselling). Zinc shortage is common.
+deficiency: Nitrogen | Yellowing in a V shape from the tip along the midrib of older leaves. | Timely split nitrogen.
+deficiency: Zinc | Broad pale yellow to white bands on both sides of the midrib of young leaves (white bud), short plants. | Soil-test-based zinc.
+deficiency: Phosphorus | Purple colour on leaves and stems of young plants, slow growth, especially in cold wet soil. | Usually eases as soil warms; apply phosphorus at sowing as advised.
+weeds: The first 30 to 45 days are critical. Two hoeings or weedings, with earthing-up at knee-high stage, control most weeds and support the plants.
+pest: Fall armyworm | Ragged holes and windows in whorl leaves, wet sawdust-like droppings in the whorl; caterpillar has an inverted Y on the head. | Scout twice a week from emergence, pick and crush egg masses, use pheromone traps, intercrop with pulses, apply sand or soil into the whorl as locally advised and follow official advisories for any spray.
+pest: Stem borer | Rows of pin holes on young leaves, dead heart, tunnels in the stem. | Remove and destroy stubble, timely sowing, release of egg parasitoids where available.
+pest: Shoot fly | Dead hearts in very young seedlings, mostly in spring and late-sown crops. | Timely sowing and treated seed.
+disease: Turcicum leaf blight | Long cigar-shaped grey-green to tan lesions on leaves, worse in cool humid weather. | Resistant hybrids, crop rotation, residue management.
+disease: Downy mildew | Pale striped leaves with white downy growth on the underside in the morning, stunted plants, malformed tassels. | Resistant hybrids, treated seed, remove affected plants early.
+disease: Stalk rots | Plants wilt and lodge near maturity with rotten, discoloured lower stalk. | Avoid water stress after flowering, balanced potassium, good drainage, do not over-crowd.
+ipm: Fresh hybrid seed, timely sowing over a whole village in a short window, intercropping with legumes, weekly whorl inspection in the first 6 weeks, pheromone traps, conserving natural enemies and removing crop residue after harvest.
+weather: Waterlogging in kharif, dry spells or heat at tasselling and silking, frost on rabi maize, and strong wind causing lodging.
+harvest: The crop is mature when husks turn dry and a black layer forms at the base of the grain. Harvest cobs and dry them well before shelling.
+postharvest: Dry cobs and shelled grain in the sun to a hard, safe moisture before storage. Damp maize develops moulds that produce aflatoxin, which is harmful to people and animals, so never store or feed mouldy grain.
+lowyield: Poor plant population, late sowing, waterlogging, weeds in the first month, nitrogen shortage, moisture stress at silking and fall armyworm damage.
+sustainable: Raised-bed or ridge planting, intercropping with pulses, residue mulching, zero-till maize after rice, and drought-tolerant hybrids.
+
+@crop sorghum
+category: cereals
+scientific: Sorghum bicolor
+names: en=sorghum,jowar; hi=ज्वार; te=జొన్న; ta=சோளம்; kn=ಜೋಳ; ml=മണിച്ചോളം
+roman: jowar, juar, jwar, jonna, cholam$, jola$
+authority: ICAR-IIMR (Indian Institute of Millets Research) Hyderabad or your state agricultural university
+regions: Maharashtra, Karnataka, Telangana, Andhra Pradesh, Madhya Pradesh, Rajasthan, Tamil Nadu and Gujarat, mostly rainfed.
+climate: A hardy warm-season crop that tolerates heat and drought better than maize. Grows well at about 26 to 32°C.
+soil: Does best on medium to deep black soils and loams; tolerates mild salinity; avoid waterlogged land.
+season: Kharif sorghum is sown with the monsoon (June-July). Rabi sorghum is sown in September-October on stored soil moisture in Maharashtra and Karnataka. Summer and fodder sorghum are grown under irrigation.
+seed: Use seed of a recommended variety or hybrid. Seed treatment protects against shoot fly and smuts; follow local advice.
+planting: Sow in lines at the onset of the monsoon; early sowing over a whole area in one week is the best protection against shoot fly. Thin to one plant per hill.
+stages: Seedling, vegetative, boot, flowering, grain filling and physiological maturity (black layer at the grain base). Duration is about 100 to 120 days.
+water: Mostly rainfed. Where water is available, irrigate at flag-leaf and flowering and at grain filling. In rabi, conserve moisture by shallow hoeing and mulching.
+nutrient: Fertilizer from a soil test; in rainfed fields apply at sowing and top-dress nitrogen only when the soil is moist. Farmyard manure improves moisture holding.
+weeds: Keep weed-free for the first 35 days by hoeing twice. The parasitic weed Striga (witchweed) attaches to roots: pull it out before it flowers and rotate with legumes or cotton.
+pest: Shoot fly | Dead heart in seedlings 1 to 4 weeks old; the central leaf dries and pulls out with a rotten smell. | Early, simultaneous sowing, slightly higher seed rate and removing affected seedlings, treated seed.
+pest: Stem borer | Shot holes in leaves, dead heart, stem tunnelling. | Destroy stubble and stalks before the next season.
+pest: Earhead midge and bugs | Chaffy, empty or shrivelled grains in the ear. | Sow the whole area at the same time so flowering is uniform.
+disease: Grain mould | Pink, white or black mould on grains when rain falls at maturity in kharif. | Mould-tolerant varieties, harvest at physiological maturity and dry quickly.
+disease: Smuts | Grains replaced by sacs of black powder. | Seed treatment and clean seed.
+disease: Charcoal rot | Lodging of rabi sorghum with a hollow, shredded lower stalk under late drought. | Conserve soil moisture, avoid excess plant population and nitrogen.
+ipm: Synchronous early sowing, clean or treated seed, destroying stalks and stubble, tolerant varieties and timely harvest.
+weather: Dry spells at flowering, rain at grain maturity (grain mould) and late-season drought in rabi (charcoal rot).
+harvest: Harvest when the grain is hard and a black spot appears at its base; do not wait for the whole plant to dry. IMPORTANT: young sorghum plants and drought-stressed regrowth can poison cattle; do not graze very young or wilted sorghum.
+postharvest: Dry ear heads and grain thoroughly before threshing and storage; store in dry, clean containers.
+lowyield: Late sowing and shoot fly, poor stand, Striga, moisture stress at flowering and grain mould.
+sustainable: Intercropping with pigeon pea, moisture conservation with ridges and furrows, and using stalks as fodder make sorghum a low-risk dryland crop.
+
+@crop pearl_millet
+category: cereals
+scientific: Pennisetum glaucum
+names: en=pearl millet,bajra; hi=बाजरा; te=సజ్జ; ta=கம்பு; kn=ಸಜ್ಜೆ; ml=ബജ്റ
+roman: bajra, bajri, sajja, sajjalu, kambu, sajje
+authority: ICAR-AICRP on Pearl Millet (Jodhpur), ICAR-IIMR Hyderabad or your state agricultural university
+regions: Rajasthan, Uttar Pradesh, Haryana, Gujarat, Maharashtra and Karnataka; the main cereal of hot, dry, sandy areas.
+climate: Very tolerant of heat and drought; grows where rainfall is low and erratic. Needs warm weather, and dry weather at flowering and harvest.
+soil: Light sandy and sandy-loam soils with good drainage; tolerates poor fertility and some salinity; does not stand waterlogging.
+season: Kharif crop sown with the first good monsoon rain (June-July); a summer irrigated crop is grown in Gujarat and the south.
+seed: Recommended hybrid or variety with downy mildew resistance; treated seed. Soaking seed in salt water and removing floating bodies takes out ergot.
+planting: Sow shallow in lines on a moist seedbed; thin and gap-fill within three weeks so plants are evenly spaced.
+stages: Seedling, tillering, flowering and grain filling; a short crop of about 75 to 90 days.
+water: Mostly rainfed. If one irrigation is possible, give it at flowering or grain filling. Avoid standing water.
+nutrient: Small amounts of fertilizer from a soil test, with nitrogen top-dressed after rain; manure helps sandy soils hold moisture.
+weeds: Weed and hoe twice in the first 30 days; thinning can be combined with the first weeding.
+pest: White grub | Plants wilt and die in patches, roots eaten, C-shaped grubs in soil. | Deep summer ploughing, collecting adult beetles from trees after first rains.
+pest: Shoot fly and stem borer | Dead hearts in seedlings. | Early sowing with the first rains.
+disease: Downy mildew (green ear) | Pale, striped leaves with white growth below; ear head turns into leafy green structures. | Resistant hybrids, treated seed, rogue out affected plants early.
+disease: Ergot | Pinkish sticky honeydew drops on the ear at flowering, later dark hard bodies in place of grains. Ergot is poisonous. | Clean seed, salt-water flotation, early sowing; do not eat or feed ergot-contaminated grain.
+disease: Smut | Green then dark sacs larger than grains filled with black powder. | Resistant varieties and clean seed.
+ipm: Resistant hybrids changed every few years, treated seed, early sowing, removing diseased plants and deep summer ploughing.
+weather: Long dry spells at seedling stage, and rain at flowering which favours ergot and smut.
+harvest: Harvest when ear heads are dry and grains are hard and come out easily when pressed.
+postharvest: Dry grain well before storage. Pearl millet flour turns rancid quickly, so grind only what is needed.
+lowyield: Poor and uneven plant stand, late sowing, downy mildew on old varieties, weeds and no thinning.
+sustainable: Intercropping with moth bean, cluster bean or green gram, and in-field water harvesting, suit dry areas.
+
+@crop finger_millet
+category: cereals
+scientific: Eleusine coracana
+names: en=finger millet,ragi; hi=रागी,मडुआ,मंडुआ; te=రాగి,రాగులు; ta=கேழ்வரகு,ராகி; kn=ರಾಗಿ; ml=റാഗി,പഞ്ഞപ്പുല്ല്
+roman: ragi, nachni, mandua, madua, kezhvaragu, ragulu
+authority: ICAR-IIMR Hyderabad, UAS Bengaluru (AICRP Small Millets) or your state agricultural university
+regions: Karnataka (the largest), Tamil Nadu, Uttarakhand, Maharashtra, Odisha, Andhra Pradesh and Telangana.
+climate: Hardy crop for warm areas with moderate rainfall; grows from the plains to the hills.
+soil: Red loams and lateritic soils with good drainage; tolerates slightly acidic and poor soils.
+season: Kharif (June-August) is the main season; rabi and summer crops are grown with irrigation in the south.
+seed: Recommended blast-tolerant variety; treated seed.
+planting: Either direct line sowing or transplanting seedlings 3 to 4 weeks old from a nursery; transplanting gives a more uniform stand under irrigation.
+stages: Seedling, tillering, flowering (finger emergence) and grain filling. Duration is about 100 to 125 days.
+water: Tolerates dry spells but responds to irrigation at tillering, flowering and grain filling.
+nutrient: Soil-test-based fertilizer with farmyard manure; nitrogen in two splits.
+weeds: Two inter-cultivations and one hand weeding in the first 40 days. Line sowing makes this easy.
+pest: Pink stem borer | Dead hearts, and white ears with no grain. | Clean cultivation and removing stubble.
+pest: Earhead caterpillars and aphids | Feeding on developing grains; webbing in fingers. | Usually minor; monitor at grain filling.
+disease: Blast | Spindle-shaped spots on leaves; blackening of the neck and fingers so grains do not fill. The most damaging disease. | Tolerant varieties, treated seed, balanced nitrogen and timely sowing.
+disease: Foot rot and wilt | Plants yellow and dry with rotting at the base in wet patches. | Good drainage and crop rotation.
+ipm: Blast-tolerant variety, seed treatment, timely planting, balanced nitrogen and field sanitation.
+weather: Drought at flowering, and continuous rain and cloud at ear emergence which favours neck blast.
+harvest: Ears mature unevenly; harvest when ear heads turn brown and grains are hard, in one or two pickings.
+postharvest: Dry ear heads, thresh and store dry grain; ragi stores for a long time with little insect damage.
+lowyield: Broadcasting with crowded stand, weeds, late planting and neck blast.
+sustainable: Intercropping with pigeon pea or field bean, and its low water need, make ragi a climate-resilient food crop.
+
+@crop barley
+category: cereals
+scientific: Hordeum vulgare
+names: en=barley; hi=जौ$; te=బార్లీ; ta=பார்லி,வாற்கோதுமை; kn=ಬಾರ್ಲಿ,ಜವೆಗೋಧಿ; ml=ബാർലി,യവം
+roman: jau$, jav$
+authority: ICAR-IIWBR Karnal or your state agricultural university
+regions: Rajasthan, Uttar Pradesh, Madhya Pradesh, Haryana and Punjab, and the northern hills.
+climate: Cool-season crop that needs less water than wheat and tolerates drought, salinity and late sowing better.
+soil: Light to medium loams; it is the cereal of choice on saline, alkaline and marginal land. Does not tolerate waterlogging.
+season: Rabi crop sown from late October to mid November, harvested in March-April.
+seed: Recommended variety for feed, food or malt purpose; seed treated against smuts.
+planting: Line sowing with a drill on a firm, moist seedbed, as for wheat.
+stages: Tillering, jointing, heading, grain filling and maturity in about 110 to 130 days; it matures earlier than wheat.
+water: Two or three irrigations are usually enough; the important ones are at tillering and at flowering to grain filling. Excess water causes lodging.
+nutrient: Needs less nitrogen than wheat; too much causes lodging and, in malt barley, poor grain quality. Follow the soil test.
+weeds: Similar weeds to wheat; one or two weedings in the first 40 days.
+pest: Aphids | Colonies on leaves and ears; yellowing and sticky honeydew. Barley is attacked more than wheat. | Natural enemies usually help; get advice if heavy.
+disease: Covered and loose smut | Ears turn into black powdery masses. | Certified or treated seed.
+disease: Stripe and leaf rusts | Yellow stripes or brown pustules of powder on leaves. | Resistant varieties.
+disease: Leaf blights and net blotch | Brown net-like or striped lesions on leaves. | Clean seed, rotation.
+ipm: Clean treated seed, resistant varieties, moderate nitrogen and timely sowing.
+weather: Frost and hail, heat at grain filling, and lodging in wind after heavy irrigation.
+harvest: Harvest when ears bend down, straw is dry and grain is hard; delay causes ear breakage and shattering.
+postharvest: Dry well and store like wheat; malt barley must be kept dry and unbroken to keep its germination.
+lowyield: Late sowing, excess nitrogen with lodging, smut from untreated seed and waterlogging.
+sustainable: A good choice for saline and water-short fields where wheat performs poorly.
+
+@crop small_millets
+category: cereals
+scientific: Setaria italica, Panicum sumatrense, Paspalum scrobiculatum, Echinochloa frumentacea, Panicum miliaceum
+names: en=small millets,small millet,minor millets,foxtail millet,little millet,kodo millet,barnyard millet,proso millet,millet; hi=कंगनी,कुटकी,कोदो,सांवा; te=కొర్రలు,కొర్ర పంట,సామలు,అరికెలు,ఊదలు,వరిగలు; ta=தினை,சாமை,வரகு,குதிரைவாலி,பனிவரகு; kn=ನವಣೆ,ಸಾಮೆ,ಹಾರಕ,ಊದಲು,ಬರಗು; ml=തിന$,ചാമ$,വരക്,കുതിരവാലി
+roman: kangni, kutki, kodo, kodon, sanwa, korralu, korra$, samalu, arikelu, udalu, varigalu, thinai, samai, varagu, kuthiraivali, panivaragu, navane, saame, haraka, oodalu, baragu
+authority: ICAR-IIMR Hyderabad, AICRP on Small Millets (UAS Bengaluru) or your state agricultural university
+regions: Foxtail, little, kodo, barnyard and proso millets are grown on dry and tribal uplands of Madhya Pradesh, Chhattisgarh, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Odisha, Uttarakhand and Maharashtra.
+climate: Short-duration, drought-hardy crops for low and uncertain rainfall; they tolerate heat and poor conditions better than most cereals.
+soil: Grow on shallow, gravelly, red and hilly soils of low fertility where other cereals fail; need drainage.
+season: Mainly kharif, sown with the monsoon in June-July. Short crops such as proso and foxtail also fit late or contingency sowings up to August.
+seed: Seed of an improved local or released variety; clean, bold seed.
+planting: Line sowing at shallow depth gives much better yields than broadcasting because it allows inter-cultivation. Seed is tiny, so mix it with sand for even sowing.
+stages: Short crops: proso and foxtail mature in about 70 to 90 days, little and barnyard millet in 80 to 100 and kodo in 100 to 130 days.
+water: Rainfed. They survive dry spells and recover with rain; one life-saving irrigation at flowering helps if available.
+nutrient: Respond to small amounts of manure and fertilizer; too much nitrogen causes lodging.
+weeds: Slow early growth means weeds must be removed in the first 3 to 4 weeks by hoeing and one hand weeding.
+pest: Shoot fly | Dead hearts in young seedlings, especially in little, proso and kodo millet sown late. | Early sowing with the first rains.
+disease: Blast, rust and smut | Leaf spots, brown pustules, or ears turned to black powder depending on the millet. | Clean seed, timely sowing and tolerant varieties.
+ipm: Early sowing, clean seed, line sowing and crop rotation are usually enough; these crops rarely need spraying.
+weather: Long dry spells at flowering and heavy rain at maturity causing lodging and grain shedding.
+harvest: Harvest when two-thirds of the ear turns brown; ears shatter if left too long, especially in proso and little millet. IMPORTANT: kodo millet grain that got rain at maturity can develop a fungus (kodua poisoning); do not eat mouldy kodo grain.
+postharvest: Dry well. The grain needs dehusking before eating; unhusked grain stores for years.
+lowyield: Broadcasting, weeds, late sowing, lodging and shattering losses at a delayed harvest.
+sustainable: Low water and input needs, good fodder and long storage life make small millets valuable climate-resilient crops, often intercropped with pulses.

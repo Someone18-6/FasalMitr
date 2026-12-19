@@ -1,0 +1,25 @@
+{
+ "id": "tnau-cotton-boll-rot",
+ "title": "Cotton boll rot: favourable conditions (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/cotton_diseases/cotton_d5.html",
+ "date": "page updated April 2023",
+ "crop": "cotton",
+ "aliases": [
+  "cotton",
+  "kapas",
+  "patti"
+ ],
+ "region": "Tamil Nadu (general cotton)",
+ "text": {
+  "en": "TNAU says cotton boll rot is caused by a complex of fungi and is favoured by heavy rainfall during square and boll formation, by punctures made by insects, by closer spacing and by excessive nitrogen. Among management measures TNAU lists adopting optimum spacing."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

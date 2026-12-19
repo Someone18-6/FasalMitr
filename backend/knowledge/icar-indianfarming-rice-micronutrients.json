@@ -1,0 +1,24 @@
+{
+ "id": "icar-indianfarming-rice-micronutrients",
+ "title": "Indian Farming (ICAR) article on micro-nutrient deficiency and toxicity symptoms in rice (exact title and date not captured)",
+ "publisher": "ICAR, Indian Farming magazine (epubs.icar.org.in)",
+ "url": "https://epubs.icar.org.in/index.php/IndFarm/article/download/125515/48454/339365",
+ "date": "October 2022, Indian Farming 72(04): 11-14",
+ "crop": "paddy",
+ "symptom": [
+  "nutrient",
+  "yellow"
+ ],
+ "region": "India (general)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "An ICAR Indian Farming article says iron deficiency in rice shows as yellowing between the veins of emerging leaves. Severe zinc deficiency makes the whole leaf look rusty brown, known as Khaira disease, usually 2 to 4 weeks after transplanting or sowing. It stresses that one visible symptom can be caused by more than one nutrient."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

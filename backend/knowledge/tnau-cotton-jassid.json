@@ -1,0 +1,23 @@
+{
+ "id": "tnau-cotton-jassid",
+ "title": "Cotton jassid (leafhopper) (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_10.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "cotton",
+ "symptom": [
+  "pest"
+ ],
+ "region": "Tamil Nadu (general cotton)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU describes jassid damage as downward curling and reddening of leaves, turning brick red under severe attack, with stunted growth and death of plants. Nymphs are light green, wingless insects on the underside of leaves. Advice includes growing hairy varieties, synchronised sowing, judicious nitrogen and keeping fields weed free."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "tnau-rice-zinc",
+ "title": "Rice: zinc deficiency symptoms (TNAU Agritech, Mineral Nutrition)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/agriculture/plant_nutri/rice_zin.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "paddy",
+ "symptom": [
+  "nutrient",
+  "spots",
+  "yellow"
+ ],
+ "region": "Tamil Nadu (general rice agronomy)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU describes zinc deficiency in rice as yellowing (chlorosis) at the base of the younger leaves, with dusty brown spots on the younger leaves."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

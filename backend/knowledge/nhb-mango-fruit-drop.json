@@ -1,0 +1,25 @@
+{
+ "id": "nhb-mango-fruit-drop",
+ "title": "Mango: fruit drop (National Horticulture Board crop note)",
+ "publisher": "National Horticulture Board (NHB), Government of India",
+ "url": "https://www.nhb.gov.in/pdf/fruits/mango/man003.pdf",
+ "date": "not stated on the excerpt read",
+ "crop": "mango",
+ "aliases": [
+  "mango",
+  "aam",
+  "mamidi"
+ ],
+ "region": "India (general mango)",
+ "text": {
+  "en": "The National Horticulture Board note says the intensity of mango fruit drop differs by variety (Langra is more prone, Dasheri least among commercial varieties). Drop is more or less continuous and comes in three phases: pinhead drop, post-setting drop and May-month drop; the first two matter less, while the third affects final yield most. NHB lists the major factors as embryo abortion, climatic factors, disturbed water relations, lack of nutrition, attack of diseases and pests, and hormonal imbalance."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

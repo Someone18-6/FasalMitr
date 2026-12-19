@@ -1,0 +1,265 @@
+# Plantation and spice crops. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop coconut
+category: plantation
+scientific: Cocos nucifera
+names: en=coconut; hi=नारियल; te=కొబ్బరి; ta=தென்னை,தேங்காய்; kn=ತೆಂಗು,ತೆಂಗಿನ; ml=തെങ്ങ്,തേങ്ങ,നാളികേര
+roman: nariyal, kobbari, thennai, thengai, tengu$, thengu, thenga$
+authority: ICAR-CPCRI Kasaragod, the Coconut Development Board or your state agricultural university
+regions: Kerala, Tamil Nadu, Karnataka, Andhra Pradesh, and coastal Odisha, West Bengal, Maharashtra and Goa.
+climate: Humid tropical crop needing warmth all year, good sunshine and well-spread rain or irrigation.
+soil: Sandy loams, laterite, alluvial and coastal sandy soils with good drainage and a deep rooting zone.
+season: Plant seedlings at the start of the monsoon; in low-lying areas plant after the heavy rains.
+seed: Seedlings 9 to 12 months old from a reliable nursery, with early splitting leaves and a thick collar. Choose tall, dwarf or hybrid types for your purpose.
+planting: Large pits filled with topsoil and compost; wide spacing so crowns do not overlap. Shade and water young palms in summer.
+stages: Tall palms start bearing in about 5 to 7 years and dwarfs and hybrids in 3 to 4 years. A bunch is produced about every month; a nut takes about 12 months to mature.
+water: Summer irrigation greatly increases yield. Drip irrigation and mulching the basin with husk or leaves save water.
+nutrient: Organic manure and fertilizer in the basin in two splits with the rains, based on soil test. Potassium is especially important; magnesium and boron shortages are common.
+deficiency: Potassium | Older leaves yellow and scorch at the tips and edges, fewer and smaller nuts. | Regular balanced manuring.
+deficiency: Boron (crown choking) | New leaves fail to open fully, leaflets fused or crinkled, button shedding. | Correct as advised locally.
+disorder: Button shedding | Young nuts (buttons) fall. Causes: poor pollination, moisture stress or waterlogging, nutrient shortage, pests such as mites or bugs, or bud rot and other disease. | Summer irrigation, drainage in rains, balanced manuring, keeping bees.
+weeds: Keep basins clean; grow cover or intercrops such as banana, pepper, cocoa, vegetables or fodder between palms.
+pest: Rhinoceros beetle | V-shaped cuts in opened leaves; holes with chewed fibre in the crown. | Hook out beetles from the crown, keep manure pits treated or covered, use traps.
+pest: Red palm weevil | Holes in the trunk with brown ooze and chewed fibre; crown wilts and topples. | Avoid injuries to the trunk, pheromone traps, early treatment by trained workers.
+pest: Eriophyid mite | Brown triangular patches and warts on young nuts; small, deformed nuts. | Balanced nutrition and irrigation; neem-based options as advised.
+pest: Rugose spiralling whitefly | White spiral egg patterns and waxy flakes under leaves; black sooty mould on leaves and intercrops. | Do not spray insecticides, which kill its natural enemies; yellow sticky traps and washing with water help.
+disease: Bud rot | The spindle leaf turns brown and pulls out easily with a rotten smell, mainly in the monsoon. | Remove rotted tissue early and protect the wound as advised; drainage and field hygiene.
+disease: Root (wilt) disease and Thanjavur wilt | Leaflets flag and yellow, or brown ooze from the trunk base with drooping leaves. | Remove badly affected palms, balanced manuring, basin irrigation, avoid trunk injury.
+ipm: Crown cleaning twice a year, traps for beetle and weevil, field hygiene, balanced nutrition and protecting natural enemies.
+weather: Summer drought, cyclones, lightning and waterlogging.
+harvest: Harvest mature nuts at about 11 to 12 months for copra and oil, and at 7 to 8 months for tender nuts, usually every 45 to 60 days.
+postharvest: Store mature nuts in shade for a few weeks before husking; dry copra well to avoid mould.
+lowyield: No summer irrigation, poor manuring, overcrowding, old or poor seedlings and unmanaged pests.
+sustainable: Husk burial and mulching for moisture, multi-storey intercropping, recycling palm waste as compost.
+
+@crop arecanut
+category: plantation
+scientific: Areca catechu
+names: en=arecanut,areca nut,areca,betel nut,supari; hi=सुपारी; te=వక్క,పోక$; ta=பாக்கு; kn=ಅಡಿಕೆ; ml=അടയ്ക്ക,കമുക്,കവുങ്ങ്
+roman: supari, vakka$, pakku, adike, adakka, kamuku
+authority: ICAR-CPCRI Kasaragod (Regional Station Vittal) or your state agricultural university
+regions: Karnataka, Kerala, Assam, West Bengal, Tamil Nadu and Meghalaya.
+climate: Humid tropical palm that needs high rainfall or irrigation and is sensitive to drought and to strong afternoon sun.
+soil: Well-drained laterite, red loam and alluvial soils. Waterlogging encourages disease.
+season: Plant seedlings in May-June with the monsoon, or after the heavy rains in wet areas.
+seed: Seedlings 12 to 18 months old raised from seed nuts of high-yielding mother palms.
+planting: Pits in rows aligned to reduce sun scorch on the stems; shade young palms with banana or other crops.
+stages: Bearing starts in about 5 to 7 years and continues for decades.
+water: Regular irrigation in the dry season; drip and mulching help. Provide drains for the monsoon.
+nutrient: Organic manure and fertilizer in two splits based on soil test.
+weeds: Light digging and weeding after the monsoon; cover and intercrops such as pepper, cocoa, banana and cardamom.
+pest: Spindle bug and mites | Dark streaks on the unopened leaf; or yellow speckled, bronzed leaves in summer. | Crown inspection and irrigation; get local advice.
+pest: Root grub | Palms yellow, taper at the top and yield falls; white grubs at the roots. | Drainage, loosening soil, collecting beetles.
+disease: Fruit rot (koleroga, mahali) | Water-soaked patches on nuts in the monsoon, nuts rot and drop with white fungal growth. | Protective treatment before the monsoon as advised by the horticulture department, covering bunches, removing fallen nuts.
+disease: Yellow leaf disease | Leaflet tips yellow, later the whole crown; kernels turn soft and dark. | No cure: keep palms well nourished and drained, remove badly affected palms.
+disease: Foot rot (anabe) | Leaves yellow and droop, brown ooze and bracket fungus at the trunk base. | Isolate affected palms with trenches, improve drainage.
+disorder: Nut splitting and sun scorch | Nuts crack before maturity; or golden-yellow patches and cracks on the south-west side of the stem. | Avoid sudden heavy watering after drought, improve drainage; shade or wrap exposed stems.
+ipm: Drainage, pre-monsoon protection against fruit rot, field hygiene and balanced nutrition.
+weather: Heavy continuous monsoon rain (fruit rot), summer drought and sun scorch.
+harvest: Harvest ripe orange-red bunches for dry nut, or green nuts at 6 to 7 months for tender processed types, depending on the market.
+postharvest: Dry ripe nuts in the sun for several weeks until the kernel rattles; poor drying causes mould.
+lowyield: Fruit rot, yellow leaf disease, lack of irrigation and drainage, and poor nutrition.
+sustainable: Mixed cropping with pepper, cocoa and banana, mulching and recycling of palm waste.
+
+@crop coffee
+category: plantation
+scientific: Coffea arabica, Coffea canephora
+names: en=coffee; hi=कॉफी; te=కాఫీ; ta=காபி,காப்பி; kn=ಕಾಫಿ; ml=കാപ്പി
+roman: kaapi, kapi$
+authority: Central Coffee Research Institute (Coffee Board of India), Chikkamagaluru
+regions: Karnataka (Kodagu, Chikkamagaluru, Hassan), Kerala (Wayanad), Tamil Nadu (Nilgiris, Pulneys, Shevaroys), and the Araku valley of Andhra Pradesh and Odisha.
+climate: Arabica suits cooler, higher elevations and robusta suits warmer, lower, humid areas. Both are grown under shade. Blossom showers in March-April followed by backing showers decide the crop.
+soil: Deep, well-drained, slightly acidic forest loams rich in organic matter, on slopes.
+season: Planting with the monsoon. Flowering follows the blossom showers and harvest runs from November to February or March.
+seed: Nursery seedlings or clones of recommended selections.
+planting: Planted under two tiers of shade trees on contours; plants are trained on a single or multiple stem system.
+stages: Bearing begins in about 3 to 4 years; berries take about 8 to 9 months (arabica) or 10 to 11 months (robusta) from flowering to ripening.
+water: Sprinkler irrigation to bring on blossom and as backing irrigation is common in robusta when showers fail.
+nutrient: Fertilizer in splits (pre-blossom, post-blossom, monsoon) by soil test; lime is applied to correct strongly acid soils.
+weeds: Slash weeding and mulching; cover crops and leaf litter protect the soil.
+pest: White stem borer | Ridges on the main stem of arabica, wilting and yellowing plants; grubs tunnel inside. | Maintain good shade, trace and remove infested plants before the beetle flight periods, scrub loose bark from the stem.
+pest: Coffee berry borer | Pin hole at the tip of the berry; beans bored and powdery. | Timely and complete harvest, collect fallen and left-over berries, traps, do not carry infested gunny bags.
+pest: Shot hole borer | Small holes in robusta twigs, which wilt and dry. | Prune and burn affected twigs, thin shade.
+disease: Leaf rust | Yellow-orange powdery spots under arabica leaves, heavy leaf fall. | Tolerant selections, shade regulation, pre- and post-monsoon protection as advised by the Coffee Board.
+disease: Black rot and berry diseases | Leaves, twigs and berries blacken and rot in heavy monsoon. | Thin shade, open the bush centre, remove affected parts.
+ipm: Balanced shade, bush management, complete harvest and hygiene, and Coffee Board advisories.
+weather: Failure or bad timing of blossom showers, long monsoon without sun, and drought.
+harvest: Pick only fully ripe red berries, in several rounds; strip the remaining berries at the end.
+postharvest: Pulp and wash on the day of picking (parchment) or dry whole berries evenly on clean yards (cherry). Uneven drying or mould spoils quality.
+lowyield: Stem borer in arabica, poor shade, missed blossom irrigation, and old unpruned bushes.
+sustainable: Shade-grown coffee with pepper, orange and silver oak conserves soil, water and wildlife.
+
+@crop rubber
+category: plantation
+scientific: Hevea brasiliensis
+names: en=rubber; hi=रबर,रबड़; te=రబ్బరు; ta=ரப்பர்; kn=ರಬ್ಬರ್; ml=റബ്ബർ,റബർ
+roman: rabbar
+authority: Rubber Research Institute of India (Rubber Board), Kottayam
+regions: Kerala (most of the crop), Tamil Nadu (Kanyakumari), Karnataka, Tripura, Assam and other north-eastern states.
+climate: Hot, humid tropical tree needing high, well-spread rainfall without a long dry season.
+soil: Deep, well-drained, acidic laterite and loam soils on slopes.
+season: Planting in June-July with the monsoon. Tapping is rested during leaf fall and refoliation (about January to March) in many areas.
+seed: Budded stumps or polybag plants of recommended clones.
+planting: Contour terraces or platforms on slopes with a leguminous cover crop between rows.
+stages: Trees become tappable in about 6 to 7 years, when the trunk reaches the standard girth, and are tapped for 20 to 25 years.
+special: Tapping | Tap early in the morning with a sharp knife along a half spiral, cutting thin and without wounding the wood. Rest days between tappings and using a rain guard keep the tree productive; over-tapping causes panel dryness.
+water: Rainfed; young plants are mulched and shaded in summer.
+nutrient: Fertilizer around the tree by soil and leaf analysis; cover crops add nitrogen.
+weeds: Leguminous cover crops suppress weeds; ring weeding around young trees.
+pest: Bark-feeding caterpillar, scale insects and termites | Chewed bark with webbing; sucking insects on young shoots. | Usually minor: remove by hand and keep trees vigorous.
+disease: Abnormal leaf fall | Leaves fall green with a black spot and a drop of latex on the stalk in heavy monsoon; pods rot. | Protective treatment before the monsoon as advised by the Rubber Board.
+disease: Powdery mildew | New leaves after wintering are covered with white powder, curl and fall. | Dusting as advised by the Rubber Board; clones that refoliate early escape it.
+disease: Pink disease | Pink crust and cracking on forks and branches of young trees with latex ooze. | Treat early on the affected bark as advised.
+disorder: Tapping panel dryness (brown bast) | The cut yields little or no latex and the bark turns brown. | Rest the tree and reduce tapping frequency.
+ipm: Recommended clones, cover crops, timely pre-monsoon protection and correct tapping.
+weather: Storms breaking branches, long drought and heavy rain on tapping days.
+harvest: Latex is collected a few hours after tapping and field coagulum is collected separately.
+postharvest: Strain latex, coagulate, roll into sheets and dry in a smoke house; keep sheets clean and dry.
+lowyield: Poor clones, over-tapping, leaf diseases and neglected young trees.
+sustainable: Cover crops, intercropping with pineapple or banana in the early years and bee-keeping.
+
+@crop pepper
+category: plantation
+scientific: Piper nigrum
+names: en=pepper,black pepper; hi=काली मिर्च,कालीमिर्च; te=మిరియాలు,మిరియం; ta=மிளகு; kn=ಕಾಳುಮೆಣಸು,ಕಾಳುಮೆಣಸ,ಕರಿಮೆಣಸು; ml=കുരുമുളക്
+roman: kali mirch, kalimirch, miriyalu, milagu$, kalumenasu, kurumulaku
+authority: ICAR-Indian Institute of Spices Research, Kozhikode or your state agricultural university
+regions: Karnataka, Kerala and Tamil Nadu, mostly as a mixed crop in coffee, arecanut and coconut gardens.
+climate: Humid tropical vine needing heavy rain, warmth and partial shade.
+soil: Well-drained, organic-rich, slightly acidic soils. Waterlogging at the base kills vines.
+season: Plant rooted cuttings with the monsoon (June-July). Flowering follows the first rains and harvest is from December to March.
+seed: Rooted cuttings from healthy, high-yielding vines, raised in a disease-free nursery.
+planting: Planted on the north or east side of a live standard (silver oak, arecanut, coconut, erythrina) and tied up as it climbs.
+stages: Vines begin to yield in about 3 years and reach full bearing in 7 to 8 years.
+water: Rainfed; summer irrigation around the base improves spike setting. Never let water stagnate.
+nutrient: Organic manure and fertilizer in splits with the rains by soil test.
+weeds: Slash weeding and mulching without digging near the base, which injures roots.
+pest: Pollu beetle | Berries hollowed out and black; holes in tender shoots and spikes. | Regulate shade, neem-based options as advised.
+pest: Scale insects and mealybugs | Crusts on stems and berries; vines yellow and dry. | Prune affected parts, healthy planting material.
+disease: Foot rot (quick wilt) | Black spots on leaves with a fringed edge, rotting at the collar, sudden wilting and leaf fall in the monsoon. | Drainage, do not injure roots, remove dead vines with roots, Trichoderma with organic manure, pre-monsoon protection as advised.
+disease: Slow decline (yellows) | Gradual yellowing, leaf fall and die-back caused by nematodes and fungi. | Nematode-free cuttings, organic matter, bio-agents.
+disease: Anthracnose (pollu disease) | Brown spots with yellow halo on leaves; berries crack and blacken; spikes shed. | Shade regulation and timely protection as advised.
+ipm: Healthy cuttings, drainage, shade regulation, Trichoderma-enriched manure and removing diseased vines.
+weather: Heavy continuous rain with waterlogging, and drought after flowering.
+harvest: Harvest when one or two berries on the spike turn orange-red.
+postharvest: Separate berries from spikes and dry in the sun on clean mats for several days until black and hard; damp pepper turns mouldy.
+lowyield: Foot rot, poor drainage, heavy shade and unhealthy planting material.
+sustainable: Grown as a mixed crop on live standards with organic mulch.
+
+@crop cardamom
+category: plantation
+scientific: Elettaria cardamomum
+names: en=cardamom,small cardamom; hi=इलायची; te=యాలకులు,ఏలకులు; ta=ஏலக்காய்; kn=ಏಲಕ್ಕಿ; ml=ഏലം,ഏലക്ക
+roman: elaichi, ilaichi, yalakulu, elakkai, yelakki, elam$
+authority: Indian Cardamom Research Institute (Spices Board), Myladumpara, ICAR-IISR Kozhikode or your state agricultural university
+regions: The Western Ghats of Kerala (Idukki), Karnataka and Tamil Nadu; large cardamom is grown in Sikkim and the north-east.
+climate: Cool, humid forest climate at mid to high elevations with shade and well-spread rain.
+soil: Deep forest loams rich in humus with good drainage and acidic reaction.
+season: Plant in June-July. Flowering runs from April to August and harvest from August to February in several rounds.
+seed: Suckers or seedlings from high-yielding, virus-free clumps.
+planting: Under regulated shade in pits on contours, with mulching.
+stages: Plants start bearing in the second or third year and yield well for about 8 to 10 years.
+water: Irrigation from January to May (sprinkler or drip) protects panicles and next season's crop.
+nutrient: Organic manure and fertilizer in splits by soil test.
+weeds: Hand weeding around the clump and slash weeding between rows; heavy mulching.
+pest: Thrips | Scabby, corky capsules; the main pest. | Regulate shade, remove dry leaves and sheaths (trashing) before the season.
+pest: Shoot and capsule borer | Dead hearts in shoots; empty capsules with holes. | Remove affected shoots, monitor moth emergence.
+pest: Root grubs | Yellowing clumps with eaten roots. | Collect beetles, mulch and bio-agents.
+disease: Katte (mosaic) | Pale green stripes on young leaves, stunted clumps with falling yield; spread by aphids and infected suckers. | Virus-free planting material, remove affected clumps promptly.
+disease: Capsule rot (azhukal) and rhizome rot | Water-soaked rotting capsules and leaves, or rotting of the clump base, in heavy monsoon. | Drainage, shade thinning, trashing, pre-monsoon protection as advised.
+ipm: Healthy planting material, shade regulation, trashing, drainage and rogueing virus-affected clumps.
+weather: Summer drought, heavy unbroken monsoon and strong wind.
+harvest: Pick capsules that are just ripe, at intervals of 2 to 4 weeks.
+postharvest: Cure in a curing house with steady gentle heat to keep the green colour, then clean and store in lined bags away from light and moisture.
+lowyield: Katte disease, thrips, summer moisture stress and too much or too little shade.
+sustainable: Shade trees and mulching protect soil and water in the hills.
+
+@crop turmeric
+category: plantation
+scientific: Curcuma longa
+names: en=turmeric,haldi; hi=हल्दी; te=పసుపు పంట,పసుపు కొమ్ము,పసుపు సాగు,పసుపు తోట,పసుపు దుంప; ta=மஞ்சள் பயிர்,மஞ்சள் கிழங்கு,மஞ்சள் சாகுபடி; kn=ಅರಿಶಿನ,ಅರಿಸಿನ; ml=മഞ്ഞൾ
+roman: haldi, arishina, arisina, pasupu panta, pasupu kommu, manjal payir, manjal kizhangu
+authority: ICAR-Indian Institute of Spices Research, Kozhikode or your state agricultural university
+regions: Telangana, Maharashtra, Andhra Pradesh, Tamil Nadu (Erode), Karnataka, Odisha and West Bengal.
+climate: Warm, humid crop needing good rain or irrigation; grows in sun or light shade.
+soil: Loose, well-drained loams and alluvial soils rich in organic matter. Waterlogging causes rhizome rot.
+season: Planted from April to June with pre-monsoon showers; harvested 7 to 9 months later, from January to March.
+seed: Healthy mother or finger rhizomes from disease-free fields, treated before planting as advised and with Trichoderma.
+planting: On raised beds or ridges and furrows for drainage; mulch with green leaves straight after planting.
+stages: Sprouting (first month), tillering, rhizome formation (from about 3 to 4 months) and rhizome bulking and maturity.
+water: Frequent light irrigation, especially at sprouting and rhizome development; drip works well. Avoid standing water.
+nutrient: Heavy organic manure with fertilizer in splits by soil test; zinc and iron help in some soils.
+weeds: Mulching twice and 2 to 3 hand weedings; earth up after weeding.
+pest: Shoot borer | Central shoot yellows and dries (dead heart); frass at holes in the stem. | Remove affected shoots, light traps.
+pest: Rhizome scale | Scales on rhizomes in field and storage; rhizomes shrivel. | Use clean seed rhizomes and discard infested ones.
+disease: Rhizome rot | Leaves yellow from the edges and dry, the stem base is soft and water-soaked, rhizomes rot with a bad smell. | Disease-free seed, raised beds and drainage, Trichoderma, remove affected clumps and avoid moving their soil or water.
+disease: Leaf blotch and leaf spot | Small yellow or brown spots that join so leaves look scorched. | Clean seed, wider spacing; protection as advised if severe.
+ipm: Healthy treated seed rhizomes, raised beds, mulching, rotation for two or three years and field sanitation.
+weather: Waterlogging in heavy rain and drought during bulking.
+harvest: Harvest when leaves turn yellow and dry; dig carefully to avoid cuts.
+postharvest: Boil rhizomes in clean water until soft, dry in the sun for 10 to 15 days until they snap with a metallic sound, then polish. Store seed rhizomes in shaded, ventilated pits or heaps.
+lowyield: Rhizome rot, poor seed material, waterlogging and lack of organic matter.
+sustainable: Mulching, intercropping with maize, chilli or onion, and rotation.
+
+@crop ginger
+category: plantation
+scientific: Zingiber officinale
+names: en=ginger; hi=अदरक; te=అల్లం; ta=இஞ்சி; kn=ಶುಂಠಿ; ml=ഇഞ്ചി
+roman: adrak, allam$, inji$, shunti, sonth
+authority: ICAR-Indian Institute of Spices Research, Kozhikode or your state agricultural university
+regions: Madhya Pradesh, Karnataka, Assam, Meghalaya, Kerala, Odisha, West Bengal, Sikkim and Maharashtra.
+climate: Warm, humid crop that likes partial shade and well-spread rain.
+soil: Loose, well-drained sandy or laterite loams rich in humus. It should not follow ginger or turmeric on the same land for several years.
+season: Planted in April-May with pre-monsoon showers; harvested in 8 to 9 months, or earlier for green ginger.
+seed: Healthy, plump seed rhizome pieces with one or two buds from disease-free fields, treated as advised.
+planting: Raised beds with drainage channels; mulch heavily with green leaves at planting and again later.
+stages: Sprouting, tillering, rhizome formation and bulking, then maturity when leaves yellow.
+water: Rainfed in high-rainfall areas; otherwise light, frequent irrigation. Standing water for even a short time brings soft rot.
+nutrient: Plenty of well-decomposed organic manure and fertilizer in splits by soil test.
+weeds: Mulch and hand weed 2 to 3 times, earthing up afterwards.
+pest: Shoot borer | Dead heart and frass at stem holes. | Remove affected shoots, light traps.
+pest: Rhizome scale and root grubs | Shrivelled seed rhizomes; yellowing plants with eaten roots. | Clean seed, soil sanitation.
+disease: Soft rot (rhizome rot) | Leaves yellow from the tips, the collar is water-soaked and the shoot pulls out easily; rhizomes rot. | Clean seed, raised beds, drainage, soil solarisation of beds, Trichoderma, removing affected clumps.
+disease: Bacterial wilt | Leaves roll and plants wilt suddenly while still green; milky ooze from a cut stem placed in water. | Disease-free seed and clean land; remove affected clumps and do not let water run from them.
+disease: Leaf spot | Oval spots with white centre and yellow halo. | Shade and protection as advised.
+ipm: Seed selection, solarised raised beds, mulching, long rotation and strict removal of rotting clumps.
+weather: Heavy rain with poor drainage, and dry spells during bulking.
+harvest: Harvest green ginger from about 6 months; for dry ginger harvest when leaves yellow and dry.
+postharvest: Wash, and for dry ginger peel lightly and sun-dry for about a week. Store seed rhizomes in shaded pits with good air.
+lowyield: Soft rot and bacterial wilt, infected seed, waterlogging and thin mulching.
+sustainable: Heavy leaf mulching, shade intercropping in coconut and arecanut gardens, and rotation.
+
+@crop chilli
+category: plantation
+scientific: Capsicum annuum
+names: en=chilli,chili,chilly,chilli pepper,red chilli,green chilli,capsicum,bell pepper; hi=मिर्च,मिर्ची; te=మిరప,మిర్చి; ta=மிளகாய்; kn=ಮೆಣಸಿನಕಾಯಿ,ಮೆಣಸಿನ; ml=മുളക്
+roman: mirchi, mirch$, mirapa, milagai, menasinakayi, menasinakai, mulaku$
+authority: ICAR-IIHR Bengaluru, ICAR-IIVR Varanasi or your state horticultural university
+regions: Andhra Pradesh (Guntur), Telangana, Karnataka, Madhya Pradesh, Maharashtra, Tamil Nadu, Odisha and West Bengal.
+climate: Warm crop growing best around 20 to 30°C. Heavy rain causes rotting and flower drop; hot dry wind also drops flowers.
+soil: Well-drained loams and black soils rich in organic matter. It does not tolerate waterlogging or salty water.
+season: Kharif crop transplanted in July-August; rabi crop transplanted in October-November; summer crop under irrigation.
+seed: Seed of a recommended variety or hybrid from a reliable source; treated seed.
+special: Nursery management | Raise seedlings on raised beds or in pro-trays under insect-proof net so they stay free of virus. Sow thinly, avoid over-watering (it causes damping off, where seedlings rot at soil level and fall over), and harden seedlings before transplanting at about 5 to 6 weeks.
+planting: Transplant healthy seedlings on ridges or raised beds in the evening; plastic or organic mulch with drip reduces weeds, thrips and water use.
+stages: Nursery (5 to 6 weeks), vegetative growth, flowering from about 40 days after transplanting, fruiting and repeated pickings. The crop stands 5 to 7 months.
+water: Light, regular irrigation; critical at flowering and fruit development. Both water stress and waterlogging cause flower and fruit drop.
+nutrient: Organic manure and fertilizer in several splits by soil test; calcium and boron matter for fruit quality.
+disorder: Leaf curl (murda complex) | Leaves curl and crinkle and plants are stunted. Upward curling with boat-shaped leaves usually points to thrips; downward curling with long leaf stalks and a bronzed underside points to mites; small, bunched, pale mosaic leaves with stunting point to leaf curl virus spread by whitefly. More than one may be present. | Look under young leaves with a hand lens to see which it is before any action; sticky traps, border rows of maize or sorghum and removing virus-affected plants early help.
+disorder: Flower and fruit drop | Flowers and small fruits fall. Causes: high temperature or hot winds, heavy rain, water stress or waterlogging, excess nitrogen, thrips and mites, or poor pollination. | Even irrigation, mulching, balanced nutrition and pest checks.
+disorder: Blossom end rot and sunscald | A dry, dark sunken patch at the fruit tip (calcium shortage with uneven watering); or white papery patches on the sun-facing side. | Even moisture and good leaf cover.
+weeds: Two or three weedings and earthing up, or mulching.
+pest: Thrips | Leaves curl upwards and crinkle, buds turn brittle and drop; tiny slender yellow insects under young leaves and in flowers. | Blue or yellow sticky traps, overhead watering of nursery seedlings, avoid growing chilli together with onion, border crops, neem-based options.
+pest: Yellow mite | Leaves curl downwards with long stalks, the underside looks oily or bronzed, growing tips are stunted. | Remove badly affected tips, avoid excess nitrogen, protect predatory mites.
+pest: Fruit borers | Round holes in fruits with caterpillars inside; chewed leaves. | Pheromone traps, marigold as a trap crop, collecting damaged fruits.
+pest: Whitefly and aphids | Small insects under leaves; sticky honeydew; they spread viruses. | Net-protected nursery, sticky traps, reflective mulch.
+disease: Anthracnose (fruit rot) and die-back | Sunken dark spots with rings on ripening fruits; twigs dry back from the tip in wet weather. | Clean treated seed, remove affected fruits and twigs, wider spacing, timely picking.
+disease: Leaf curl and mosaic viruses | Small, curled, mottled leaves and stunted, bushy plants with few fruits. | Healthy seedlings under net, vector management, remove affected plants early.
+disease: Powdery mildew | White powder on the underside of leaves, yellowing and leaf fall in cool dry weather. | Tolerant varieties and timely protection as advised.
+disease: Wilt and root rot | Plants wilt and dry, often in patches after waterlogging. | Raised beds, drainage, Trichoderma, rotation.
+ipm: Net-protected nursery, healthy seedlings, mulching, border crops, sticky and pheromone traps, weekly scouting with a hand lens, removing virus-affected plants, and need-based protection as advised locally.
+weather: Heavy rain, hot dry winds at flowering, and unseasonal rain at ripening and drying.
+harvest: Pick green chillies when full size and firm; for dry chilli pick fully red ripe fruits in several pickings.
+postharvest: Dry red chillies on clean mats or raised racks, not on bare soil, turning them regularly; damp or soil-dried chillies develop mould and aflatoxin and lose colour. Store dry in clean bags.
+lowyield: Virus and leaf curl complex, thrips and mites, flower drop, wilt, and poor nursery seedlings.
+sustainable: Mulching with drip, border crops, bio-agents and integrated nutrient management.

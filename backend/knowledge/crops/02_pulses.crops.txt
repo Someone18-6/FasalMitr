@@ -1,0 +1,199 @@
+# Pulses. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop chickpea
+category: pulses
+scientific: Cicer arietinum
+names: en=chickpea,chick pea,bengal gram,chana; hi=चना$,चने$; te=శనగ,సెనగ; ta=கொண்டைக்கடலை; kn=ಕಡಲೆ; ml=കടല
+roman: chana, channa, senaga, sanaga, senagalu, kondakadalai, kadale$
+authority: ICAR-IIPR Kanpur or your state agricultural university
+regions: Madhya Pradesh, Maharashtra, Rajasthan, Karnataka, Andhra Pradesh, Uttar Pradesh and Gujarat.
+climate: Cool, dry rabi weather suits it. Frost at flowering and rain or cloudy weather at flowering and pod setting reduce yield.
+soil: Well-drained loams and black soils; very sensitive to waterlogging and to saline soil.
+season: Rabi: sown from October to mid November on stored soil moisture after the monsoon.
+seed: Wilt-resistant variety (desi or kabuli type as per market); treat seed with Trichoderma or a recommended fungicide, then Rhizobium and PSB culture, in that order.
+planting: Rough, deep seedbed with good moisture; sow in lines fairly deep so seed reaches moisture.
+stages: Vegetative, flowering, pod formation and maturity in about 95 to 130 days. Nipping the growing tips at 30 to 40 days encourages branching in vigorous crops.
+water: Mostly grown without irrigation. If water is available, one irrigation before flowering and one at pod filling are enough. Excess water causes wilt and too much leafy growth.
+nutrient: Fixes its own nitrogen with Rhizobium; needs phosphorus and often sulphur and zinc as per soil test.
+weeds: One hoeing at 25 to 30 days and one hand weeding; the first 45 to 60 days are critical.
+pest: Pod borer (Helicoverpa) | Round holes in pods with the caterpillar's head inside; eaten leaves and flowers. | Bird perches, pheromone traps, intercropping with coriander or linseed, NPV or neem-based options, hand-picking of large caterpillars.
+pest: Cutworm | Young plants cut at ground level at night. | Look under clods near cut plants in the morning and destroy the caterpillars.
+disease: Fusarium wilt | Plants droop and dry in patches while leaves stay attached; dark streak inside the split stem. | Resistant varieties, seed treatment with Trichoderma, deep summer ploughing, avoid early sowing in warm soil, rotate crops.
+disease: Dry root rot | Sudden drying at flowering to podding in hot, dry soil; brittle roots with few side roots. | Timely sowing, moisture conservation, rotation.
+disease: Ascochyta blight | Brown round spots with dark rings on leaves, stems and pods in cool, wet weather (north India). | Clean seed, resistant varieties.
+ipm: Resistant variety, treated seed, timely sowing, intercropping, bird perches and pheromone traps, and acting on pod borer only when its numbers cross the level advised locally.
+weather: Frost, unseasonal rain at flowering, and heat or drought at pod filling.
+harvest: Harvest when leaves turn reddish-brown and shed and pods are dry and rattle.
+postharvest: Dry grain well and store in airtight or well-closed containers; pulse beetles (bruchids) attack stored grain, so sun-dry before storage and keep stores clean.
+lowyield: Wilt on susceptible varieties, pod borer, too much irrigation, late sowing and frost.
+sustainable: Fits well after rice or kharif crops on residual moisture and adds nitrogen to the soil for the next crop.
+
+@crop pigeon_pea
+category: pulses
+scientific: Cajanus cajan
+names: en=pigeon pea,pigeonpea,red gram,redgram,tur,toor,arhar,tur dal; hi=अरहर,तूर$,तुअर; te=కంది; ta=துவரை; kn=ತೊಗರಿ; ml=തുവര
+roman: arhar, tuar, tuvar, kandi$, kandulu, thuvarai, togari, thuvara
+authority: ICAR-IIPR Kanpur or your state agricultural university
+regions: Maharashtra, Karnataka, Madhya Pradesh, Uttar Pradesh, Gujarat, Telangana, Andhra Pradesh and Jharkhand.
+climate: Warm crop with a deep root that tolerates drought. Cloudy weather and rain at flowering cause flower drop and more pod borer.
+soil: Deep, well-drained loams and black soils. Waterlogging, even for a few days, kills plants.
+season: Kharif: sown in June-July with the monsoon. Early types mature in about 4 to 5 months and medium to long types in 6 to 9 months.
+seed: Variety resistant to wilt and sterility mosaic suited to your duration; seed treated with Trichoderma and Rhizobium.
+planting: Sow on ridges or raised beds in heavy soils so water drains. Wide rows allow intercrops such as soybean, green gram, sorghum or groundnut.
+stages: Slow early growth for about 6 weeks, branching, flowering, pod development and maturity.
+water: Rainfed. Protective irrigation at flowering and pod filling improves yield in dry spells. Never let water stand.
+nutrient: Needs phosphorus, sulphur and zinc as per soil test; little nitrogen because it fixes its own.
+weeds: Because early growth is slow, keep the field clean for the first 6 to 8 weeks with two hoeings.
+pest: Pod borer (Helicoverpa) | Large round holes in pods and eaten flower buds. | Pheromone traps, bird perches, shaking plants over a sheet and destroying caterpillars, NPV or neem-based options.
+pest: Spotted pod borer (Maruca) | Flowers, buds and young pods webbed together with caterpillars inside. | Monitor from bud stage, especially in humid weather.
+pest: Pod fly | No outside hole until late; grains inside are eaten and shrivelled by small white maggots. | Early-maturing varieties and sowing a whole area at the same time.
+disorder: Flower drop | Buds and flowers fall. Causes include cloudy rainy weather, moisture stress or waterlogging, very high temperature, and sucking bugs or borers. | Check for insects in fallen buds, drain or irrigate as needed; some drop is natural.
+disease: Fusarium wilt | Plants wilt and dry gradually from flowering onwards; brown to black streak under the bark of the lower stem. | Resistant varieties, long rotation, mixed cropping with sorghum.
+disease: Sterility mosaic | Bushy, pale green plants with small mosaic leaves and few or no flowers; spread by tiny mites. | Resistant varieties, remove affected plants and old ratoon plants early.
+disease: Phytophthora blight | Sudden death of young plants with sunken brown lesions on the stem after heavy rain. | Ridge sowing and drainage.
+ipm: Resistant varieties, treated seed, intercropping, pheromone traps and bird perches, weekly checks from bud stage, and need-based action for pod borers as advised locally.
+weather: Waterlogging, cloudy rainy spells at flowering, and terminal drought or frost on long-duration types.
+harvest: Harvest when about three-quarters of the pods turn brown and dry.
+postharvest: Dry stalks, thresh, dry grain well and protect against pulse beetles in storage.
+lowyield: Poor plant stand, waterlogging, wilt and sterility mosaic, and the pod borer complex.
+sustainable: Deep roots break hard soil, fallen leaves add organic matter and intercropping spreads risk.
+
+@crop lentil
+category: pulses
+scientific: Lens culinaris
+names: en=lentil,masoor; hi=मसूर; te=మసూర్; ta=மைசூர் பருப்பு; kn=ಮಸೂರ್,ಚನ್ನಂಗಿ; ml=മസൂർ
+roman: masoor, masur, masuri
+authority: ICAR-IIPR Kanpur or your state agricultural university
+regions: Madhya Pradesh, Uttar Pradesh, West Bengal, Bihar and Jharkhand.
+climate: Cool-season crop that needs cold during growth and warm weather at maturity; tolerates cold better than chickpea.
+soil: Loams and clay loams with good drainage; also grown on rice fallows.
+season: Rabi: sown from mid October to mid November; as a relay crop (utera or paira) broadcast into standing rice in the east.
+seed: Rust- and wilt-tolerant variety; seed treated with Trichoderma or fungicide and Rhizobium culture.
+planting: Line sowing on a fine seedbed with good moisture.
+stages: Vegetative, flowering and podding; matures in about 110 to 130 days.
+water: Usually rainfed; one light irrigation before flowering or at pod filling if the winter is dry. It is sensitive to excess water.
+nutrient: Phosphorus and sulphur as per soil test; boron and zinc help in some eastern soils.
+weeds: Weak competitor: weed once or twice in the first 45 days.
+pest: Aphids | Colonies on shoots and pods, plants stunted. | Usually controlled by ladybirds; timely sowing helps.
+pest: Pod borer | Holes in pods. | Monitor at podding.
+disease: Wilt and root rot | Seedlings or adult plants yellow, droop and dry in patches. | Resistant varieties, seed treatment, rotation and timely sowing.
+disease: Rust | Yellowish-brown powdery pustules on leaves and pods, crop looks dark and dries early. | Resistant varieties and early sowing.
+disease: Stemphylium blight | Leaves blight and shed in foggy, humid weather in the east. | Tolerant varieties, avoid dense stands.
+ipm: Resistant variety, treated seed, timely sowing and crop rotation.
+weather: Frost, fog and humid cloudy weather, and heat at pod filling.
+harvest: Harvest when pods turn brown and lower leaves shed; cut in the morning to reduce shattering.
+postharvest: Dry well and store protected from pulse beetles.
+lowyield: Late sowing, weeds, wilt, rust and terminal moisture stress.
+sustainable: Suited to rice fallows on residual moisture; improves soil nitrogen.
+
+@crop mungbean
+category: pulses
+scientific: Vigna radiata
+names: en=mung bean,mungbean,moong,green gram,greengram; hi=मूंग; te=పెసర; ta=பாசிப்பயறு,பச்சைப்பயறு; kn=ಹೆಸರುಕಾಳು,ಹೆಸರು ಕಾಳು,ಹೆಸರು ಬೆಳೆ; ml=ചെറുപയർ
+roman: moong, mung$, pesara, pesalu, pasipayaru, pachaipayaru, hesarukalu, hesaru kalu, hesaru kaalu, cherupayar
+authority: ICAR-IIPR Kanpur or your state agricultural university
+regions: Rajasthan, Madhya Pradesh, Maharashtra, Karnataka, Andhra Pradesh, Telangana, Tamil Nadu, Odisha and Bihar.
+climate: Warm-season, short-duration crop. Heavy rain at flowering and at maturity is harmful.
+soil: Well-drained loams and sandy loams; avoid saline and waterlogged soil.
+season: Kharif (June-July), rabi in the south and in rice fallows, and a summer crop (March-April) after wheat or potato under irrigation.
+seed: Variety resistant to yellow mosaic; seed treated and inoculated with Rhizobium.
+planting: Line sowing; in rice fallows seed is broadcast just before or after rice harvest.
+stages: A quick crop: flowering starts in about 30 to 35 days and it matures in 60 to 75 days.
+water: Kharif crop is rainfed; summer crop needs light irrigations, especially at flowering and pod filling. Drain excess water.
+nutrient: A small starter of nitrogen with phosphorus and sulphur as per soil test.
+weeds: Weed once at 20 to 25 days; the first month is critical.
+pest: Whitefly | Tiny white flies under leaves; they spread yellow mosaic virus. | Resistant varieties, yellow sticky traps, removing virus-affected plants early, border rows of sorghum or maize.
+pest: Thrips | Flower buds drop and pods are deformed; tiny insects inside flowers. | Timely sowing and irrigation in summer.
+pest: Spotted pod borer | Flowers and pods webbed together. | Monitor at flowering.
+disease: Yellow mosaic | Bright yellow patches mixed with green on leaves, later whole leaves yellow, few small pods. Spread by whitefly. | Resistant varieties, remove affected plants in the first weeks, control weeds that host the virus.
+disease: Cercospora leaf spot | Small round spots with grey centre and reddish-brown edge in humid weather. | Clean seed and wider spacing.
+disease: Powdery mildew | White powder on leaves, mostly in the cool rabi season. | Tolerant varieties and timely sowing.
+ipm: Mosaic-resistant variety, treated seed, yellow sticky traps, early removal of virus-affected plants and clean bunds.
+weather: Rain at maturity causes seed to sprout in the pod and blacken; heat above about 40°C in summer drops flowers.
+harvest: Pods mature unevenly: pick mature black or brown pods in one or two pickings, or cut when most pods have matured.
+postharvest: Dry grain well and protect against pulse beetles.
+lowyield: Yellow mosaic, poor stand, weeds and rain at harvest.
+sustainable: A 60 to 70 day crop that fits between two main crops, adds nitrogen and can be ploughed in as green manure after picking.
+
+@crop urad
+category: pulses
+scientific: Vigna mungo
+names: en=urad,urd,black gram,blackgram; hi=उड़द,उरद; te=మినుము,మినప; ta=உளுந்து; kn=ಉದ್ದು,ಉದ್ದಿನ; ml=ഉഴുന്ന്
+roman: urad, udid, minumu, minumulu, minapa, ulundu, uddu$, uzhunnu
+authority: ICAR-IIPR Kanpur or your state agricultural university
+regions: Madhya Pradesh, Uttar Pradesh, Rajasthan, Maharashtra, Andhra Pradesh, Tamil Nadu and Karnataka; an important rice-fallow crop in the coastal south.
+climate: Warm, humid weather suits it; it tolerates more moisture than green gram.
+soil: Heavier loams and clay loams that hold moisture, with drainage.
+season: Kharif (June-July), rabi in the south and rice fallows (after November-January), and summer under irrigation.
+seed: Yellow-mosaic-resistant variety; treated seed with Rhizobium.
+planting: Line sowing, or relay broadcasting into standing rice a week before harvest in rice fallows.
+stages: Flowers in about 35 to 40 days and matures in 70 to 90 days.
+water: Mostly rainfed; irrigate summer crops at flowering and pod development.
+nutrient: Starter nitrogen, phosphorus and sulphur by soil test.
+weeds: One or two weedings in the first 30 days.
+pest: Whitefly | Small white flies that spread yellow mosaic. | Resistant varieties, sticky traps, early removal of affected plants.
+pest: Pod borers and stem fly | Holes in pods; seedlings wilting with maggot tunnels in the stem. | Timely sowing and treated seed.
+disease: Yellow mosaic | Yellow and green mosaic on leaves, yellow pods. | Resistant varieties and early rogueing.
+disease: Leaf crinkle | Leaves become large, wrinkled and crinkled, flowers are malformed and set few pods; seed-borne virus. | Seed from healthy crops, remove affected plants.
+disease: Powdery mildew | White powdery coating in cool dry weather, especially in rice fallows. | Tolerant varieties.
+ipm: Resistant variety, healthy treated seed, sticky traps, rogueing and clean bunds.
+weather: Heavy rain at flowering and at maturity; moisture stress in rice fallows.
+harvest: Harvest when most pods turn black; delay causes shattering.
+postharvest: Dry and store away from pulse beetles.
+lowyield: Yellow mosaic, leaf crinkle, weeds and poor plant stand in rice fallows.
+sustainable: Good rice-fallow and intercrop pulse that improves soil.
+
+@crop peas
+category: pulses
+scientific: Pisum sativum
+names: en=pea,field pea,garden pea,green pea,matar; hi=मटर; te=బఠానీ,బటానీ; ta=பட்டாணி; kn=ಬಟಾಣಿ; ml=പട്ടാണി,ഗ്രീൻപീസ്
+roman: matar, mattar, batani, pattani
+authority: ICAR-IIPR Kanpur (field pea), ICAR-IIVR Varanasi (vegetable pea) or your state agricultural university
+regions: Uttar Pradesh, Madhya Pradesh, Punjab, Himachal Pradesh, Jharkhand and Bihar; in the south only in cool hills.
+climate: Cool-season crop; frost at flowering and hot weather both damage it.
+soil: Well-drained loams with near-neutral reaction.
+season: Rabi: sown from mid October to mid November in the plains; in the hills in spring and summer.
+seed: Powdery-mildew-resistant variety; treated seed with Rhizobium culture.
+planting: Line sowing; tall vegetable types benefit from staking.
+stages: Green pods are ready in about 60 to 90 days in early types; dry peas mature in 110 to 130 days.
+water: A light irrigation at flowering and at pod filling; avoid over-watering.
+nutrient: Phosphorus and potassium by soil test with a little starter nitrogen.
+weeds: Weed at 3 and 6 weeks.
+pest: Pod borer and leaf miner | Holes in pods; white winding tunnels in leaves. | Pick damaged pods, timely sowing.
+pest: Aphids | Colonies on tender shoots and pods. | Natural enemies; timely sowing.
+disease: Powdery mildew | White floury coating on leaves, stems and pods late in the season. | Resistant varieties and early sowing.
+disease: Wilt and root rot | Yellowing and wilting in patches, mainly in early-sown crops in warm soil. | Avoid very early sowing, treat seed, rotate.
+disease: Rust | Yellow to brown pustules in humid weather. | Tolerant varieties.
+ipm: Resistant varieties, treated seed, right sowing time and rotation.
+weather: Frost at flowering and sudden heat in February-March.
+harvest: Pick green pods when well filled and still bright green; harvest dry peas when pods are brown and dry.
+postharvest: Green pods lose sweetness fast: cool and sell quickly. Dry peas need protection from pulse beetles.
+lowyield: Very early or late sowing, powdery mildew, wilt and frost.
+sustainable: Fixes nitrogen and fits rotations with cereals and vegetables.
+
+@crop cowpea
+category: pulses
+scientific: Vigna unguiculata
+names: en=cowpea,cow pea,lobia,black-eyed pea; hi=लोबिया,चवली,चौला; te=అలసంద,బొబ్బర్లు; ta=தட்டைப்பயறு,காராமணி; kn=ಅಲಸಂದೆ; ml=വൻപയർ
+roman: lobia, chawli, chavali, alasanda, bobbarlu, karamani, thattapayaru, alasande, vanpayar
+authority: ICAR-IIPR Kanpur, ICAR-IIVR Varanasi or your state agricultural university
+regions: Rajasthan, Karnataka, Kerala, Tamil Nadu, Maharashtra and Gujarat; grown for grain, green pods and fodder.
+climate: Warm-season crop that tolerates heat and drought well; it does not stand cold or frost.
+soil: Grows on many soils, including poor sandy soils, if drained.
+season: Kharif (June-July) and summer (February-April); also rabi in the south.
+seed: Recommended grain, vegetable or fodder variety; seed treated with Rhizobium.
+planting: Line sowing; pole types for vegetable pods need support.
+stages: Flowers in about 40 to 50 days; grain types mature in 75 to 100 days.
+water: Rainfed in kharif; summer crop needs irrigation at flowering and pod development.
+nutrient: Phosphorus by soil test with a small starter of nitrogen.
+weeds: Covers the ground quickly; one weeding at 3 to 4 weeks is usually enough.
+pest: Aphids | Black aphid colonies on shoots, flowers and pods; they also spread mosaic. | Natural enemies, neem-based options, removing heavily infested shoots.
+pest: Spotted pod borer | Webbed flowers and bored pods. | Monitor at flowering.
+disease: Mosaic viruses | Mottled, puckered leaves and stunting. | Healthy seed, aphid management, remove affected plants.
+disease: Root rot and wilt | Plants dry in patches in wet soils. | Drainage and rotation.
+ipm: Healthy seed, timely sowing, natural enemies and rogueing virus-affected plants.
+weather: Waterlogging and cold.
+harvest: Pick green pods tender; harvest grain when pods are dry.
+postharvest: Dry grain thoroughly; it is very prone to pulse beetle.
+lowyield: Aphids and mosaic, poor stand and pod borer.
+sustainable: Excellent cover, fodder and green manure crop for dry areas.

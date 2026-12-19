@@ -1,0 +1,25 @@
+{
+ "id": "tnau-rice-blast",
+ "title": "Rice blast: symptoms (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/rice_diseases/rice_1.html",
+ "date": "not stated on the page (portal footer: copyright 2008-2024)",
+ "crop": "paddy",
+ "symptom": [
+  "spots"
+ ],
+ "region": "Tamil Nadu (general rice)",
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "TNAU says blast can attack rice from seedling to heading. On leaves it starts as small bluish-green flecks that grow in moist weather into spindle-shaped spots with a grey centre and dark brown edge. Spots join and large areas of leaf dry up. Neck lesions are greyish brown and the panicle falls over; if the neck is infected before the milky stage, no grain forms."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page after the corrections listed",
+  "corrections": [
+   "'can break the neck' removed: the page describes breakage only for nodal infection"
+  ]
+ }
+}

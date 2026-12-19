@@ -1,0 +1,276 @@
+# Vegetables. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop tomato
+category: vegetables
+scientific: Solanum lycopersicum
+names: en=tomato; hi=टमाटर; te=టమాటా,టమోటా,టమాట; ta=தக்காளி; kn=ಟೊಮೆಟೊ,ಟೊಮ್ಯಾಟೊ,ಟೊಮೇಟೊ; ml=തക്കാളി
+roman: tamatar, tamata, thakkali, takkali
+authority: ICAR-IIHR Bengaluru, ICAR-IIVR Varanasi or your state horticultural university
+regions: Andhra Pradesh, Madhya Pradesh, Karnataka, Gujarat, Odisha, West Bengal, Maharashtra, Tamil Nadu, Bihar and Telangana.
+climate: Grows best in mild, dry weather around 20 to 27°C. Fruit set fails when nights are too hot or too cold; heavy rain brings blight and fruit cracking.
+soil: Well-drained, fertile loams rich in organic matter with near-neutral reaction.
+season: Grown through the year in the south. In the north: autumn-winter (planted August to October) and spring-summer (planted December to February) crops; a rainy-season crop is grown in the hills.
+seed: Hybrid or variety with resistance to leaf curl virus or bacterial wilt where these are common; treated seed.
+special: Nursery management | Raise seedlings in pro-trays with coco-peat or on raised beds under an insect-proof net so whitefly cannot bring leaf curl virus. Water lightly to avoid damping off (seedlings rotting at the base). Seedlings are ready at 3 to 4 weeks; harden them before planting.
+planting: Transplant in the evening on raised beds or ridges; stake or trellis tall (indeterminate) types; mulch with plastic or straw. Remove lower leaves touching the soil.
+stages: Nursery (3 to 4 weeks), vegetative growth, flowering from about 4 weeks after transplanting, fruit set, and picking from about 60 to 70 days after transplanting over several weeks.
+water: Even, regular moisture, by drip if possible. Irregular watering causes blossom end rot and fruit cracking; over-watering brings wilt and blight.
+nutrient: Organic manure with fertilizer in splits by soil test; calcium and boron are important for fruit quality.
+deficiency: Calcium (blossom end rot) | A dark, sunken, leathery patch at the bottom (flower end) of the fruit, usually with uneven watering or hot weather. | Even irrigation and mulching; calcium as advised locally.
+deficiency: Magnesium and nitrogen | Yellowing between veins of older leaves (magnesium) or overall pale older leaves (nitrogen). | Balanced fertilizer by soil test.
+disorder: Flower drop and poor fruit set | Flowers fall without setting. Causes: high day or night temperature, cold nights, heavy rain, excess nitrogen with very leafy plants, water stress, or thrips in flowers. | Planting at the right season, even irrigation and balanced nutrition.
+disorder: Fruit cracking, sunscald and catface | Cracks around the stalk after rain or heavy watering; pale papery patch on the sun side; or misshapen, scarred fruit after cold at flowering. | Even moisture, good leaf cover and suitable varieties.
+weeds: Mulching, or two weedings with earthing up in the first 6 weeks.
+pest: Fruit borer (Helicoverpa) | Round holes in fruit with the caterpillar's head inside; bored flowers. | Marigold as a trap crop planted a little before tomato so both flower together, pheromone traps, collecting and destroying bored fruit, NPV or neem-based options.
+pest: Whitefly | Tiny white flies under leaves; spreads leaf curl virus. | Net-protected nursery, yellow sticky traps, border rows of maize or sorghum, resistant hybrids.
+pest: Leaf miner and pinworm (Tuta) | White winding tunnels in leaves; or blotchy mines in leaves with pin holes in fruit near the stalk. | Remove mined leaves, pheromone traps for Tuta, sanitation.
+pest: Thrips and mites | Silvery streaks on leaves and early flower drop, bud necrosis (spotted wilt virus); bronzed, dry leaves with fine webbing in hot weather. | Sticky traps, remove virus-affected plants, avoid dusty dry conditions.
+pest: Root-knot nematode | Stunted, yellow plants that wilt at midday; knots (galls) on roots. | Rotation with marigold or cereals, organic amendments such as neem cake, resistant rootstocks.
+disease: Early blight | Brown spots with rings like a target on older leaves first, then stems and fruit near the stalk. | Clean seed, staking and removing lower leaves, rotation, timely protection as advised.
+disease: Late blight | Large, water-soaked, dark patches on leaves with white growth below in cool, wet weather; fruit turns brown and firm; spreads within days. | Resistant varieties, wider spacing, avoid overhead irrigation, destroy affected plants; act quickly on local advice.
+disease: Leaf curl virus | Leaves curl upward, turn small, thick and yellowish; plants stunted and bushy with few fruits. | Resistant hybrids, net nursery, whitefly management, remove affected plants early.
+disease: Bacterial wilt | Plants wilt suddenly while still green, without yellowing; a cut stem placed in clear water gives milky ooze. | Resistant varieties or grafted seedlings, long rotation away from tomato, brinjal, chilli and potato, drainage.
+disease: Fusarium wilt and damping off | Yellowing of lower leaves on one side then wilting; or nursery seedlings rotting at soil level. | Seed and nursery treatment with Trichoderma, raised beds, rotation.
+ipm: Resistant hybrids, net-protected nursery, marigold trap crop, mulching and staking, yellow sticky and pheromone traps, weekly scouting, removing diseased plants and bored fruit, and need-based protection only as advised locally, respecting the waiting period before picking.
+weather: Heavy rain and humidity (blights), heat or cold at flowering, hail and hot dry winds.
+harvest: Pick at breaker to pink stage for distant markets and red ripe for local sale, every few days.
+postharvest: Pick in the cool hours, keep in shade, grade and pack in ventilated crates; do not store ripe tomatoes in the sun.
+lowyield: Leaf curl virus, wilt, blights, flower drop from heat, fruit borer, nematodes and poor seedlings.
+sustainable: Mulch with drip, grafting, rotation with cereals or marigold, and trap crops.
+
+@crop potato
+category: vegetables
+scientific: Solanum tuberosum
+names: en=potato; hi=आलू; te=బంగాళాదుంప,ఆలుగడ్డ; ta=உருளைக்கிழங்கு; kn=ಆಲೂಗಡ್ಡೆ; ml=ഉരുളക്കിഴങ്ങ്
+roman: aloo, aalu, bangaladumpa, urulaikizhangu, alugadde, urulakizhangu
+authority: ICAR-Central Potato Research Institute, Shimla or your state agricultural university
+regions: Uttar Pradesh, West Bengal, Bihar, Gujarat, Madhya Pradesh, Punjab and Assam; the hills in summer; Karnataka (Hassan) and the Nilgiris in the south.
+climate: Cool-season crop. Tubers form best when nights are cool (below about 20°C). Frost damages leaves.
+soil: Loose, well-drained sandy loams and loams rich in organic matter.
+season: Plains: planted from October to early November, harvested January to March. Hills: planted March-April. A kharif crop is grown on the Deccan plateau.
+seed: Certified, disease-free seed tubers, well sprouted. Renew seed regularly, because home-saved seed builds up viruses.
+planting: Plant sprouted whole tubers or cut pieces with eyes on ridges; cut pieces should be dried and treated as advised.
+stages: Sprouting and emergence, vegetative growth, stolon and tuber initiation (about 4 to 6 weeks), tuber bulking and maturity. Varieties take 75 to 120 days.
+water: Light, frequent irrigation; critical at stolon formation, tuber initiation and bulking. Stop irrigation about 10 days before harvest.
+nutrient: Responds to organic manure and balanced fertilizer by soil test, with nitrogen split at planting and earthing up.
+special: Earthing up | Earth up the ridges at about 3 to 4 weeks so developing tubers stay covered. Exposed tubers turn green and are not fit to eat.
+weeds: Weed before earthing up; the canopy then covers the rows.
+pest: Aphids | Small insects under leaves that spread viruses; important in seed crops. | Plant seed crops in aphid-free periods and cut the haulms before aphids build up.
+pest: Cutworm and white grub | Stems cut at ground level; holes eaten in tubers. | Deep summer ploughing and timely harvest.
+pest: Potato tuber moth | Mines in leaves and tunnels with black excreta in tubers, in the field and in store. | Cover tubers well with soil, do not leave harvested tubers exposed overnight, store in cold storage or under a dry leaf or sand cover.
+disease: Late blight | Water-soaked dark patches on leaf edges with white growth underneath in cool, foggy or rainy weather; the crop can collapse within a week; tubers rot. | Resistant varieties, healthy seed, high ridges, follow the blight forecast and local advisories, cut and remove haulms if severe.
+disease: Early blight | Brown target-like spots on older leaves. | Balanced nutrition and rotation.
+disease: Viruses (leaf roll, mosaics) | Upward rolling of leathery leaves, mottling, stunted plants and small tubers. | Certified seed, rogueing, aphid management.
+disease: Common scab, black scurf and bacterial wilt | Rough corky patches or black crusts on tuber skin; sudden wilting with brown ring in the tuber. | Clean seed, rotation, avoid infested fields.
+ipm: Certified seed, rotation, right planting date, high ridges, blight forecasting, rogueing and haulm cutting.
+weather: Frost, fog and rain favouring late blight, and warm nights that stop tuber formation.
+harvest: Cut the haulms when the crop matures, leave tubers in the soil for 10 to 15 days so the skin sets, then dig carefully.
+postharvest: Cure in shade in heaps for about two weeks, sort out cut and diseased tubers and store cool and dark (cold storage for long keeping). Keep tubers away from light to prevent greening.
+lowyield: Old virus-infected seed, late blight, late planting, poor earthing up and uneven irrigation.
+sustainable: Rotation with cereals and green manure, sprinkler or drip irrigation and healthy seed systems.
+
+@crop onion
+category: vegetables
+scientific: Allium cepa
+names: en=onion; hi=प्याज,कांदा; te=ఉల్లి; ta=வெங்காயம்; kn=ಈರುಳ್ಳಿ; ml=ഉള്ളി,സവാള
+roman: pyaz, pyaaz, pyaj, kanda$, ullipaya, ulligadda, ulli$, vengayam, eerulli, irulli, savala
+authority: ICAR-Directorate of Onion and Garlic Research, Pune or your state agricultural university
+regions: Maharashtra (Nashik), Madhya Pradesh, Karnataka, Gujarat, Rajasthan, Bihar, Andhra Pradesh and Tamil Nadu.
+climate: Mild weather without extremes: cool during early growth and warm, dry weather for bulb development and maturity. Rain at maturity spoils bulbs.
+soil: Well-drained loams rich in organic matter; heavy clay or waterlogged soil gives poor bulbs.
+season: Three crops in the main states: kharif (planted July-August), late kharif (September-October) and rabi (planted December-January), which gives the best storing bulbs.
+seed: Fresh seed of a variety meant for the season; onion seed loses germination within a year.
+special: Nursery management | Sow thinly in lines on raised beds, water with a rose can or drip and protect from heavy rain. Seedlings are ready in about 6 to 8 weeks.
+planting: Transplant on flat beds or broad raised beds with drip; small (multiplier) onion in the south is planted from bulbs.
+stages: Nursery, establishment, leaf growth, bulb initiation and bulb development, then maturity when tops fall. About 100 to 140 days from transplanting.
+water: Shallow roots need light, frequent irrigation, especially at bulb formation. Stop irrigation 10 to 15 days before harvest for good storage.
+nutrient: Organic manure with fertilizer in splits by soil test; sulphur improves pungency and storage. Late nitrogen causes thick necks and poor keeping.
+disorder: Bolting, doubles and thick neck | Plants send up flower stalks; bulbs split into two; or necks stay thick and do not dry. Causes: wrong variety or planting time, old or oversized seedlings, cold spells, excess or late nitrogen. | Right variety and date, seedlings of correct age and balanced nitrogen.
+weeds: Weak competitor: weed two or three times or use mulch; the first 6 weeks are critical.
+pest: Thrips | Silvery-white streaks and blotches on leaves, leaf tips twist and dry; tiny insects in the leaf bases. | Border rows of maize or wheat, sprinkler irrigation, blue sticky traps, timely planting.
+pest: Onion maggot and cutworm | Seedlings wilt with maggots in the base; plants cut at ground level. | Rotation and well-decomposed manure only.
+disease: Purple blotch and Stemphylium blight | Small white sunken spots growing into purple-centred patches with yellow edges; leaves and seed stalks dry from the tip. | Clean seed, wider spacing, drainage, rotation and timely protection as advised.
+disease: Basal rot and white rot | Leaves yellow and die back, roots and the bulb base rot with white fungus. | Rotation, Trichoderma, drainage, healthy seedlings.
+disease: Downy mildew and anthracnose (twister) | Pale leaves with violet-grey growth in cool damp weather; twisted, curled leaves and elongated necks in the rainy season. | Raised beds, drainage and avoiding dense planting.
+ipm: Healthy seedlings, raised beds, border crops, sticky traps, rotation and need-based protection.
+weather: Rain and humidity during bulb growth and at harvest, hail, and sudden temperature swings that cause bolting.
+harvest: Harvest about a week after half of the tops have fallen over; do not wait for all leaves to dry.
+postharvest: Cure bulbs in the field for a few days with leaves covering the bulbs, cut tops leaving a short neck, cure again in shade and store in well-ventilated structures. Well-cured rabi onion stores for months.
+lowyield: Wrong variety for the season, poor seedlings, thrips, purple blotch, weeds, and losses in storage from poor curing.
+sustainable: Drip or sprinkler irrigation on raised beds, rotation with legumes and ventilated low-cost storage.
+
+@crop brinjal
+category: vegetables
+scientific: Solanum melongena
+names: en=brinjal,eggplant,aubergine; hi=बैंगन,बैगन; te=వంకాయ,వంగ తోట,వంగ పంట; ta=கத்தரி,கத்திரி; kn=ಬದನೆ; ml=വഴുതന,വഴുതനങ്ങ
+roman: baingan, baigan, vankaya, kathiri, kathari, kathirikai, badane, badanekayi, vazhuthana
+authority: ICAR-IIVR Varanasi, ICAR-IIHR Bengaluru or your state horticultural university
+regions: West Bengal, Odisha, Gujarat, Bihar, Madhya Pradesh, Andhra Pradesh, Karnataka, Maharashtra and Tamil Nadu.
+climate: Warm-season crop that tolerates heat and rain better than tomato; frost damages it.
+soil: Well-drained fertile loams.
+season: Grown almost all year: main plantings in June-July, October-November and February-March.
+seed: Variety or hybrid preferred in the local market, tolerant to bacterial wilt where common; treated seed.
+planting: Raise seedlings on raised beds or in trays for 4 to 5 weeks and transplant on ridges or raised beds.
+stages: Flowers about 5 to 6 weeks after transplanting; picking starts at 60 to 70 days and continues for months.
+water: Regular irrigation at flowering and fruiting; avoid waterlogging.
+nutrient: A long crop that needs manure and fertilizer in several splits by soil test.
+weeds: Two or three weedings and earthing up, or mulching.
+pest: Shoot and fruit borer | Young shoot tips wilt and droop; fruits have holes plugged with excreta. The main pest. | Clip and destroy wilted shoots every week, remove bored fruit, pheromone traps in large numbers, avoid ratooning and continuous brinjal, net barriers around the field.
+pest: Jassids, whitefly and aphids | Leaves yellow, curl and look burnt at the edges; sticky honeydew. | Sticky traps, tolerant varieties, neem-based options.
+pest: Hadda beetle and red spider mite | Leaves scraped to a lace pattern by spotted beetles and their spiny grubs; pale stippled leaves with webbing. | Hand collection; avoid dusty water-stressed plants.
+disease: Bacterial wilt | Sudden wilting of green plants; milky ooze from a cut stem in water. | Resistant varieties or grafted plants, long rotation, drainage.
+disease: Phomopsis blight and fruit rot | Round brown leaf spots with light centre; soft, watery, pale sunken patches on fruit with black dots. | Clean treated seed, rotation, remove affected fruit.
+disease: Little leaf | Leaves become very small, soft and pale, the plant looks bushy and bears no fruit; spread by leafhoppers. | Uproot affected plants at once, manage leafhoppers.
+disease: Damping off and root-knot nematode | Seedlings rot in the nursery; stunted plants with galled roots. | Raised nursery beds with Trichoderma, rotation with marigold.
+ipm: Weekly clipping of bored shoots, pheromone traps, healthy seedlings, rotation and need-based protection with the waiting period observed.
+weather: Waterlogging, frost and very hot dry spells dropping flowers.
+harvest: Pick fruits when full size, glossy and tender, every few days; dull, seedy fruit is over-mature.
+postharvest: Handle gently, keep in shade and market fresh.
+lowyield: Shoot and fruit borer, wilt, little leaf and poor nutrition over the long picking season.
+sustainable: Grafting on wilt-resistant rootstock, mechanical borer control, mulching and rotation.
+
+@crop cabbage
+category: vegetables
+scientific: Brassica oleracea var. capitata
+names: en=cabbage; hi=पत्ता गोभी,पत्तागोभी,बंदगोभी,बंद गोभी; te=క్యాబేజీ; ta=முட்டைக்கோஸ்; kn=ಎಲೆಕೋಸು; ml=കാബേജ്,മുട്ടക്കൂസ്
+roman: patta gobhi, pattagobhi, bandgobhi, band gobhi, muttaikose, elekosu
+authority: ICAR-IIVR Varanasi, ICAR-IIHR Bengaluru or your state horticultural university
+regions: West Bengal, Odisha, Bihar, Madhya Pradesh, Gujarat, Assam, Karnataka, Maharashtra and the hills.
+climate: Cool, moist weather gives firm heads; heat causes loose heads and bolting. Tropical hybrids allow growing in warmer months.
+soil: Fertile, moisture-holding loams with drainage; acid soils encourage club root.
+season: Plains: transplanted from September to November; in the hills and the south nearly year-round with suitable hybrids.
+seed: Hybrid suited to the season; treated seed.
+planting: Raise seedlings for 4 to 5 weeks and transplant on ridges or flat beds in the evening.
+stages: Establishment, leaf growth, head formation and maturity in about 60 to 120 days after transplanting depending on type.
+water: Keep moisture even; heavy watering after a dry spell splits heads.
+nutrient: Heavy feeder of nitrogen and potassium by soil test; boron and molybdenum matter.
+weeds: Two weedings with earthing up before leaves cover the ground.
+pest: Diamondback moth | Small green caterpillars scrape leaves leaving windows and holes; they wriggle and drop on a thread when touched. | Two rows of mustard as a trap crop for every 25 rows of cabbage, pheromone traps, conserving parasitoids, Bt or neem-based options as advised, avoiding repeated use of one insecticide.
+pest: Aphids, cabbage butterfly and tobacco caterpillar | Colonies in the heart; clusters of yellow eggs and hairy caterpillars; skeletonised leaves. | Hand-pick egg masses and caterpillar clusters, natural enemies.
+disease: Black rot | Yellow V-shaped patches from the leaf edge with black veins. | Clean treated seed (hot-water treated), rotation, avoid working in wet crop.
+disease: Club root and damping off | Wilting plants with swollen, club-like roots in acid soil; seedlings rotting in the nursery. | Liming acid soils as advised, long rotation, raised nursery beds.
+disease: Alternaria leaf spot and downy mildew | Dark spots with rings; pale patches with grey growth below. | Clean seed, spacing, rotation.
+disorder: Head splitting and tip burn | Heads crack; inner leaf edges turn brown. | Harvest on time, even moisture, adequate calcium.
+ipm: Mustard trap crop, pheromone traps, clean seed, rotation away from cabbage-family crops and need-based biological options.
+weather: Heat, heavy rain and frost.
+harvest: Cut when heads are firm and compact, with a few wrapper leaves.
+postharvest: Keep cool and shaded, pack loosely and market fresh.
+lowyield: Diamondback moth, black rot, wrong variety for the season and uneven watering.
+sustainable: Trap crops, biological control and rotation reduce spraying.
+
+@crop cauliflower
+category: vegetables
+scientific: Brassica oleracea var. botrytis
+names: en=cauliflower; hi=फूलगोभी,फूल गोभी,गोभी; te=కాలీఫ్లవర్,క్యాలీఫ్లవర్; ta=காலிஃபிளவர்,பூக்கோசு; kn=ಹೂಕೋಸು; ml=കോളിഫ്ലവർ
+roman: phool gobhi, phoolgobhi, gobhi$, gobi$, hookosu
+authority: ICAR-IIVR Varanasi, ICAR-IARI or your state horticultural university
+regions: West Bengal, Bihar, Madhya Pradesh, Odisha, Haryana, Gujarat, Uttar Pradesh and Jharkhand.
+climate: Very sensitive to temperature: each variety group (early, mid, late) forms curds only in its own temperature range, so the right variety for the planting date is essential.
+soil: Fertile, well-drained loams with good organic matter and near-neutral reaction.
+season: Early types are transplanted in June-July, mid-season types in August-September and late (snowball) types in October-November.
+seed: Variety matched to the season; treated seed.
+planting: Raise seedlings for 4 to 6 weeks (shade early nurseries from heat and rain) and transplant on ridges.
+stages: Establishment, leaf growth, curd initiation and curd development.
+water: Even moisture throughout; stress at any stage causes small premature curds.
+nutrient: Heavy feeder by soil test; boron and molybdenum are critical.
+deficiency: Boron (browning, hollow stem) | Water-soaked then brown patches on the curd; hollow stem. | Soil-test-based boron.
+deficiency: Molybdenum (whiptail) | Leaf blades become narrow and strap-like, mostly in acid soils. | Liming and correction as advised.
+disorder: Buttoning, riceyness and blindness | Tiny curds on small plants; curd surface fuzzy or loose; or no curd at all. Causes: wrong variety for the season, over-aged seedlings, nitrogen shortage, heat or other stress, damage to the growing point. | Right variety and planting date, young healthy seedlings and steady growth.
+weeds: Two weedings and earthing up.
+pest: Diamondback moth and other caterpillars | Holes and windows in leaves; excreta on curds. | Mustard trap crop, pheromone traps, biological options as advised.
+pest: Aphids | Colonies on leaves and curds. | Natural enemies and timely planting.
+disease: Black rot | Yellow V-shaped lesions with black veins. | Clean seed, rotation.
+disease: Downy mildew, Alternaria and curd rot | Leaf spots and soft rotting of curds in wet weather. | Spacing, drainage, avoid curd injury.
+ipm: Right variety, clean seed, trap crop, rotation and biological options.
+weather: Heat or sudden cold at curd initiation and rain on mature curds.
+harvest: Cut when curds are compact, white and full size, before they loosen; tie or break leaves over the curd for whiteness (blanching).
+postharvest: Keep with a few jacket leaves, cool and shaded.
+lowyield: Wrong variety for the season, buttoning, boron shortage and caterpillars.
+sustainable: Trap cropping, rotation and integrated nutrient management.
+
+@crop okra
+category: vegetables
+scientific: Abelmoschus esculentus
+names: en=okra,bhindi,lady finger,ladies finger,ladyfinger,bhendi; hi=भिंडी; te=బెండ; ta=வெண்டை; kn=ಬೆಂಡೆ; ml=വെണ്ട
+roman: benda$, bendakaya, vendai, vendakkai, bende$, bendekayi, venda$, vendakka
+authority: ICAR-IIVR Varanasi, ICAR-IIHR Bengaluru or your state horticultural university
+regions: Gujarat, West Bengal, Bihar, Madhya Pradesh, Odisha, Andhra Pradesh, Telangana, Maharashtra and Uttar Pradesh.
+climate: Warm-season crop; seed does not germinate in cold soil and frost kills it.
+soil: Well-drained loams rich in organic matter.
+season: Kharif (June-July) and summer (February-March) crops; almost year-round in the south.
+seed: Variety or hybrid resistant to yellow vein mosaic virus; soak seed overnight before sowing; treated seed.
+planting: Direct-sown on ridges or flat beds in lines; thin to one plant per hill.
+stages: Flowers in 35 to 45 days and pods are picked from about 45 to 50 days for 6 to 8 weeks.
+water: Irrigate regularly in summer, especially at flowering and pod growth.
+nutrient: Manure and fertilizer in splits by soil test.
+weeds: Two or three weedings with earthing up.
+pest: Shoot and fruit borer | Drooping shoot tips early; later holes and deformed pods. | Clip wilted shoots, remove bored pods, pheromone traps.
+pest: Jassids and whitefly | Leaf edges yellow, curl upwards and turn brick red; whitefly spreads yellow vein mosaic. | Resistant hybrids, sticky traps, border crops.
+pest: Red spider mite and aphids | Pale speckled leaves with webbing in hot dry weather; colonies on tender parts. | Avoid water stress; neem-based options.
+disease: Yellow vein mosaic | Veins turn bright yellow in a net pattern, then whole leaves; pods are pale, small and hard. | Resistant varieties, remove affected plants early, whitefly management, avoid summer sowing near old infected crops.
+disease: Powdery mildew and Cercospora leaf spot | White powder on leaves; sooty patches below leaves. | Tolerant varieties and spacing.
+disease: Root-knot nematode and wilt | Stunted yellow plants with galled roots; wilting. | Rotation with cereals or marigold.
+ipm: Resistant hybrids, treated seed, border crops, traps, clipping damaged shoots and rogueing virus plants.
+weather: Cold at sowing and heavy rain with waterlogging.
+harvest: Pick tender pods every second day; pods left on the plant become fibrous and reduce further bearing.
+postharvest: Keep in shade and market the same day.
+lowyield: Yellow vein mosaic on susceptible varieties, borers and delayed picking.
+sustainable: Resistant varieties, intercropping with legumes and mulching.
+
+@crop gourds
+category: vegetables
+scientific: Cucurbitaceae (Momordica, Lagenaria, Luffa, Cucurbita, Trichosanthes, Cucumis)
+names: en=gourd,bitter gourd,bottle gourd,ridge gourd,sponge gourd,snake gourd,ash gourd,pumpkin,cucumber,cucurbit; hi=करेला,लौकी,घिया,तोरई,तुरई,कद्दू,खीरा; te=కాకర,సొరకాయ,బీరకాయ,గుమ్మడి,పొట్లకాయ,దోసకాయ; ta=பாகல்,பாகற்காய்,சுரைக்காய்,பீர்க்கங்காய்,பூசணி,புடலங்காய்,வெள்ளரி; kn=ಹಾಗಲ,ಸೋರೆಕಾಯಿ,ಹೀರೆಕಾಯಿ,ಕುಂಬಳ,ಪಡವಲ,ಸೌತೆಕಾಯಿ; ml=പാവൽ,പാവയ്ക്ക,ചുരയ്ക്ക,പീച്ചിൽ,മത്തൻ,പടവലം,വെള്ളരി
+roman: karela, lauki, turai, kaddu, kheera, kakara, kakarakaya, sorakaya, beerakaya, gummadi, pavakkai, peerkangai, poosani, pudalangai, hagala, sorekayi, heerekayi, kumbala, pavakka, padavalam
+authority: ICAR-IIVR Varanasi, ICAR-IIHR Bengaluru or your state horticultural university
+regions: Grown in every state on small plots, river beds and trellises: bitter gourd, bottle gourd, ridge and sponge gourd, snake gourd, ash gourd, pumpkin and cucumber.
+climate: Warm-season vines needing sunshine; frost and cold stop growth; long humid spells bring mildew.
+soil: Well-drained loams rich in organic matter; river-bed sands in summer.
+season: Summer crop sown January to March and rainy-season crop sown June-July; nearly year-round in the south.
+seed: Recommended variety or hybrid; soak hard seed (bitter gourd, snake gourd) before sowing; seedlings can be raised in trays.
+planting: Sow in pits or on raised beds with wide spacing. Train bitter, ridge, snake and bottle gourd on a bower or trellis for straight, clean fruit.
+stages: Vines flower in 5 to 7 weeks; picking starts from about 50 to 60 days and continues for several weeks.
+special: Pollination and fruit set | Most gourds have separate male and female flowers on the same vine, and insects must pollinate them. Early in the season mostly male flowers appear, which is normal. If small fruits yellow and drop, pollination is often poor: keep bees, avoid spraying when flowers are open, and hand-pollinate on small plots.
+water: Frequent light irrigation in summer; keep water off the vines; drip with mulch works well.
+nutrient: Manure in pits with fertilizer in splits by soil test.
+weeds: Weed around pits early; mulch.
+pest: Fruit fly | Small punctures, then maggots inside young fruit, which rot and drop. The main pest. | Cue-lure traps, collecting and burying damaged fruit daily, bagging fruit on small plots, bait sprays only as advised.
+pest: Red pumpkin beetle | Holes in seedling leaves; grubs damage roots. | Hand collection early in the morning, covering seedlings.
+pest: Leaf miner, aphids and whitefly | Winding tunnels in leaves; curled leaves and virus spread. | Remove mined leaves, sticky traps.
+disease: Downy mildew | Yellow angular patches on the upper leaf with grey-purple growth below in humid weather. | Trellising, wider spacing, avoid wet foliage, timely protection as advised.
+disease: Powdery mildew | White powder on leaves in dry weather with dew. | Tolerant varieties and timely protection.
+disease: Mosaic viruses | Mottled, puckered leaves and warty fruit. | Remove affected vines, manage aphids, weed control.
+disease: Wilt and collar rot | Vines wilt suddenly, often in waterlogged pits. | Drainage, rotation, Trichoderma.
+ipm: Trellising, fruit fly traps and sanitation, protecting bees, rotation and removing virus-affected vines.
+weather: Cold, heavy rain and waterlogging, and heat that favours male flowers.
+harvest: Pick fruits tender at marketable size every few days; over-mature fruit reduces further setting.
+postharvest: Handle gently, keep shaded; pumpkin and ash gourd store for weeks when fully mature.
+lowyield: Fruit fly, poor pollination, mildews and viruses.
+sustainable: Trellis systems, mulching, bee-keeping and trap-based fruit fly control.
+
+@crop leafy_vegetables
+category: vegetables
+scientific: Spinacia oleracea, Beta vulgaris var. bengalensis, Amaranthus spp., Trigonella foenum-graecum, Coriandrum sativum
+names: en=leafy vegetable,leafy green,spinach,palak,amaranthus,amaranth,methi,fenugreek,coriander leaves,coriander,greens$; hi=पालक,चौलाई,मेथी,साग$,धनिया,पत्तेदार सब्ज; te=ఆకుకూర,పాలకూర,తోటకూర,మెంతికూర,కొత్తిమీర,గోంగూర; ta=கீரை,கொத்தமல்லி; kn=ಸೊಪ್ಪು,ಪಾಲಕ್,ದಂಟು,ಮೆಂತ್ಯ,ಕೊತ್ತಂಬರಿ; ml=ചീര,ഇലക്കറി,മല്ലിയില
+roman: chaulai, saag$, dhaniya, akukura, aakukura, palakura, thotakura, gongura, kothimeera, keerai, soppu, cheera$
+authority: ICAR-IIVR Varanasi, ICAR-IIHR Bengaluru or your state horticultural university
+regions: Grown near every town and village: palak (spinach beet), amaranthus, fenugreek (methi), coriander and local greens.
+climate: Palak, methi and coriander prefer cool weather and bolt (flower) quickly in heat; amaranthus is a warm-season green.
+soil: Fertile, well-drained loams rich in organic matter; palak tolerates slightly salty soil.
+season: Palak, methi and coriander are sown from September to February in the plains, and in the rains with suitable varieties; amaranthus from February to September. Sow small plots every 2 to 3 weeks for a steady supply.
+seed: Fresh seed of local or improved varieties; split coriander fruits into halves and soak before sowing.
+planting: Fine raised beds; line sowing is easier to weed than broadcasting; thin crowded seedlings.
+stages: Quick crops: first cutting at about 3 to 5 weeks, with several more cuttings in palak, methi and multi-cut amaranthus.
+water: Light irrigation every few days; use clean water, never sewage, because leaves are eaten.
+nutrient: Well-decomposed manure with small nitrogen applications after each cutting by local advice. Avoid fresh manure and excess nitrogen.
+weeds: Hand weed once or twice early.
+pest: Leaf-eating caterpillars and leaf webber | Holes in leaves; amaranthus leaves webbed together. | Hand removal and frequent cutting; because the crop is harvested within days, avoid chemical sprays unless specifically advised with a safe waiting period.
+pest: Aphids and leaf miner | Colonies under leaves; white tunnels. | Cut and remove affected leaves; neem-based options.
+disease: Leaf spots, white rust and downy mildew | Brown or pale spots, white blisters under amaranthus leaves, grey growth under leaves in cool damp weather. | Wider rows, avoid evening overhead watering, rotation.
+disease: Damping off | Seedlings rot in wet, crowded beds. | Raised beds, thin sowing, less water.
+ipm: Clean seed, rotation, frequent harvest and non-chemical control are usually enough for these short crops.
+weather: Heat causing early flowering, and heavy rain beating down and rotting leaves.
+harvest: Cut tender leaves in the cool morning or evening, leaving the growing base for regrowth.
+postharvest: Wash in clean water, bundle, keep cool and moist and sell the same day.
+lowyield: Old seed, crowded stand, heat and bolting and irregular watering.
+sustainable: Ideal for kitchen gardens and intercropping; high nutrition from little land and water.

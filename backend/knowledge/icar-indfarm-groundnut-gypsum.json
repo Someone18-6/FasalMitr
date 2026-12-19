@@ -1,0 +1,26 @@
+{
+ "id": "icar-indfarm-groundnut-gypsum",
+ "title": "Soil ameliorant gypsum can improve pod yield of groundnut (Indian Farming, April 2024)",
+ "publisher": "ICAR, Indian Farming 74(04): 08-10, Kadirimangalam, Sawargaonkar and Choudhary (ICRISAT)",
+ "url": "https://epubs.icar.org.in/index.php/IndFarm/article/view/110893",
+ "date": "2024-04-12",
+ "crop": "groundnut",
+ "aliases": [
+  "groundnut",
+  "peanut",
+  "moongfali",
+  "verusenaga"
+ ],
+ "region": "India (general groundnut)",
+ "text": {
+  "en": "An article in ICAR's Indian Farming explains that groundnut needs sulphur for oil synthesis and calcium for pod filling and shell formation, and that gypsum is a cheap source of both. It reports that many research trials found gypsum applied during the flowering stage improves pod filling, pod yield and seed quality, and stresses the right dose at the right time."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

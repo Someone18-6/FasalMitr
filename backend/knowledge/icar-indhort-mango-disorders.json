@@ -1,0 +1,25 @@
+{
+ "id": "icar-indhort-mango-disorders",
+ "title": "Physiological disorders in mango and their management (Indian Horticulture, 2021)",
+ "publisher": "ICAR, Indian Horticulture 66(4), V K Singh and S Rajan",
+ "url": "https://epubs.icar.org.in/index.php/IndHort/article/view/117200",
+ "date": "July-August 2021 issue (online 2021-10-26)",
+ "crop": "mango",
+ "aliases": [
+  "mango",
+  "aam",
+  "mamidi"
+ ],
+ "region": "India (general mango)",
+ "text": {
+  "en": "An ICAR Indian Horticulture article lists mango disorders that limit production and quality: black tip, soft nose, clustering (jhumka), fruit drop, internal necrosis, fruit cracking, jelly seed and spongy tissue. On fruit drop it explains that even with profuse fruit set the number of fruits kept to harvest is very low; drop is very high in the early stages of fruit development and continues at a low rate until fruits are more than half size."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

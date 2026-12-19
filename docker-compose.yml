@@ -1,0 +1,86 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      args:
+        WITH_TTS: ${WITH_TTS:-false}
+        WITH_MITHI: ${WITH_MITHI:-false}
+
+    restart: unless-stopped
+
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      start_period: 40s
+      retries: 6
+
+    environment:
+      - STT_ENGINE=${STT_ENGINE:-sarvam}
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+      - SARVAM_STT_MODEL=${SARVAM_STT_MODEL:-saarika:v2.5}
+      - GROQ_STT_MODEL=${GROQ_STT_MODEL:-whisper-large-v3}
+      - WHISPER_MODEL=${WHISPER_MODEL:-base}
+      - DB_PATH=/data/annadata.db
+      - TTS_REF_DIR=/srv/tts_refs
+      - TTS_ENGINE=${TTS_ENGINE:-edge}
+      - EDGE_TTS_RATE=${EDGE_TTS_RATE:-+0%}
+      - INDICF5_URL=${INDICF5_URL:-http://host.docker.internal:8765}
+      - INDICF5_API_TOKEN=${INDICF5_API_TOKEN:-}
+      - INDICF5_TIMEOUT=${INDICF5_TIMEOUT:-240}
+      - MITHI_VOICE=${MITHI_VOICE:-charvi}
+      - HF_TOKEN=${HF_TOKEN:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - GROQ_MODEL=${GROQ_MODEL:-openai/gpt-oss-120b}
+      - GROQ_FALLBACK_MODEL=${GROQ_FALLBACK_MODEL:-llama-3.3-70b-versatile}
+      - KNOWLEDGE_DIR=/srv/knowledge
+      - WHISPER_PRELOAD=${WHISPER_PRELOAD:-false}
+      - TTS_PRELOAD=${TTS_PRELOAD:-false}
+      - TTS_WARMUP=${TTS_WARMUP:-none}
+      - TTS_THREADS=${TTS_THREADS:-4}
+      - WHISPER_THREADS=${WHISPER_THREADS:-0}
+      - WHISPER_TEMPERATURES=${WHISPER_TEMPERATURES:-0,0.4}
+      - WHISPER_WITHOUT_TIMESTAMPS=${WHISPER_WITHOUT_TIMESTAMPS:-true}
+      - AUDIO_NORMALIZE=${AUDIO_NORMALIZE:-true}
+      - WHISPER_HOTWORDS=${WHISPER_HOTWORDS:-false}
+      - INDICF5_HEALTH_TTL=${INDICF5_HEALTH_TTL:-10}
+      - TTS_PREWARM_STATIC=${TTS_PREWARM_STATIC:-false}
+      - CROPKB_K=${CROPKB_K:-4}
+      - MITHI_DEVICE=${MITHI_DEVICE:-}
+      - WHISPER_DIAG_DETECT=${WHISPER_DIAG_DETECT:-false}
+      - WHISPER_MIN_TRANSCRIPT_CONF=${WHISPER_MIN_TRANSCRIPT_CONF:-0.40}
+      - LLM_REASONING_EFFORT=${LLM_REASONING_EFFORT:-low}
+      - LLM_MAX_TOKENS=${LLM_MAX_TOKENS:-1500}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - MAX_UPLOAD_MB=${MAX_UPLOAD_MB:-15}
+      - MAX_AUDIO_SECONDS=${MAX_AUDIO_SECONDS:-90}
+      - STT_MAX_CONCURRENT=${STT_MAX_CONCURRENT:-4}
+      - WHISPER_SCRIPT_RETRY=${WHISPER_SCRIPT_RETRY:-true}
+      - WHISPER_INITIAL_PROMPT=${WHISPER_INITIAL_PROMPT:-false}
+      - TTS_DISK_CACHE=${TTS_DISK_CACHE:-true}
+      - TTS_DISK_CACHE_MAX_MB=${TTS_DISK_CACHE_MAX_MB:-200}
+      - LLM_TOTAL_TIMEOUT=${LLM_TOTAL_TIMEOUT:-45}
+      - CONVO_PIPELINE=${CONVO_PIPELINE:-llm}
+      - CONVO_HISTORY_TURNS=${CONVO_HISTORY_TURNS:-12}
+      - UNDERSTAND_TIMEOUT=${UNDERSTAND_TIMEOUT:-20}
+      - GROQ_UNDERSTAND_MODEL=${GROQ_UNDERSTAND_MODEL:-}
+      - CORS_ORIGINS=${CORS_ORIGINS:-}
+
+    volumes:
+      - annadata-data:/data
+      - model-cache:/root/.cache/huggingface
+      - ./backend/tts_refs:/srv/tts_refs:ro
+      - ./backend/knowledge:/srv/knowledge:ro
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  annadata-data:
+  model-cache:

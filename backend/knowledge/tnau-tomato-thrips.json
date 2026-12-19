@@ -1,0 +1,28 @@
+{
+ "id": "tnau-tomato-thrips",
+ "title": "Tomato thrips: symptoms (TNAU Agritech)",
+ "publisher": "Tamil Nadu Agricultural University (TNAU), Agritech Portal",
+ "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_5.html",
+ "date": "unclear: a search excerpt showed 'Updated on Jun, 2023', the fetched page shows no update date",
+ "crop": "tomato",
+ "aliases": [
+  "tomato",
+  "tamatar",
+  "thakkali"
+ ],
+ "region": "Tamil Nadu (general tomato)",
+ "text": {
+  "en": "TNAU lists thrips damage on tomato as silvery streaks on the leaf surface, premature dropping of flowers and bud necrosis, and notes that thrips carry tomato spotted wilt virus. Measures listed include uprooting and destroying diseased plants and using yellow sticky traps."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page after the corrections listed",
+  "corrections": [
+   "date marked unclear",
+   "the page layout mixes thrips and spider mite; attribution of the non-chemical measures to thrips is inferred from text order"
+  ]
+ }
+}

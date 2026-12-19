@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.db
+.env
+audio_samples/*/*.wav
+audio_samples/*/*.webm
+audio_samples/*/*.m4a
+audio_samples/*/*.mp3
+audio_samples/*/*.ogg

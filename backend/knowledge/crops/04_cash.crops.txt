@@ -1,0 +1,132 @@
+# Cash and fibre crops. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop cotton
+category: cash
+scientific: Gossypium hirsutum, Gossypium arboreum
+names: en=cotton; hi=कपास; te=పత్తి; ta=பருத்தி; kn=ಹತ್ತಿ; ml=പരുത്തി
+roman: kapas, patthi, pathi$, patti panta, paruthi, parutti, hatti$, narma
+authority: ICAR-Central Institute for Cotton Research, Nagpur or your state agricultural university
+regions: Gujarat, Maharashtra, Telangana, Andhra Pradesh, Karnataka, Madhya Pradesh, Haryana, Punjab, Rajasthan and Tamil Nadu.
+climate: Warm crop needing a long frost-free season, plenty of sunshine and about 21 to 30°C. Heavy rain or cloud at flowering and boll opening causes shedding and boll rot.
+soil: Deep black cotton soils and well-drained alluvial and red loams. Poor drainage causes wilting and reddening.
+season: Irrigated cotton in the north is sown in April-May; rainfed cotton in central and southern India is sown with the monsoon in June-July. Avoid very late sowing.
+seed: Buy seed of an approved hybrid or variety from a licensed dealer and keep the bill and packet. Seed is usually sold treated against early sucking pests.
+planting: Sow on ridges or flat beds at the spacing recommended for the hybrid and soil; high-density planting of compact varieties suits shallow soils. Plant the refuge seed supplied with Bt cotton.
+stages: Seedling, squaring (flower buds, from about 35 to 45 days), flowering (from about 55 to 70 days), boll development and boll opening (from about 110 days). The crop stands 150 to 180 days.
+special: Boll development | A boll takes roughly 45 to 60 days from flower to opening. The plant can carry only as many bolls as its leaves, water and nutrients can feed, so stress during flowering and early boll growth makes it shed squares and young bolls. Even supply of moisture and nutrients, and protecting leaves and bolls from pests during this period, decide the yield.
+water: Sensitive stages are squaring, flowering and boll development. Both water shortage and waterlogging at these stages cause shedding. Furrow or alternate-furrow irrigation and drip save water. Stop irrigation as bolls begin to open.
+nutrient: Fertilizer by soil test with nitrogen and potassium split through squaring and flowering. Magnesium, zinc and boron shortages are common in intensively grown cotton.
+deficiency: Magnesium and leaf reddening | Leaves turn red or purplish between green veins, often during boll development, in cool nights, waterlogging or under heavy boll load. | Correct drainage and balanced nutrition as advised locally.
+deficiency: Nitrogen | Pale yellow-green older leaves, small plants, few branches and squares. | Timely split nitrogen.
+deficiency: Boron | Small deformed bolls, shedding of buds, thick brittle leaf stalks with dark rings. | Soil-test-based correction.
+disorder: Shedding of squares, flowers and young bolls | Buds, flowers or small bolls fall. Some shedding is natural. It increases with cloudy or rainy weather, water stress or waterlogging, high temperature, nutrient shortage or excess nitrogen, crowded shady plants, and with pests such as bollworms and sucking insects. Check fallen squares: a small hole or frass points to bollworm, clean yellow shedding points to stress. | Even moisture, drainage after heavy rain, balanced nutrition and pest monitoring; ask the local officer before using any growth regulator.
+disorder: Parawilt (sudden wilt) | Plants suddenly droop within a day or two after heavy rain or irrigation following a dry spell, often with a heavy boll load; roots are not rotten. | Drain water quickly and loosen soil; seek advice quickly as timing matters.
+weeds: Keep the crop clean for the first 60 days with inter-row cultivation and hand weeding.
+pest: Pink bollworm | Flowers that stay closed like a rosette; small exit holes in green bolls; pink larvae and stained, damaged lint inside; bolls open badly. | Timely sowing and timely end of the crop (no ratoon or extended crop), pheromone traps from squaring, destroying rosette flowers and fallen bolls, removing stalks and letting animals graze after final picking.
+pest: American and spotted bollworms | Bored squares and bolls with frass; flared bracts; shed squares. | Pheromone traps, bird perches, hand-picking, conserving natural enemies.
+pest: Whitefly | Tiny white flies under leaves; leaves sticky with honeydew and black sooty mould; spreads leaf curl virus in the north. | Yellow sticky traps, avoiding excess nitrogen and unnecessary early sprays, clean field borders.
+pest: Jassid (leafhopper) | Leaf edges turn yellow then red-brown and curl downwards (hopper burn). | Tolerant hairy-leaved hybrids, treated seed.
+pest: Aphids and thrips | Curled, crinkled young leaves; sticky leaves; silvery patches under leaves in dry spells. | Usually early-season; natural enemies and rain reduce them.
+pest: Mealybug | White cottony insects on stems and shoots, stunted plants. | Remove weed hosts and badly infested plants, control ants.
+disease: Cotton leaf curl (virus) | Upward or downward curling leaves with thick dark veins and small leaf-like growths underneath; stunted plants (northern India). | Tolerant hybrids, timely sowing, whitefly and weed management.
+disease: Boll rot | Bolls turn brown or black and rot in wet, humid weather, especially on dense crops and insect-damaged bolls. | Wider spacing, avoid excess nitrogen, drainage, control of boll-feeding insects.
+disease: Bacterial blight | Angular water-soaked spots on leaves turning brown, black lesions on stems and bolls. | Clean treated seed, tolerant hybrids.
+disease: Wilt and root rot | Plants wilt and die in patches; bark of roots shreds (root rot) or dark streaks inside the stem (wilt). | Rotation, drainage, resistant types, intercropping with moth bean in root rot areas.
+ipm: Use a recommended hybrid, sow on time across the village, avoid excess nitrogen, grow border or intercrops (cowpea, maize, sorghum), protect natural enemies by not spraying in the first 60 days unless really needed, use pheromone and sticky traps for monitoring, scout twice a week, and end the crop on time with stalks removed to break the pink bollworm cycle.
+weather: Dry spells, heavy rain and waterlogging, cloudy humid weather at flowering, and rain at boll opening that stains lint.
+harvest: Pick fully opened, dry bolls in the morning after dew dries, in several pickings. Keep cotton free of leaf trash and keep damaged or stained cotton separate.
+postharvest: Dry picked cotton in shade and store on a clean, dry floor or in cloth bags, not in plastic fertilizer bags, to avoid contamination. Sell different grades separately.
+lowyield: Late sowing, poor plant stand, shedding from stress, pink bollworm and sucking pests, nutrient imbalance, waterlogging and extending the crop too long.
+sustainable: High-density planting on shallow soils, drip and mulching, intercropping with pulses, ending the crop on time and returning shredded stalks to the soil.
+
+@crop sugarcane
+category: cash
+scientific: Saccharum officinarum
+names: en=sugarcane,sugar cane; hi=गन्ना,ईख$; te=చెరకు,చెరుకు; ta=கரும்பு; kn=ಕಬ್ಬು,ಕಬ್ಬಿನ; ml=കരിമ്പ്
+roman: ganna$, ganne$, cheraku, cheruku, karumbu, kabbu$, karimbu, oos$
+authority: ICAR-Indian Institute of Sugarcane Research, Lucknow, ICAR-Sugarcane Breeding Institute, Coimbatore or your state agricultural university
+regions: Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu, Gujarat, Bihar, Andhra Pradesh, Haryana and Punjab.
+climate: Long-duration crop needing warm, humid weather for growth and cool, dry, sunny weather for ripening.
+soil: Deep, well-drained loams rich in organic matter. It tolerates heavier soils with drainage; salty or waterlogged soils reduce yield and juice quality.
+season: In the north: spring planting (February-March) and autumn planting (October). In the south and west: planting from December to March, with pre-seasonal (October-November) and adsali (July-August) planting in Maharashtra.
+seed: Use setts from a healthy 8 to 10 month old seed crop free of red rot, smut and ratoon stunting. Cut two- or three-budded setts or single-bud chips, and treat them (hot water or fungicide treatment as advised) before planting.
+special: Planting methods | Ridge and furrow planting is common under irrigation; trench planting suits deep soils and prevents lodging; paired-row planting fits drip irrigation; raising single-bud settlings in trays and transplanting (SSI) saves seed cane and gives a uniform stand. Place setts end to end with buds facing sideways and cover lightly.
+planting: Deep ploughing, levelling and furrows or trenches at the row spacing suited to the variety and machinery. Wider rows allow intercrops such as pulses, vegetables or potato in the first 3 months.
+stages: Germination (first 5 to 6 weeks), tillering (up to about 4 months), grand growth (about 4 to 9 months) and maturity or ripening. A plant crop takes 10 to 14 months.
+water: Germination and tillering need frequent light irrigation; grand growth needs the most water; irrigation is reduced during ripening. Drip irrigation, trash mulching and alternate-furrow irrigation save a lot of water. Drain fields in the monsoon.
+nutrient: A heavy feeder: organic manure or pressmud at planting and fertilizer by soil test, with nitrogen in splits finished by about 4 months so ripening is not delayed. Iron and zinc shortages are common in calcareous soils.
+deficiency: Iron | Young leaves pale yellow to white between the veins, mainly in ratoon crops and calcareous soils. | Correction as advised locally; improve drainage.
+weeds: Slow early growth leaves the field open for 3 to 4 months: hoe and weed several times, use trash mulch between rows and grow a short intercrop.
+special: Earthing up and propping | Partial earthing up at about 2 months and full earthing up at about 4 months support the cane and suppress late tillers. Tie tall canes together (propping) with their own dry leaves to prevent lodging.
+special: Ratoon management | After harvest, cut stubble close to the ground with a sharp tool (stubble shaving), loosen the soil beside the rows (off-barring), fill gaps with settlings, apply manure and fertilizer early and irrigate. Keep trash as mulch between rows. Ratoons need nitrogen earlier than the plant crop. Do not ratoon a field that had red rot, smut or grassy shoot.
+pest: Early shoot borer | Dead hearts in young shoots in the first 3 months, mostly in hot dry weather. | Trash mulching, light frequent irrigation, light earthing up, removing dead hearts, release of egg parasitoids (Trichogramma) where available.
+pest: Top borer and internode borer | Shot holes and a dried top shoot with bunchy side shoots; bored internodes with frass. | Removing affected shoots, detrashing, parasitoid releases, avoiding excess nitrogen.
+pest: Woolly aphid, pyrilla and whitefly | White woolly masses or hopping straw-coloured insects under leaves, with sticky honeydew and black sooty mould. | Protect natural enemies, avoid lodging and excess nitrogen, detrash.
+pest: White grub and termites | Clumps yellow, dry and pull out easily with eaten roots or setts. | Collect beetles at first rains, flood furrows where possible, healthy setts.
+disease: Red rot | Third or fourth leaf from the top yellows and dries; when the cane is split, the inside is red with white cross-bands and a sour smell. | Resistant varieties, healthy treated setts, uproot and burn affected clumps, do not ratoon, rotate crops, avoid water flowing from infected fields.
+disease: Smut | A long black whip-like structure emerges from the top of the shoot; thin grassy canes. | Healthy setts, remove whips carefully in a bag before they burst, do not ratoon affected fields.
+disease: Wilt | Canes become light and hollow, leaves dry; inside is dull brown with boat-shaped cavities. | Healthy seed, drainage, rotation.
+disease: Grassy shoot and ratoon stunting | Many thin, pale, grass-like tillers; or stunted ratoons with thin canes. | Heat-treated or tissue-culture seed cane, rogue out affected clumps, clean cutting tools.
+ipm: Healthy treated seed cane from a seed nursery, resistant varieties, trash mulching, detrashing, parasitoid releases, rogueing diseased clumps and limiting ratoons.
+weather: Drought in summer, waterlogging in the monsoon, lodging in wind and rain, and frost in the north.
+special: Maturity and ripening | Cane is ripe when lower leaves dry, the cane gives a metallic sound when tapped, buds swell, and the juice is equally sweet at the top and bottom of the cane (checked with a hand refractometer, usually by the sugar mill). Early, mid and late varieties ripen at different ages.
+harvest: Harvest at peak maturity by cutting at ground level with a sharp tool; remove tops and trash. Harvesting immature or over-mature cane, or cutting high, loses sugar and weight.
+postharvest: Deliver cane to the mill or crusher as soon as possible, ideally within a day, because sugar is lost quickly after cutting, especially in hot weather. Keep cut cane shaded.
+lowyield: Poor quality setts and gaps, too many ratoons, late planting, water stress in grand growth, waterlogging, borers, red rot and late or excess nitrogen.
+sustainable: Drip irrigation, trash mulching instead of burning, single-bud settlings, intercropping, green manuring between crops and limiting ratoons to one or two.
+
+@crop jute
+category: cash
+scientific: Corchorus olitorius, Corchorus capsularis
+names: en=jute; hi=जूट,पटसन; te=జనుము,జూట్; ta=சணல்; kn=ಸೆಣಬು; ml=ചണം
+roman: patsan, paat$, janumu, sanal$
+authority: ICAR-Central Research Institute for Jute and Allied Fibres, Barrackpore or your state agricultural university
+regions: West Bengal (most of the crop), Bihar, Assam, Odisha and Meghalaya.
+climate: Hot, humid weather with frequent rain during growth; about 24 to 37°C.
+soil: Fertile alluvial loams of river plains. Tossa jute does not stand waterlogging; white jute tolerates some standing water later in growth.
+season: Sown from March to May with pre-monsoon showers and harvested from July to September.
+seed: Certified seed; treated seed.
+planting: Fine seedbed; line sowing with a seed drill gives easier weeding and better fibre than broadcasting. Thin plants at 3 and 5 weeks.
+stages: Grown for stem fibre and harvested at about 100 to 120 days, at the small-pod stage.
+water: Mostly rainfed; an irrigation at sowing and in early dry spells helps establishment.
+nutrient: Nitrogen, phosphorus and potassium by soil test; nitrogen in splits after weeding.
+weeds: Weeding takes the most labour: weed and thin together at 3 and 5 weeks; line sowing allows wheel hoes.
+pest: Semilooper | Top leaves eaten by green looping caterpillars. | Bird perches, hand collection.
+pest: Yellow mite | Young leaves curl down, turn coppery brown and drop in hot dry spells. | Rain reduces it; get local advice if severe.
+pest: Stem weevil | Small knots on the stem that break the fibre. | Clean cultivation.
+disease: Stem rot | Brown to black lesions on the stem, plants break and die; also seedling blight and root rot. | Treated seed, rotation, liming acid soils as advised, drainage.
+ipm: Treated seed, line sowing, rotation with rice or pulses and avoiding waterlogging in tossa jute.
+weather: Drought at sowing, and floods or cyclones before harvest.
+harvest: Cut at the small-pod stage: earlier gives fine but less fibre, later gives coarse fibre. Leave bundles in the field for a few days to shed leaves.
+postharvest: Ret the bundles in clean, slow-moving water for about 2 to 3 weeks until the fibre separates easily, then strip, wash in clean water and dry on bamboo rails. Poor retting water gives dark, weak fibre.
+lowyield: Late sowing, dense unthinned stand, weeds, stem rot and poor retting.
+sustainable: Leaf fall returns organic matter; improved retting with microbial cultures needs less water.
+
+@crop tea
+category: cash
+scientific: Camellia sinensis
+names: en=tea; hi=चाय; te=తేయాకు,టీ తోట; ta=தேயிலை; kn=ಚಹಾ,ಟೀ ತೋಟ; ml=തേയില,ചായ
+roman: chai$, chaay, theyilai, theyila
+authority: Tea Research Association (Tocklai), UPASI Tea Research Foundation or the Tea Board of India
+regions: Assam, West Bengal (Darjeeling, Dooars, Terai), Tamil Nadu (Nilgiris, Anamalais), Kerala (Munnar, Wayanad) and Karnataka.
+climate: Needs high, well-distributed rainfall, high humidity and mild temperatures; it does not tolerate frost or long droughts.
+soil: Deep, well-drained, acidic soils rich in organic matter on slopes. It fails on alkaline or waterlogged soil.
+season: Planting is done at the start of the rains. Plucking continues for most of the year in the south and from March to November in the north-east.
+seed: Planted from nursery-raised clonal cuttings or seedlings of recommended clones.
+planting: Contour planting on slopes with drains and shade trees; young plants are mulched and trained to a low spreading frame.
+stages: A perennial bush that comes into bearing in about 3 years and is pruned in a cycle of several years to keep it at plucking height.
+special: Pruning and plucking | Bushes are pruned at intervals to renew growth, then tipped to form a level plucking table. Pluck two leaves and a bud at regular short intervals; coarse or irregular plucking lowers quality and yield.
+water: Rainfed in most estates; irrigation or mulching in the dry months helps young tea and prevents drought loss.
+nutrient: Regular nitrogen and potassium by soil and leaf analysis; soil must stay acidic.
+weeds: Mulching, shade and hand weeding around young plants; cover closes over weeds in mature tea.
+pest: Tea mosquito bug | Brown to black sunken spots on tender shoots and leaves; shoots dry. | Regular plucking, shade regulation, pruning of affected shoots.
+pest: Red spider mite | Upper leaf surface turns reddish-bronze in dry weather. | Shade, irrigation or rain; avoid dusty roadsides.
+pest: Looper and other caterpillars | Leaves eaten. | Hand collection, light traps.
+disease: Blister blight | Pale translucent spots that swell into white blisters on young leaves in wet, misty weather. | Shade regulation, shorter plucking rounds; protective sprays only as advised by the Tea Board or research station.
+disease: Root diseases | Bushes die in patches. | Remove and destroy affected bushes with roots, improve drainage.
+ipm: Healthy clones, shade and drainage management, regular plucking and pruning, and only approved plant protection products, because tea has strict residue limits.
+weather: Drought, hail, frost in high-elevation valleys and landslides in heavy rain.
+harvest: Pluck two leaves and a bud; send leaf to the factory the same day without crushing or heating it.
+postharvest: Keep plucked leaf loose, cool and shaded in baskets or mesh bags and deliver within hours.
+lowyield: Old bushes with gaps, poor pruning and plucking, wrong soil reaction, drought and pest damage.
+sustainable: Shade trees, mulching, soil conservation on slopes and careful use of approved inputs only.

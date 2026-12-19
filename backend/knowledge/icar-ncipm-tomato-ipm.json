@@ -1,0 +1,25 @@
+{
+ "id": "icar-ncipm-tomato-ipm",
+ "title": "Integrated pest management approaches against major insect pests and diseases of tomato (Indian Horticulture, 2023)",
+ "publisher": "ICAR-National Research Centre for Integrated Pest Management (NCIPM), in Indian Horticulture",
+ "url": "https://epubs.icar.org.in/index.php/IndHort/article/view/125318",
+ "date": "January-February 2023 issue, pp. 39-42",
+ "crop": "tomato",
+ "aliases": [
+  "tomato",
+  "tamatar",
+  "thakkali"
+ ],
+ "region": "India (general tomato)",
+ "text": {
+  "en": "ICAR-NCIPM reports from a baseline survey that tomato farmers often spray on a calendar, as many as 25 to 30 rounds of mixed chemical pesticides in a season, with various harmful effects. It presents integrated pest management, combined with good agricultural practices, as the alternative to depending on pesticides alone."
+ },
+ "source_type": "institutional web page / article",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-12-10",
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

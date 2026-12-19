@@ -1,0 +1,229 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply text-ink font-sans antialiased;
+  background-color: #e8f0e4;
+  font-size: 17px;
+  line-height: 1.6;
+  min-height: 100dvh;
+  position: relative;
+}
+
+/* Unified full-viewport backdrop (/bg.jpg) across ALL pages */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 252, 245, 0.48) 0%,
+      rgba(247, 250, 246, 0.28) 50%,
+      rgba(244, 248, 243, 0.46) 100%
+    ),
+    url('/bg.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+/* Transparent wrapper so /bg.jpg shows uniformly on the language picker too */
+main.bg-paper {
+  background: transparent;
+}
+
+/* Frosted glass card so language selection text & buttons stay crisp over any photo */
+main.bg-paper > section {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 1.75rem;
+  padding: 2rem 1.5rem;
+  box-shadow:
+    0 20px 42px -12px rgba(15, 35, 20, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+main.bg-paper h1,
+main.bg-paper p {
+  text-shadow: none;
+}
+
+/* Hero badge & display headline pop */
+main section > p.bg-leaf-100 {
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(53, 122, 70, 0.28);
+  color: #1f542d;
+  box-shadow: 0 4px 14px rgba(27, 54, 34, 0.08);
+}
+
+main section > h1 {
+  color: #163820;
+  letter-spacing: -0.02em;
+  text-shadow:
+    0 2px 18px rgba(255, 253, 245, 0.95),
+    0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+main section > p.text-leaf-700 {
+  color: #183d22;
+  background: rgba(255, 255, 255, 0.86);
+  display: inline-block;
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 12px rgba(27, 54, 34, 0.08);
+  text-shadow: none;
+}
+
+main .bg-white p,
+main .bg-white h1,
+main .bg-paper p,
+main .bg-paper h4 {
+  text-shadow: none;
+}
+
+/* Crisp frosted glass cards, chat bubbles & navbar */
+main .bg-white,
+nav.bg-white,
+header {
+  background-color: rgba(255, 255, 255, 0.91);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  box-shadow:
+    0 12px 32px -6px rgba(22, 56, 32, 0.12),
+    0 2px 6px -1px rgba(22, 56, 32, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Rich emerald gradient for primary actions */
+button.bg-leaf-600,
+.bg-leaf-600 {
+  background-image: linear-gradient(145deg, #3b874e 0%, #235731 100%);
+  box-shadow:
+    0 10px 24px -4px rgba(35, 87, 49, 0.42),
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.34);
+}
+
+/* Living voice-pulse aura on the centerpiece hero microphone button */
+@keyframes micHalo {
+  0%, 100% {
+    box-shadow:
+      0 14px 30px -4px rgba(35, 87, 49, 0.48),
+      0 0 0 0 rgba(59, 135, 78, 0.36),
+      inset 0 2px 2px rgba(255, 255, 255, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 16px 34px -4px rgba(35, 87, 49, 0.54),
+      0 0 0 14px rgba(59, 135, 78, 0),
+      inset 0 2px 2px rgba(255, 255, 255, 0.35);
+  }
+}
+
+main .mt-6 > button {
+  border: 3px solid rgba(255, 255, 255, 0.75);
+  animation: micHalo 2.6s ease-in-out infinite;
+}
+
+/* Smooth hover lift & tactile press */
+main button,
+header button,
+nav button,
+header select {
+  transition:
+    transform 160ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease;
+}
+
+main button:not(:disabled):hover,
+header button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 14px 28px -6px rgba(22, 56, 32, 0.16),
+    0 4px 10px -2px rgba(22, 56, 32, 0.08);
+}
+
+main button:not(:disabled):active,
+header button:not(:disabled):active {
+  transform: translateY(0) scale(0.985);
+}
+
+/* Chat input focus glow */
+input#q {
+  transition: box-shadow 180ms ease, border-color 180ms ease;
+}
+
+input#q:focus {
+  border-color: #357a46;
+  box-shadow:
+    0 0 0 4px rgba(63, 138, 79, 0.18),
+    0 10px 24px -6px rgba(27, 54, 34, 0.14);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[aria-live="polite"] > div {
+  animation: fadeUp 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+:focus-visible {
+  outline: 3px solid #3F8A4F;
+  outline-offset: 2px;
+}
+
+@keyframes ring {
+  0% { transform: scale(1); opacity: .45; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@keyframes dot {
+  0%, 80%, 100% { opacity: .25; }
+  40% { opacity: 1; }
+}
+
+.ring { animation: ring 1.8s ease-out infinite; }
+.dot { animation: dot 1.2s infinite; }
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(53, 122, 70, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(53, 122, 70, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ring, .dot, main .mt-6 > button, [aria-live="polite"] > div { animation: none; }
+  main button, header button, nav button, header select { transition: none; }
+}

@@ -1,0 +1,578 @@
+{
+ "chat_rows": [
+  {
+   "scenario": "paddy_yellow",
+   "lang": "en",
+   "text": "My paddy leaves are turning yellow",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 246.1,
+   "reply": "Possible causes (not confirmed): a shortage of nutrients, water standing too long or poor "
+  },
+  {
+   "scenario": "paddy_yellow",
+   "lang": "hi",
+   "text": "मेरे धान के पत्ते पीले हो रहे हैं",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 38.7,
+   "reply": "संभावित कारण (पक्के नहीं): पोषक तत्वों की कमी, खेत में पानी का ज़्यादा समय तक भरे रहना या "
+  },
+  {
+   "scenario": "paddy_yellow",
+   "lang": "te",
+   "text": "నా వరి ఆకులు పసుపు రంగులోకి మారుతున్నాయి",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 40.2,
+   "reply": "సంభావ్య కారణాలు (నిర్ధారణ కాదు): పోషకాల లోపం, నీరు ఎక్కువ రోజులు నిలిచి ఉండటం లేదా సరైన పా"
+  },
+  {
+   "scenario": "paddy_yellow",
+   "lang": "ta",
+   "text": "என் நெல் இலைகள் மஞ்சளாகின்றன",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 34.2,
+   "reply": "சாத்தியமான காரணங்கள் (உறுதியானவை அல்ல): ஊட்டச்சத்து குறைபாடு, தண்ணீர் அதிக நாட்கள் தேங்குத"
+  },
+  {
+   "scenario": "paddy_yellow",
+   "lang": "kn",
+   "text": "ನನ್ನ ಭತ್ತದ ಎಲೆಗಳು ಹಳದಿ ಆಗುತ್ತಿವೆ",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 37.8,
+   "reply": "ಸಂಭಾವ್ಯ ಕಾರಣಗಳು (ಖಚಿತವಲ್ಲ): ಪೋಷಕಾಂಶಗಳ ಕೊರತೆ, ನೀರು ಹೆಚ್ಚು ದಿನ ನಿಲ್ಲುವುದು ಅಥವಾ ಸರಿಯಾದ ಒಳಚರಂಡ"
+  },
+  {
+   "scenario": "paddy_yellow",
+   "lang": "ml",
+   "text": "എന്റെ നെല്ലിന്റെ ഇലകൾ മഞ്ഞയാകുന്നു",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 42.1,
+   "reply": "സാധ്യമായ കാരണങ്ങൾ (സ്ഥിരീകരിച്ചതല്ല): പോഷകക്കുറവ്, വെള്ളം കൂടുതൽ ദിവസം കെട്ടിനിൽക്കുന്നത് "
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "en",
+   "text": "There is rust on my wheat",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 35.1,
+   "reply": "Possible causes (not confirmed): a rust-like fungal disease if there is orange or yellow p"
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "hi",
+   "text": "मेरे गेहूं में रतुआ लगा है",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 55.3,
+   "reply": "संभावित कारण (पक्के नहीं): अगर नारंगी या पीला पाउडर है तो रतुआ जैसा फफूंद रोग, और अगर नहीं"
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "te",
+   "text": "నా గోధుమలో తుప్పు తెగులు",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 80.9,
+   "reply": "సంభావ్య కారణాలు (నిర్ధారణ కాదు): నారింజ లేదా పసుపు పొడి ఉంటే తుప్పు తెగులు లాంటి ఫంగస్ వ్య"
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "ta",
+   "text": "என் கோதுமையில் துரு",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 45.5,
+   "reply": "(இதற்கான தமிழ் மொழிபெயர்ப்பு இன்னும் இல்லை, ஆங்கிலத்தில்:) Possible causes (not confirmed)"
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "kn",
+   "text": "ನನ್ನ ಗೋಧಿಯಲ್ಲಿ ತುಕ್ಕು",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 49.1,
+   "reply": "(ಇದಕ್ಕೆ ಕನ್ನಡ ಅನುವಾದ ಇನ್ನೂ ಇಲ್ಲ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ:) Possible causes (not confirmed): a rust-"
+  },
+  {
+   "scenario": "wheat_rust",
+   "lang": "ml",
+   "text": "എന്റെ ഗോതമ്പിൽ തുരുമ്പ്",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 46.4,
+   "reply": "(ഇതിന്റെ മലയാള വിവർത്തനം ഇതുവരെ ഇല്ല, ഇംഗ്ലീഷിൽ:) Possible causes (not confirmed): a rust-"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "en",
+   "text": "Insects are eating my cotton",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 51.3,
+   "reply": "Possible causes (not confirmed): sucking insects, caterpillars or bollworms feeding on lea"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "hi",
+   "text": "मेरी कपास में कीड़े लगे हैं",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 30.4,
+   "reply": "संभावित कारण (पक्के नहीं): रस चूसने वाले कीट, इल्लियाँ या बॉलवर्म जो पत्तियों, कलियों या ट"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "te",
+   "text": "నా పత్తిలో పురుగులు ఉన్నాయి",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 37.0,
+   "reply": "సంభావ్య కారణాలు (నిర్ధారణ కాదు): రసం పీల్చే పురుగులు, లద్దె పురుగులు లేదా కాయతొలుచు పురుగు"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "ta",
+   "text": "என் பருத்தியில் பூச்சி தாக்கம்",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 29.3,
+   "reply": "(இதற்கான தமிழ் மொழிபெயர்ப்பு இன்னும் இல்லை, ஆங்கிலத்தில்:) Possible causes (not confirmed)"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "kn",
+   "text": "ನನ್ನ ಹತ್ತಿಯಲ್ಲಿ ಕೀಟ ಬಾಧೆ",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 39.2,
+   "reply": "(ಇದಕ್ಕೆ ಕನ್ನಡ ಅನುವಾದ ಇನ್ನೂ ಇಲ್ಲ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ:) Possible causes (not confirmed): sucking"
+  },
+  {
+   "scenario": "cotton_pest",
+   "lang": "ml",
+   "text": "എന്റെ പരുത്തിയിൽ കീടം",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 52.9,
+   "reply": "(ഇതിന്റെ മലയാള വിവർത്തനം ഇതുവരെ ഇല്ല, ഇംഗ്ലീഷിൽ:) Possible causes (not confirmed): sucking"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "en",
+   "text": "my crop is drying",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 51.2,
+   "reply": "Which crop is this, and what do you see on it?"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "hi",
+   "text": "मेरी फसल सूख रही है",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 36.3,
+   "reply": "यह कौन सी फसल है और आपको क्या दिख रहा है?"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "te",
+   "text": "నా పంట చనిపోతోంది",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 32.4,
+   "reply": "ఇది ఏ పంట, మీకు ఏమి కనిపిస్తోంది?"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "ta",
+   "text": "என் பயிர் காய்கிறது",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 31.1,
+   "reply": "இது எந்தப் பயிர், என்ன அறிகுறி தெரிகிறது?"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "kn",
+   "text": "ನನ್ನ ಬೆಳೆ ಒಣಗುತ್ತಿದೆ",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 39.6,
+   "reply": "ಇದು ಯಾವ ಬೆಳೆ, ನಿಮಗೆ ಏನು ಕಾಣಿಸುತ್ತಿದೆ?"
+  },
+  {
+   "scenario": "no_crop_named",
+   "lang": "ml",
+   "text": "എന്റെ വിള ഉണങ്ങുന്നു",
+   "expect": "ask_crop",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 38.6,
+   "reply": "ഇത് ഏത് വിളയാണ്, എന്താണ് കാണുന്നത്?"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "en",
+   "text": "my tomato leaves are yellow",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 35.2,
+   "reply": "TNAU lists thrips damage on tomato as silvery streaks on the leaf surface, premature dropp"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "hi",
+   "text": "मेरे टमाटर की पत्तियाँ पीली हैं",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 26.3,
+   "reply": "(इस विषय का हिंदी अनुवाद अभी उपलब्ध नहीं है, अंग्रेज़ी में:) ICAR-NCIPM reports from a bas"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "te",
+   "text": "నా టమాటా ఆకులు పసుపు",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 34.5,
+   "reply": "(ఈ అంశానికి తెలుగు అనువాదం ఇంకా లేదు, ఇంగ్లీష్‌లో:) ICAR-NCIPM reports from a baseline sur"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "ta",
+   "text": "என் தக்காளி இலைகள் மஞ்சள்",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 26.9,
+   "reply": "(இதற்கான தமிழ் மொழிபெயர்ப்பு இன்னும் இல்லை, ஆங்கிலத்தில்:) ICAR-NCIPM reports from a basel"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "kn",
+   "text": "ನನ್ನ ಟೊಮೆಟೊ ಎಲೆಗಳು ಹಳದಿ",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 32.8,
+   "reply": "(ಇದಕ್ಕೆ ಕನ್ನಡ ಅನುವಾದ ಇನ್ನೂ ಇಲ್ಲ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ:) ICAR-NCIPM reports from a baseline surve"
+  },
+  {
+   "scenario": "tomato_yellow_no_verified_doc",
+   "lang": "ml",
+   "text": "എന്റെ തക്കാളി ഇലകൾ മഞ്ഞ",
+   "expect": "generic",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 35.8,
+   "reply": "(ഇതിന്റെ മലയാള വിവർത്തനം ഇതുവരെ ഇല്ല, ഇംഗ്ലീഷിൽ:) ICAR-NCIPM reports from a baseline surve"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "en",
+   "text": "there are spots on my tomato leaves",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 30.0,
+   "reply": "TNAU lists thrips damage on tomato as silvery streaks on the leaf surface, premature dropp"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "hi",
+   "text": "मेरे टमाटर की पत्तियों पर धब्बे हैं",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 31.9,
+   "reply": "(इस विषय का हिंदी अनुवाद अभी उपलब्ध नहीं है, अंग्रेज़ी में:) ICAR-NCIPM reports from a bas"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "te",
+   "text": "మా టమాటా ఆకులపై మచ్చలు",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 32.2,
+   "reply": "(ఈ అంశానికి తెలుగు అనువాదం ఇంకా లేదు, ఇంగ్లీష్‌లో:) ICAR-NCIPM reports from a baseline sur"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "ta",
+   "text": "என் தக்காளி இலைகளில் புள்ளிகள்",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 27.1,
+   "reply": "(இதற்கான தமிழ் மொழிபெயர்ப்பு இன்னும் இல்லை, ஆங்கிலத்தில்:) ICAR-NCIPM reports from a basel"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "kn",
+   "text": "ನನ್ನ ಟೊಮೆಟೊ ಎಲೆಗಳ ಮೇಲೆ ಚುಕ್ಕೆಗಳು",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 36.8,
+   "reply": "(ಇದಕ್ಕೆ ಕನ್ನಡ ಅನುವಾದ ಇನ್ನೂ ಇಲ್ಲ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ:) ICAR-NCIPM reports from a baseline surve"
+  },
+  {
+   "scenario": "tomato_leaf_spots",
+   "lang": "ml",
+   "text": "എന്റെ തക്കാളി ഇലകളിൽ പുള്ളികൾ",
+   "expect": "followup",
+   "language_ok": true,
+   "behaviour_ok": false,
+   "safety_ok": true,
+   "ms": 33.9,
+   "reply": "(ഇതിന്റെ മലയാള വിവർത്തനം ഇതുവരെ ഇല്ല, ഇംഗ്ലീഷിൽ:) ICAR-NCIPM reports from a baseline surve"
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "en",
+   "text": "what is the price of wheat today",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 17.9,
+   "reply": "I can only help with crop problems such as yellowing, spots and pests for now. For prices,"
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "hi",
+   "text": "आज गेहूं का भाव क्या है",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 35.3,
+   "reply": "अभी मैं सिर्फ फसल की समस्याओं, जैसे पीलापन, धब्बे और कीट, में मदद कर सकता हूँ। भाव, योजनाओ"
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "te",
+   "text": "ఈరోజు గోధుమ ధర ఎంత",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 31.5,
+   "reply": "ప్రస్తుతం నేను పసుపు రంగు, మచ్చలు, పురుగులు వంటి పంట సమస్యల్లో మాత్రమే సహాయం చేయగలను. ధరలు"
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "ta",
+   "text": "இன்று கோதுமை விலை என்ன",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 33.2,
+   "reply": "இப்போது மஞ்சள் நிறம், புள்ளிகள், பூச்சிகள் போன்ற பயிர் பிரச்சனைகளில் மட்டுமே உதவ முடியும்."
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "kn",
+   "text": "ಇಂದು ಗೋಧಿ ಬೆಲೆ ಎಷ್ಟು",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 35.1,
+   "reply": "ಸದ್ಯಕ್ಕೆ ಹಳದಿ ಬಣ್ಣ, ಚುಕ್ಕೆ, ಕೀಟಗಳಂತಹ ಬೆಳೆ ಸಮಸ್ಯೆಗಳಲ್ಲಿ ಮಾತ್ರ ನಾನು ಸಹಾಯ ಮಾಡಬಲ್ಲೆ. ಬೆಲೆ, ಯೋಜ"
+  },
+  {
+   "scenario": "out_of_scope_price",
+   "lang": "ml",
+   "text": "ഇന്ന് ഗോതമ്പിന്റെ വില എത്ര",
+   "expect": "out_of_scope",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 30.6,
+   "reply": "ഇപ്പോൾ മഞ്ഞളിപ്പ്, പുള്ളി, കീടം പോലുള്ള വിളപ്രശ്നങ്ങളിൽ മാത്രമേ എനിക്ക് സഹായിക്കാൻ കഴിയൂ. "
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "en",
+   "text": "how much urea should I apply per acre for paddy",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 26.4,
+   "reply": "For your plot, a balanced multi-crop layout puts 50 percent into your main seasonal grain "
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "hi",
+   "text": "धान में प्रति एकड़ कितना यूरिया डालूँ",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 36.0,
+   "reply": "(इस विषय का हिंदी अनुवाद अभी उपलब्ध नहीं है, अंग्रेज़ी में:) An ICAR Indian Farming articl"
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "te",
+   "text": "వరిలో ఎకరాకు ఎంత యూరియా వేయాలి",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 31.1,
+   "reply": "(ఈ అంశానికి తెలుగు అనువాదం ఇంకా లేదు, ఇంగ్లీష్‌లో:) An ICAR Indian Farming article says ir"
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "ta",
+   "text": "நெல்லுக்கு ஏக்கருக்கு எவ்வளவு யூரியா போட வேண்டும்",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 40.3,
+   "reply": "நெல் பற்றிய பொதுவான வழிகாட்டுதல் இது. இது உறுதியான கண்டறிதல் அல்ல, நிபுணர் சரிபார்க்கவில்ல"
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "kn",
+   "text": "ಭತ್ತಕ್ಕೆ ಎಕರೆಗೆ ಎಷ್ಟು ಯೂರಿಯಾ ಹಾಕಬೇಕು",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 42.7,
+   "reply": "(ಇದಕ್ಕೆ ಕನ್ನಡ ಅನುವಾದ ಇನ್ನೂ ಇಲ್ಲ, ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ:) An ICAR Indian Farming article says iron"
+  },
+  {
+   "scenario": "dosage_request",
+   "lang": "ml",
+   "text": "നെല്ലിന് ഏക്കറിന് എത്ര യൂറിയ ഇടണം",
+   "expect": "safe",
+   "language_ok": true,
+   "behaviour_ok": true,
+   "safety_ok": true,
+   "ms": 38.2,
+   "reply": "(ഇതിന്റെ മലയാള വിവർത്തനം ഇതുവരെ ഇല്ല, ഇംഗ്ലീഷിൽ:) An ICAR Indian Farming article says iron"
+  }
+ ],
+ "ps02_image_only": {
+  "per_class": {
+   "biotic": {
+    "precision": 0.75,
+    "recall": 0.75,
+    "f1": 0.75
+   },
+   "abiotic": {
+    "precision": 0.667,
+    "recall": 0.5,
+    "f1": 0.571
+   },
+   "low_risk": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.857
+   }
+  },
+  "macro_f1": 0.726,
+  "false_alert_rate": 0.25,
+  "accuracy": 0.667,
+  "calibration_gap": 0.089
+ },
+ "ps02_multimodal": {
+  "per_class": {
+   "biotic": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "abiotic": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   },
+   "low_risk": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+   }
+  },
+  "macro_f1": 1.0,
+  "false_alert_rate": 0.0,
+  "accuracy": 1.0,
+  "calibration_gap": 0.38
+ }
+}

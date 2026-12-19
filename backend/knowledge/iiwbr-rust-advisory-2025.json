@@ -1,0 +1,24 @@
+{
+ "id": "iiwbr-rust-advisory-2025",
+ "title": "ICAR-IIWBR warns farmers against rust diseases in wheat (Krishak Jagat / global-agriculture.com report)",
+ "publisher": "Krishak Jagat (global-agriculture.com), reporting an ICAR-IIWBR advisory (news report)",
+ "url": "https://www.global-agriculture.com/farming-agriculture/icar-iiwbr-warns-farmers-against-rust-diseases-in-wheat-crop/",
+ "date": "11 March 2025",
+ "crop": "wheat",
+ "symptom": [
+  "yellow",
+  "rust"
+ ],
+ "region": "wheat-growing regions of India",
+ "source_type": "news report",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "A report dated 11 March 2025 says ICAR-IIWBR, Karnal advised wheat farmers to make frequent field visits to detect early signs of stripe (yellow) rust, brown rust and black rust. Spray advice in that report is not stored here."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}

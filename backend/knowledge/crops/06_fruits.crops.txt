@@ -1,0 +1,310 @@
+# Fruits. General reference text written for Annadaatha; NOT source-verified. No doses, no product names.
+
+@crop mango
+category: fruits
+scientific: Mangifera indica
+names: en=mango; hi=आम$; te=మామిడి; ta=மாம்பழ,மாமரம்,மா மரம்,மாங்காய்,மாங்கனி,மாந்தோப்பு; kn=ಮಾವು,ಮಾವಿನ; ml=മാവ്,മാങ്ങ,മാമ്പഴ
+roman: aam$, mamidi, maambazham, mambazham, mavu$, mavina, manga$
+authority: ICAR-CISH Lucknow, ICAR-IIHR Bengaluru or your state horticultural university
+regions: Uttar Pradesh, Andhra Pradesh, Telangana, Karnataka, Bihar, Gujarat, Maharashtra (Konkan), Tamil Nadu, West Bengal and Odisha.
+climate: Tropical and subtropical tree. It needs a dry, cool period before flowering and dry weather during flowering and fruit set. Rain, fog or cloudy weather at flowering causes poor set and disease.
+soil: Deep, well-drained loams; it tolerates many soils except waterlogged, very shallow or highly alkaline ones.
+season: Plant grafts with the monsoon (June to September). Flowering is from December to March and harvest from March to July depending on the region and variety.
+seed: Buy grafts of a known variety from a registered nursery; check that the graft union is healthy.
+planting: Large pits filled with topsoil and compost; traditional wide spacing, or high-density planting with regular pruning. Stake and shade young plants.
+stages: Grafted trees start bearing in about 3 to 5 years. Yearly cycle: new leaf flush after harvest, shoot maturity, a resting period, flowering, fruit set, fruit growth and harvest.
+special: Flowering | Flowering needs mature shoots and a dry, cool rest period. Heavy irrigation or nitrogen just before flowering pushes leaf growth instead of flowers. Many varieties flower heavily one year and lightly the next (alternate bearing). Stop irrigation for 2 to 3 months before flowering in bearing orchards.
+special: Fruit setting | Only a few flowers on each panicle can set fruit. Set depends on pollinating insects (mostly flies and bees), dry sunny weather and freedom from hoppers and powdery mildew. Avoid spraying during full bloom so pollinators are not killed; start irrigation only after fruit has set to about pea size.
+disorder: Fruit drop | Most flowers and many young fruits fall naturally; drop is heaviest at pinhead and marble size and continues at a lower rate later. Extra drop is caused by water stress, hot dry winds, poor pollination, nutrient shortage, hoppers, powdery mildew, anthracnose and fruit borers or fruit fly. | Regular light irrigation from pea-size stage, mulching the basin, wind-breaks and managing hoppers and mildew at flowering. Growth-regulator sprays are used in some areas, only as advised by the horticulture officer.
+disorder: Mango malformation | Flower panicles become thick, bunchy and stay green without setting fruit; shoots form bunches of small leaves. | Prune affected parts well below the bunch and destroy them; use healthy grafts.
+disorder: Black tip and spongy tissue | Fruit tips turn black near brick kilns; or the flesh has a pale, sour, spongy patch (common in Alphonso) from heat rising from the soil. | Keep orchards away from kiln fumes; mulch and harvest at correct maturity for spongy tissue.
+disorder: Alternate bearing | A heavy crop one year and little the next. | Regular pruning after harvest, balanced nutrition and regular-bearing varieties reduce it.
+water: Young trees need regular watering. In bearing trees irrigate from fruit set to maturity at intervals and withhold before flowering. Basin or drip irrigation with mulch.
+nutrient: Manure and fertilizer once a year after harvest by soil and leaf test; zinc and boron sprays are advised in some regions.
+deficiency: Zinc | Small, narrow, pale leaves bunched at the shoot tip (little leaf). | Correct as advised locally.
+weeds: Keep basins clean; grow intercrops such as pulses or vegetables in young orchards.
+pest: Mango hopper | Wedge-shaped insects on flower panicles; flowers dry and drop; sticky honeydew and black sooty mould. | Prune crowded branches for light and air, avoid waterlogging, monitor at panicle emergence and act as advised.
+pest: Mealybug | White cottony insects climbing the trunk and covering shoots and panicles. | Band the trunk with a slippery or sticky strip before winter, rake soil around the base in summer.
+pest: Fruit fly | Maggots in ripening fruit; fruit rots and drops. | Methyl eugenol traps, collect and bury fallen fruit daily, harvest at mature-green stage.
+pest: Stone weevil and stem borer | Tunnels in the stone with no outside sign; or holes with sawdust and gum on the trunk and dying branches. | Orchard sanitation, destroy fallen fruit and stones; clean borer holes and seek advice.
+disease: Powdery mildew | White powder on panicles, flowers and young fruit, which dry and fall, in cool dry-to-humid weather at flowering. | Timely protection at panicle emergence as advised locally.
+disease: Anthracnose | Black spots on leaves, blossom blight, black sunken spots on fruit that grow after harvest. | Prune and destroy dead twigs, avoid overhead wetting, careful harvesting.
+disease: Die-back and gummosis | Twigs dry from the tip; gum oozes from bark. | Prune below the dead part, protect cuts, avoid water stress and injury.
+ipm: Annual pruning for light and air, orchard sanitation, trunk banding, fruit fly traps, monitoring from panicle emergence, protecting pollinators at full bloom, and need-based sprays only on local advice.
+weather: Rain, fog or frost at flowering, storms and hail during fruit growth, and hot winds causing fruit drop.
+harvest: Harvest at full maturity: shoulders filled out and above the stalk end, skin colour lightening, and in many varieties fruit sinking in water. Cut with a short stalk using a harvester with a net; do not shake the tree.
+postharvest: Let latex drain with stalk-end down, keep fruit in shade, grade and pack in ventilated crates. Never ripen with calcium carbide, which is banned and harmful; use approved ripening methods.
+lowyield: Alternate bearing, poor flowering from late flushes or excess nitrogen and water, hopper and mildew at bloom, fruit drop, old crowded trees and no pruning.
+sustainable: Canopy management, mulching and drip, intercropping in young orchards and bee-friendly practices.
+
+@crop banana
+category: fruits
+scientific: Musa spp.
+names: en=banana,plantain; hi=केला,केले; te=అరటి; ta=வாழை; kn=ಬಾಳೆ; ml=വാഴ
+roman: kela$, kele$, arati, vazhai, vaazhai, bale$, baale, vazha$
+authority: ICAR-National Research Centre for Banana, Tiruchirappalli or your state horticultural university
+regions: Tamil Nadu, Maharashtra (Jalgaon), Gujarat, Andhra Pradesh, Karnataka, Kerala, Bihar, Madhya Pradesh and Assam.
+climate: Warm, humid crop that needs plenty of water. Cold below about 12°C, strong wind and frost damage it.
+soil: Deep, fertile, well-drained loams rich in organic matter. Poor drainage brings wilt and rot.
+season: Planted almost all year under irrigation, commonly June-July and October-November.
+seed: Disease-free tissue-culture plants or healthy sword suckers; pare and treat suckers as advised before planting.
+planting: Pits or furrows at the spacing for the variety; paired rows suit drip irrigation.
+stages: Vegetative growth for 5 to 7 months, shooting (bunch emergence), then about 3 to 4 months of bunch development. Crop takes 11 to 14 months.
+special: Desuckering and propping | Remove side suckers regularly, leaving one follower for the ratoon. Prop bearing plants with bamboo or tie them, remove the male bud after the last hand opens, and cover bunches to protect from sun and pests.
+water: Needs frequent irrigation; drip with fertigation saves water and gives uniform bunches. Avoid standing water.
+nutrient: A heavy feeder, especially of potassium and nitrogen; apply in many splits by soil test, most of it before shooting.
+deficiency: Potassium | Older leaves yellow-orange at the edges, scorch and break; small bunches with thin fingers. | Regular potassium in splits.
+weeds: Weed and earth up at intervals; mulch with banana trash; intercrop early with vegetables or pulses.
+pest: Rhizome weevil and pseudostem weevil | Tunnels in the corm or stem, jelly-like ooze from holes, plants weak and toppling. | Clean planting material, cut old stems at ground level and split them as traps, field sanitation.
+pest: Nematodes | Stunted plants with black, rotting roots; plants topple. | Tissue-culture plants, pared suckers, rotation with paddy or marigold.
+pest: Aphids, thrips and lace bugs | Aphids spread bunchy top virus; thrips cause rusty fruit skin. | Bunch covers and removing virus-affected plants.
+disease: Panama (Fusarium) wilt | Older leaves yellow from the edge and hang around the stem like a skirt; the stem splits; inside is brown to purple. | Disease-free planting material, resistant varieties, do not move soil, water or suckers from affected fields; report new strains to officials.
+disease: Sigatoka leaf spot | Yellow streaks turning into brown spots with grey centres; leaves dry early. | Remove affected leaves, wider spacing, drainage, protection as advised.
+disease: Bunchy top | Leaves short, narrow, upright and bunched at the top with dark green streaks; no bunch. | Uproot and destroy affected plants at once, use virus-free plants.
+disease: Erwinia rhizome rot | Young plants rot at the collar with a foul smell and topple. | Healthy plants, avoid waterlogging and planting in the hottest weeks.
+ipm: Virus-indexed tissue-culture plants, field sanitation, desuckering, traps for weevils, prompt removal of diseased plants and rotation.
+weather: Wind and cyclones, cold injury and drought or waterlogging.
+harvest: Harvest when fingers are full and rounded with angles smoothed, about 90 to 120 days after shooting depending on variety and market.
+postharvest: Handle bunches gently, dehand, wash off latex, pack in ventilated boxes and ripen with approved methods only.
+lowyield: Poor planting material, wilt and nematodes, irregular water and potassium, wind damage and unmanaged suckers.
+sustainable: Drip fertigation, trash mulching, intercropping and using pseudostem waste as compost or fibre.
+
+@crop citrus
+category: fruits
+scientific: Citrus spp.
+names: en=citrus,lemon,acid lime,lime tree,sweet orange,mandarin,mosambi,kinnow,oranges$; hi=नींबू,संतरा,मौसंबी,किन्नू; te=నిమ్మ,బత్తాయి; ta=எலுமிச்சை,ஆரஞ்சு,சாத்துக்குடி; kn=ನಿಂಬೆ,ಕಿತ್ತಳೆ,ಮೋಸಂಬಿ; ml=നാരങ്ങ,ഓറഞ്ച്
+roman: nimbu, nimboo, santra, mosambi, mausambi, nimma$, nimmakaya, battayi, elumichai, sathukudi, nimbe$, kittale, naranga
+authority: ICAR-Central Citrus Research Institute, Nagpur or your state horticultural university
+regions: Mandarin in Maharashtra (Nagpur), Madhya Pradesh, the north-east and Coorg; sweet orange in Andhra Pradesh, Telangana and Maharashtra; kinnow in Punjab and Rajasthan; acid lime and lemon across the south and west.
+climate: Subtropical trees that like dry, warm conditions with irrigation; frost and waterlogging damage them.
+soil: Deep, well-drained light loams. Heavy, poorly drained or calcareous soils cause root rot and decline.
+season: Plant budded plants with the monsoon. Flowering flushes (ambia in spring, mrig in the monsoon, hasta in autumn) are chosen by region and water availability.
+seed: Certified disease-free budded plants on a suitable rootstock from an accredited nursery.
+planting: Pits with compost; plant with the bud union well above the soil; keep water away from the trunk.
+stages: Bearing starts in 3 to 5 years; fruit takes about 6 to 9 months from flowering to maturity, lime less.
+special: Bahar treatment | In central and southern India flowering is induced by withholding water for some weeks until leaves wilt slightly, then manuring and irrigating. It must suit the soil and should not be forced on weak trees.
+water: Regular light irrigation by ring basin or drip, without wetting the trunk. Irregular watering causes fruit drop and fruit cracking.
+nutrient: Manure and fertilizer by soil and leaf test in splits; zinc, iron, manganese and magnesium shortages are very common.
+deficiency: Zinc, iron and manganese | Small narrow leaves with yellow between green veins, mottled or pale young leaves, twig die-back. | Micronutrient correction as advised from leaf analysis.
+disorder: Fruit drop | Flowers and young fruits fall at fruit set, in summer heat and before harvest. Causes: water stress or sudden heavy irrigation, nutrient shortage, hot winds, fruit-sucking moths, fruit fly and fungal stalk-end infections. | Even irrigation, mulching, balanced nutrition and removing fallen fruit.
+disorder: Fruit cracking | Fruits split, especially acid lime, when heavy rain or irrigation follows a dry spell. | Regular irrigation and mulching.
+weeds: Shallow hoeing or mulching in basins; deep digging cuts feeder roots.
+pest: Citrus psylla | Tiny insects on new flush; shoots curl and dry; spreads greening disease. | Monitor every new flush, protect natural enemies, prune dry twigs.
+pest: Leaf miner | Silvery winding tunnels in young leaves, which curl; worst in nurseries and young plants. | Prune affected flush in winter, neem-based options.
+pest: Lemon butterfly | Caterpillars that look like bird droppings and later green, eating young leaves. | Hand-pick in young orchards and nurseries.
+pest: Fruit-sucking moth and fruit fly | Punctured fruit that rots and drops before harvest. | Collect and bury fallen fruit, remove nearby weed hosts, bag fruit in small orchards, use traps.
+disease: Citrus canker | Raised, rough, corky brown spots with a yellow halo on leaves, twigs and fruit, worst on acid lime. | Prune affected twigs before the monsoon and burn them, wind-breaks, leaf miner management.
+disease: Gummosis and root rot (Phytophthora) | Gum oozes from the lower trunk, bark rots, leaves yellow and the tree declines. | Keep the bud union high, no water against the trunk, drainage, scrape and treat affected bark as advised.
+disease: Greening (HLB) and tristeza | Blotchy yellow mottled leaves, small lopsided bitter fruit, slow decline. | Certified disease-free plants, psylla and aphid management, remove severely affected trees.
+ipm: Certified plants, drainage, pruning and orchard sanitation, watching each new flush for psylla and leaf miner, and local advice for any treatment.
+weather: Drought, waterlogging, frost and hot winds at fruit set.
+harvest: Harvest by clipping when fruit reaches the colour, juice content and sweetness expected for the variety; citrus does not ripen further after picking.
+postharvest: Clip with a short stalk, avoid bruising, cure in shade, grade and pack in ventilated crates.
+lowyield: Decline from root rot and greening, micronutrient shortages, irregular irrigation, heavy fruit drop and poor planting material.
+sustainable: Drip irrigation with mulch, basin management, cover crops and healthy certified planting material.
+
+@crop guava
+category: fruits
+scientific: Psidium guajava
+names: en=guava; hi=अमरूद; te=జామ; ta=கொய்யா; kn=ಸೀಬೆ,ಪೇರಲ; ml=പേര,പേരയ്ക്ക
+roman: amrud, amrood, jama$, jaama, jamakaya, koyya, seebe, perakka
+authority: ICAR-CISH Lucknow or your state horticultural university
+regions: Uttar Pradesh, Madhya Pradesh, Bihar, Maharashtra, Andhra Pradesh, Telangana, West Bengal, Punjab and Karnataka.
+climate: Hardy tree for tropical and subtropical areas; the winter crop gives the best quality fruit.
+soil: Grows on many soils, even poor or slightly alkaline ones, with drainage.
+season: Plant with the monsoon. It flowers two or three times a year: the rainy-season crop is heavy but poor in quality, the winter crop is preferred.
+seed: Grafts, layers or budded plants of recommended varieties.
+planting: Pits with compost; high-density planting with regular pruning is increasingly used.
+stages: Bears from the second or third year; fruit matures about 4 to 5 months after flowering.
+special: Crop regulation | To get a good winter crop, the rainy-season crop is reduced by withholding irrigation in summer and by pruning shoots in April-May. Bending branches is also practised.
+water: Irrigate young plants regularly; in bearing trees irrigate during fruit growth in dry weather.
+nutrient: Manure and fertilizer in two splits by soil test; zinc and boron shortages affect leaf size and fruit quality.
+weeds: Clean or mulched basins; intercrops in the early years.
+pest: Fruit fly | Maggots inside ripening fruit, mostly in the rainy-season crop. | Traps, collecting and burying fallen fruit, bagging, preferring the winter crop.
+pest: Mealybug, scales and bark-eating caterpillar | Cottony or crusty insects on shoots; webbing with frass on bark. | Prune affected shoots, clean bark and holes, keep ants away.
+disease: Wilt | Leaves yellow and droop, twigs dry and the tree dies over weeks or months, mostly after the rains. | Tolerant rootstocks, drainage, avoid root injury, organic manure with Trichoderma, remove dead trees with roots.
+disease: Anthracnose and fruit canker | Sunken dark spots on fruit; corky scabby spots; twig die-back. | Prune and destroy dead twigs, avoid fruit injury.
+ipm: Pruning, orchard sanitation, fruit fly traps and crop regulation towards the winter crop.
+weather: Frost on young plants, waterlogging and drought at fruit growth.
+harvest: Harvest when the skin turns from dark green to light green or yellowish, by hand with a short stalk.
+postharvest: Guava bruises and ripens fast: pack gently in padded crates and market quickly.
+lowyield: Wilt, fruit fly in the rainy crop, no pruning and poor crop regulation.
+sustainable: Hardy, low-water fruit suited to marginal land with mulching.
+
+@crop grapes
+category: fruits
+scientific: Vitis vinifera
+names: en=grape,grapes,grapevine; hi=अंगूर; te=ద్రాక్ష; ta=திராட்சை; kn=ದ್ರಾಕ್ಷಿ; ml=മുന്തിരി
+roman: angoor, angur, draksha, drakshi, thiratchai, munthiri
+authority: ICAR-National Research Centre for Grapes, Pune or your state horticultural university
+regions: Maharashtra (Nashik, Sangli, Solapur), Karnataka (Vijayapura, Bagalkot, Bengaluru region), Tamil Nadu, Andhra Pradesh and Telangana.
+climate: Needs warm, dry weather with little rain during flowering and ripening. Rain and humidity then cause disease and berry cracking.
+soil: Well-drained loams. Salty soil or water needs a suitable rootstock.
+season: In peninsular India vines are pruned twice: a back (foundation) pruning in April and a forward (fruit) pruning in September-October, with harvest from January to April.
+seed: Rooted cuttings or grafts on a recommended rootstock.
+planting: Trenches or pits with organic manure; vines are trained on a bower, Y or other trellis.
+stages: Bears from the second year. After fruit pruning: bud break, flowering, berry set, berry growth, colour change and ripening in about 4 to 5 months.
+special: Pruning and canopy management | Yield depends on correct pruning for the variety, removing extra shoots, positioning shoots for light and air, and thinning bunches and berries. Skilled, timely work is essential.
+water: Drip irrigation matched to the growth stage; reduce water near ripening to improve sweetness.
+nutrient: Based on soil and petiole tests, given in stage-wise splits.
+weeds: Mulching and shallow weeding under the vines.
+pest: Thrips | Scars and corky patches on berries; curled young leaves. | Monitor at flowering and berry set.
+pest: Mealybug | White cottony insects in bunches with sticky honeydew and sooty mould. | Remove loose bark after pruning, control ants, release of predators where available.
+pest: Flea beetle and mites | Buds eaten after pruning; bronzed leaves. | Bark removal and monitoring at bud break.
+disease: Downy mildew | Yellow oily patches on leaves with white growth below; flower clusters and young berries rot in wet weather. | Open canopy, avoid evening irrigation in rain, timely protection following official forecasts and advisories.
+disease: Powdery mildew | White ash-like powder on leaves and berries; berries crack. | Canopy aeration and timely protection as advised.
+disease: Anthracnose | Small dark sunken spots with grey centre on shoots, leaves and berries (bird's eye). | Prune and destroy affected canes.
+ipm: Clean pruning, open canopy, weather-based disease forecasting, monitoring, and only label-approved products with the waiting period before harvest observed, because residues are checked.
+weather: Unseasonal rain at flowering and ripening, hail and high humidity.
+harvest: Grapes do not ripen after picking: harvest when berries reach the sweetness and colour required, in the cool morning.
+postharvest: Trim damaged berries, pack carefully and cool quickly.
+lowyield: Wrong pruning, unfruitful canes, downy mildew at flowering and berry drop from rain.
+sustainable: Drip with mulching, rootstocks for salt and drought, and residue-conscious protection.
+
+@crop apple
+category: fruits
+scientific: Malus domestica
+names: en=apple; hi=सेब; te=ఆపిల్,యాపిల్; ta=ஆப்பிள்; kn=ಸೇಬು; ml=ആപ്പിൾ
+roman: seb$, sev$
+authority: ICAR-Central Institute of Temperate Horticulture, Srinagar or the state horticultural university (SKUAST, Dr YS Parmar University)
+regions: Jammu and Kashmir, Himachal Pradesh, Uttarakhand and Arunachal Pradesh, in the hills.
+climate: Temperate tree needing enough winter chilling to break dormancy and flower evenly. Spring frost and hail at flowering are major risks.
+soil: Deep, well-drained loams rich in organic matter on gentle slopes.
+season: Planted in winter (December to February) while dormant. Flowers in March-April; harvest from July to October by variety and elevation.
+seed: Grafted plants on seedling or clonal rootstock from a certified nursery, with pollinizer varieties.
+planting: Pits on contours or terraces; modern high-density orchards use dwarfing rootstocks with support.
+stages: Bearing in 3 to 5 years on clonal rootstock and later on seedling rootstock. Yearly cycle: dormancy, bud break, bloom, fruit set, fruit growth and harvest.
+special: Pollination and training | Most varieties need a pollinizer variety and bees at bloom. Trees are trained and pruned every winter for light and regular bearing; excess fruit is thinned.
+water: Irrigate in dry spells during fruit growth; mulch basins to hold moisture.
+nutrient: Manure in winter and fertilizer in splits by soil and leaf test; calcium and boron affect fruit quality.
+weeds: Mulch tree basins; mow grass between rows.
+pest: Codling moth and fruit borers | Caterpillar tunnels to the core of the fruit. | Collect fallen fruit, trunk banding, pheromone traps.
+pest: San Jose scale and woolly aphid | Grey crust on bark with red rings on fruit; white woolly masses on twigs and roots. | Dormant-season treatment as advised; healthy nursery plants.
+pest: Mites | Bronzed, dusty-looking leaves in dry summers. | Protect predatory mites, avoid unnecessary sprays.
+disease: Apple scab | Olive-green to black velvety spots on leaves and fruit, fruit cracks, in cool wet springs. | Follow the spray schedule issued by the state horticulture department; collect fallen leaves.
+disease: Marssonina leaf blotch and Alternaria | Brown blotches and early leaf fall in the monsoon. | Orchard sanitation and scheduled protection.
+disease: Canker and root rot | Sunken dead bark on limbs; decline with white fungal growth on roots. | Prune and treat wounds, drainage.
+ipm: Winter pruning and sanitation, official spray schedules, traps and protecting pollinators at bloom.
+weather: Insufficient winter chilling, spring frost, hail (anti-hail nets) and drought.
+harvest: Harvest by variety on colour, firmness and days from bloom; pick by lifting and twisting with the stalk attached.
+postharvest: Grade, pack in cartons with trays and cool store quickly.
+lowyield: Poor pollination, low chilling, scab and early leaf fall, hail and old low-density orchards.
+sustainable: High-density planting, mulching, anti-hail nets and integrated orchard management.
+
+@crop papaya
+category: fruits
+scientific: Carica papaya
+names: en=papaya; hi=पपीता; te=బొప్పాయి; ta=பப்பாளி; kn=ಪಪ್ಪಾಯಿ,ಪರಂಗಿ; ml=പപ്പായ,കപ്പളങ്ങ
+roman: papita, boppayi, pappali, pappayi, parangi
+authority: ICAR-IIHR Bengaluru or your state horticultural university
+regions: Andhra Pradesh, Gujarat, Karnataka, Maharashtra, Madhya Pradesh, West Bengal and Tamil Nadu.
+climate: Warm tropical crop. Frost, strong wind and standing water kill it.
+soil: Light, well-drained fertile loams. Even a day or two of waterlogging causes collar rot.
+season: Planted in June-July, September-October or February-March.
+seed: Seed of a recommended variety; raise seedlings in bags or trays under insect-proof net to keep them virus-free.
+planting: Plant on raised mounds or beds. Varieties with separate male and female plants need extra seedlings per pit and a few male plants kept for pollination.
+stages: Flowers in about 4 to 5 months and gives the first fruit in 9 to 10 months; an economic life of about 2 to 3 years.
+water: Regular light irrigation by ring or drip, keeping water away from the stem.
+nutrient: Frequent small applications of manure and fertilizer by soil test; boron shortage gives bumpy, deformed fruit.
+weeds: Shallow weeding and mulching; roots are near the surface.
+pest: Mealybug | White cottony masses on leaves, stem and fruit. | Release of the parasitoid where the horticulture department supplies it, remove infested parts, control ants.
+pest: Whitefly, aphids and mites | Sucking insects that also spread viruses; pale stippled leaves. | Net-protected nursery, sticky traps, border crops.
+disease: Papaya ringspot virus | Mottled, distorted, narrow leaves; oily streaks on stalks; ring marks on fruit; plants stunted. | Healthy seedlings under net, border rows of maize or sorghum, remove affected plants early, do not grow cucurbits nearby.
+disease: Leaf curl virus | Leaves curl downward, thicken and crinkle. | Remove affected plants and manage whitefly.
+disease: Collar rot and root rot | Water-soaked rotting at the stem base, leaves yellow and the plant falls. | Raised beds, drainage, no water against the stem, Trichoderma.
+disease: Anthracnose and powdery mildew | Sunken spots on fruit; white powder on leaves. | Sanitation and careful harvesting.
+ipm: Net nursery, raised beds, border crops, rogueing virus-affected plants and sanitation.
+weather: Waterlogging, wind, frost and hail.
+harvest: Harvest when a yellow streak appears at the fruit tip and latex becomes watery.
+postharvest: Handle singly with padding; ripen at room temperature.
+lowyield: Ringspot virus, waterlogging and collar rot, too many male plants and poor nutrition.
+sustainable: Drip with mulch and short-duration intercrops.
+
+@crop pineapple
+category: fruits
+scientific: Ananas comosus
+names: en=pineapple; hi=अनानास; te=అనాస; ta=அன்னாசி; kn=ಅನಾನಸ್; ml=കൈതച്ചക്ക,പൈനാപ്പിൾ
+roman: ananas, anasa$, annasi, kaithachakka
+authority: ICAR-IIHR Bengaluru, ICAR Research Complex for NEH Region or your state horticultural university
+regions: West Bengal, Assam, Tripura, Meghalaya, Manipur, Kerala, Karnataka and Bihar.
+climate: Humid tropical crop of high-rainfall areas; tolerates partial shade.
+soil: Light, well-drained, acidic sandy loams and laterite on slopes. It does not tolerate waterlogging.
+season: Planted before or during the monsoon, depending on the region.
+seed: Uniform suckers or slips from healthy plants, cured in shade for some days and treated as advised.
+planting: Double-row planting in shallow trenches on contours at high density.
+stages: Flowers about 10 to 12 months after planting and fruits ripen 5 to 6 months later; ratoon crops follow.
+special: Flower induction | Flowering is uneven naturally, so growers induce it with a growth regulator at the right leaf stage to get uniform harvest. This must be done exactly as advised by the horticulture department.
+water: Mostly rainfed; irrigation or mulch in dry months improves fruit size.
+nutrient: Nitrogen and potassium in splits by soil test.
+weeds: Mulching with dry leaves or plastic; hand weeding is difficult in the spiny crop.
+pest: Mealybug | Insects at leaf bases and roots; they spread wilt; leaves redden and wither. | Clean planting material, control ants.
+disease: Heart rot and root rot | The central leaves pull out with a rotten base; plants wilt in wet soil. | Drainage, raised beds, healthy suckers.
+disorder: Sunburn | Yellow to brown scalded patch on the exposed side of the fruit. | Cover fruit with dry grass or its own leaves.
+ipm: Clean suckers, drainage and ant and mealybug management.
+weather: Drought, waterlogging and strong sun on fruit.
+harvest: Harvest when the base of the fruit turns yellow and eyes flatten.
+postharvest: Cut with a short stalk and crown, avoid bruising and market quickly.
+lowyield: Uneven flowering, small suckers, weeds and wilt.
+sustainable: Contour planting and mulching protect hill soils; good intercrop in young rubber and coconut.
+
+@crop pomegranate
+category: fruits
+scientific: Punica granatum
+names: en=pomegranate; hi=अनार$; te=దానిమ్మ; ta=மாதுளை; kn=ದಾಳಿಂಬೆ; ml=മാതളം,മാതളനാരങ്ങ
+roman: anar$, anaar, danimma, mathulai, dalimbe, mathalam
+authority: ICAR-National Research Centre on Pomegranate, Solapur or your state horticultural university
+regions: Maharashtra (Solapur, Nashik, Sangli), Karnataka, Gujarat, Andhra Pradesh, Telangana and Rajasthan.
+climate: Hardy fruit of dry, semi-arid areas. Hot dry summers with cool winters give the best quality; humidity and rain bring disease.
+soil: Well-drained light to medium soils; tolerates some salinity and poor soil.
+season: Planted with the monsoon. Flowering season (ambe, mrig or hasta bahar) is chosen by water availability and disease risk.
+seed: Disease-free air layers, cuttings or tissue-culture plants from a certified nursery.
+planting: Pits with compost; trained to a few main stems; drip irrigation.
+stages: Bears from the second or third year; fruit matures about 5 to 6 months after flowering.
+special: Bahar treatment | Water is withheld for some weeks to rest the plants, leaves are shed, then pruning, manuring and irrigation bring on a flush of flowers. Choosing a bahar that avoids humid weather during fruit growth lowers bacterial blight.
+water: Regular drip irrigation. Uneven moisture causes fruit cracking.
+nutrient: Manure and fertilizer in stage-wise splits by soil and leaf test; boron and calcium help against cracking.
+disorder: Fruit cracking | Fruits split as they near maturity. Causes: irregular irrigation, a sudden rain after dry weather, boron or calcium shortage and hot days with cool nights. | Even moisture, mulching and balanced nutrition.
+weeds: Mulch and shallow weeding in basins.
+pest: Fruit borer (anar butterfly) | Holes in fruit with excreta; fruit rots. | Bagging fruit, removing and destroying bored fruit, clearing weed hosts.
+pest: Thrips, aphids and mealybugs | Scarred fruit skin and curled leaves; sticky honeydew. | Monitoring on new flush and flowers.
+pest: Stem borer and shot hole borer | Holes with sawdust in stems; plants yellow and wilt. | Remove badly affected plants, keep trees vigorous.
+disease: Bacterial blight (oily spot) | Water-soaked dark spots on leaves; oily black spots and cracks on fruit; cankers on stems. | Disease-free plants, orchard sanitation with pruning and burning of affected parts, disinfecting pruning tools, choosing a safer bahar, and the protection schedule advised by the research centre.
+disease: Wilt | One or more branches yellow and dry, then the plant dies; dark streaks in the wood. | Drainage, avoid root injury, remove affected plants with roots, soil treatment as advised.
+disease: Fruit spots and rots | Small dark spots or rotting in rainy weather. | Sanitation and avoiding rainy-season fruiting where disease is heavy.
+ipm: Clean planting material, strict sanitation, bahar selection, monitoring and local protection schedules.
+weather: Unseasonal rain, humidity, hail and sun scald on fruit.
+harvest: Harvest when the skin takes the variety's colour, the fruit sounds metallic when tapped and the sides flatten.
+postharvest: Clip with secateurs, grade and pack in cushioned cartons; fruit stores well when cool.
+lowyield: Bacterial blight, wilt, fruit cracking and poor bahar management.
+sustainable: Drip with mulch on dry land and rest periods between crops.
+
+@crop watermelon
+category: fruits
+scientific: Citrullus lanatus
+names: en=watermelon,water melon; hi=तरबूज; te=పుచ్చకాయ,పుచ్చ పంట; ta=தர்பூசணி; kn=ಕಲ್ಲಂಗಡಿ; ml=തണ്ണിമത്തൻ
+roman: tarbooj, tarbuj, puchakaya, pucchakaya, tharpoosani, darbusini, kallangadi, thannimathan
+authority: ICAR-IIHR Bengaluru, ICAR-IIVR Varanasi or your state horticultural university
+regions: Uttar Pradesh, Andhra Pradesh, Karnataka, Tamil Nadu, West Bengal, Maharashtra, Odisha and river beds across the north.
+climate: Hot, dry, sunny weather gives sweet fruit; humid, rainy weather brings disease and poor sweetness.
+soil: Deep, well-drained sandy loams and river-bed sands.
+season: Mainly summer: sown from November to February in the south and January to March in the north.
+seed: Hybrid seed from a reliable source; seedlings may be raised in trays.
+planting: Sow on raised beds or in pits with wide spacing; plastic mulch with drip is common.
+stages: Vines flower in about 35 to 45 days; fruit is ready 75 to 100 days after sowing.
+special: Pollination and fruit set | Male and female flowers are separate and bees must carry pollen in the morning. Keep bee colonies near the field and avoid spraying in the morning hours; poor pollination gives misshapen fruit or no set.
+water: Regular irrigation during vine growth and fruit development; reduce water as fruits ripen so they sweeten and do not crack.
+nutrient: Manure and fertilizer in splits by soil test; boron and calcium affect fruit set and quality.
+disorder: Blossom end rot and fruit cracking | Dark leathery patch at the flower end of the fruit; or split fruit after heavy watering. | Even moisture and adequate calcium.
+weeds: Weed early before vines spread; mulch.
+pest: Fruit fly | Maggots in young fruit, which rot. | Cue-lure traps, collecting and burying affected fruit, covering small fruit with paper or soil.
+pest: Red pumpkin beetle | Holes in cotyledons and young leaves of seedlings. | Hand collection in the morning, covering seedlings.
+pest: Thrips, aphids and whitefly | Curled leaves and virus spread. | Sticky traps, border crops, reflective mulch.
+disease: Bud necrosis and mosaic viruses | Dying shoot tips, mottled crinkled leaves, stunted vines. | Healthy seedlings, vector management, remove affected plants.
+disease: Fusarium wilt | Vines wilt at midday and later die; brown streaks inside the stem. | Long rotation, grafted seedlings, drainage.
+disease: Downy mildew, powdery mildew and anthracnose | Yellow angular spots, white powder, or dark sunken spots on leaves and fruit. | Wider spacing, avoid overhead irrigation, timely protection as advised.
+ipm: Healthy seedlings, mulching, traps, protecting bees, rotation and sanitation.
+weather: Unseasonal rain at ripening, hail and high humidity.
+harvest: Ready when the tendril near the fruit dries, the ground spot turns creamy yellow and the fruit gives a dull sound when tapped.
+postharvest: Cut with a short stalk; avoid dropping or stacking too high.
+lowyield: Poor pollination, viruses spread by thrips, wilt and uneven watering.
+sustainable: Mulch with drip, bee-friendly spraying and river-bed cultivation in the dry season.

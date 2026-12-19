@@ -1,0 +1,24 @@
+{
+ "id": "hpau-yellow-rust-tribune",
+ "title": "Agri experts advise farmers on managing yellow rust in wheat (The Tribune, reporting CSK HPKV extension scientists)",
+ "publisher": "The Tribune, reporting Chaudhary Sarwan Kumar Himachal Pradesh Agricultural University extension scientists (news report)",
+ "url": "https://www.tribuneindia.com/news/himachal/agri-experts-advise-farmers-on-managing-yellow-rust-in-wheat",
+ "date": "6 January 2025",
+ "crop": "wheat",
+ "symptom": [
+  "yellow",
+  "rust"
+ ],
+ "region": "Himachal Pradesh",
+ "source_type": "news report",
+ "not_ingested": "chemical control recommendations and doses (deliberately excluded)",
+ "retrieved": "2026-11-27",
+ "text": {
+  "en": "Extension scientists of Himachal Pradesh Agricultural University say yellow (stripe) rust typically appears between mid-December and early January and thrives in cold, humid weather. They advise regular inspection from late December, especially for wheat grown near trees, which is more susceptible."
+ },
+ "audit": {
+  "method": "each statement compared with the full source page through an automated page reader (stored copy of the page) on 2026-12-10; NOT read by a human or an agronomist",
+  "result": "all stored statements supported by the page",
+  "corrections": []
+ }
+}
