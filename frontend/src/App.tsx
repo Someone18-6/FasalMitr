@@ -12,11 +12,20 @@ import { useSpeaker } from './hooks/useSpeaker'
 import { copyFor, LANGUAGES, type LanguageCode } from './lang'
 import type { Page } from './types'
 
-const NAV: { id: Page; label: (copy: ReturnType<typeof copyFor>) => string; icon: string }[] = [
+const PS02_NAV: Record<LanguageCode, { screen: string; hotspots: string; review: string }> = {
+  en: { screen: 'Screen', hotspots: 'Hotspots', review: 'Review' },
+  hi: { screen: 'जाँच', hotspots: 'हॉटस्पॉट', review: 'समीक्षा' },
+  te: { screen: 'తనిఖీ', hotspots: 'హాట్‌స్పాట్‌లు', review: 'సమీక్ష' },
+  ta: { screen: 'பரிசோதனை', hotspots: 'ஹாட்ஸ்பாட்', review: 'மதிப்பாய்வு' },
+  kn: { screen: 'ಪರೀಕ್ಷೆ', hotspots: 'ಹಾಟ್‌ಸ್ಪಾಟ್', review: 'ವಿಮರ್ಶೆ' },
+  ml: { screen: 'പരിശോധന', hotspots: 'ഹോട്ട്‌സ്പോട്ട്', review: 'അവലോകനം' },
+}
+
+const NAV: { id: Page; label: (copy: ReturnType<typeof copyFor>, lang: LanguageCode) => string; icon: string }[] = [
   { id: 'home', label: c => c.home, icon: 'home' },
-  { id: 'screen', label: () => 'Screen', icon: 'leaf' },
-  { id: 'hotspots', label: () => 'Hotspots', icon: 'leaf' },
-  { id: 'review', label: () => 'Review', icon: 'info' },
+  { id: 'screen', label: (_c, lang) => PS02_NAV[lang].screen, icon: 'leaf' },
+  { id: 'hotspots', label: (_c, lang) => PS02_NAV[lang].hotspots, icon: 'leaf' },
+  { id: 'review', label: (_c, lang) => PS02_NAV[lang].review, icon: 'info' },
   { id: 'history', label: c => c.history, icon: 'clock' },
   { id: 'about', label: c => c.about, icon: 'info' },
 ]
@@ -90,7 +99,7 @@ export default function App() {
       }
     >
       <Icon n={n.icon} className="w-6 h-6" />
-      <span>{n.label(copy)}</span>
+      <span>{n.label(copy, language)}</span>
     </button>
   )
 
@@ -149,11 +158,11 @@ export default function App() {
           />
         )}
 
-        {page === 'screen' && <LeafScreen />}
+        {page === 'screen' && <LeafScreen language={language} />}
 
-        {page === 'hotspots' && <HotspotMap />}
+        {page === 'hotspots' && <HotspotMap language={language} />}
 
-        {page === 'review' && <ExpertReview />}
+        {page === 'review' && <ExpertReview language={language} />}
 
         {page === 'history' && (
           <History

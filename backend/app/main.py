@@ -1,9 +1,9 @@
 import logging, os, re, threading, time
-from typing import Optional
+from typing import Literal, Optional
 from fastapi import FastAPI, UploadFile, File, Form, Header, HTTPException
 from pydantic import BaseModel, Field
 from fastapi.responses import Response
-from . import closing, db, engine, kb, llm, retrieval, speech, timing, tts
+from . import closing, cropkb, db, engine, kb, llm, retrieval, speech, timing, tts
 from .lang import LANGUAGES, SPEECH_TAGS, resolve_language
 from .vision import screen_leaf_image
 from .risk_fusion import fetch_weather_history, fuse_risk, WeatherContext
@@ -84,11 +84,11 @@ class ExpertReviewPayload(BaseModel):
     expert_label: str = Field(min_length=1, max_length=120)
     expert_notes: str = Field(default="", max_length=1000)
     reviewed_by: str = Field(default="agronomist", max_length=120)
-    status: str = Field(default="confirmed", max_length=40)
+    status: Literal["pending_review", "auto_logged", "monitoring", "confirmed", "resolved"] = "confirmed"
     next_check_in: Optional[str] = Field(default=None, max_length=20)
 
 class FollowUpPayload(BaseModel):
-    outcome: str = Field(min_length=1, max_length=40)  # "improving" | "stable" | "worsening" | "resolved"
+    outcome: Literal["improving", "stable", "worsening", "resolved"]
     notes: str = Field(default="", max_length=1000)
     next_check_in: Optional[str] = Field(default=None, max_length=20)
 
@@ -115,6 +115,20 @@ def llm_check():
 @app.get("/api/languages")
 def languages():
     return [{"code": k, "name": v, "speech_tag": SPEECH_TAGS[k]} for k, v in LANGUAGES.items()]
+
+@app.get("/api/crops")
+def get_crops():
+    all_crops = cropkb.crops()
+    items = [
+        {
+            "key": c.key,
+            "category": c.category,
+            "names": {lang: c.name_in(lang) for lang in cropkb.LANGS},
+        }
+        for c in all_crops.values()
+    ]
+    items.sort(key=lambda x: x["names"]["en"].lower())
+    return {"crops": items}
 
 @app.post("/api/transcribe")
 def transcribe(audio: UploadFile = File(...), language: str | None = Form(None), expect: str | None = Form(None)):

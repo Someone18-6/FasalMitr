@@ -16,12 +16,11 @@ services:
       retries: 6
 
     environment:
-      - STT_ENGINE=${STT_ENGINE:-sarvam}
-      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
-      - SARVAM_STT_MODEL=${SARVAM_STT_MODEL:-saarika:v2.5}
+      - STT_ENGINE=${STT_ENGINE:-groq}
       - GROQ_STT_MODEL=${GROQ_STT_MODEL:-whisper-large-v3}
       - WHISPER_MODEL=${WHISPER_MODEL:-base}
       - DB_PATH=/data/annadata.db
+      - FASALMITR_CASES_DB=/data/fasalmitr_cases.db
       - TTS_REF_DIR=/srv/tts_refs
       - TTS_ENGINE=${TTS_ENGINE:-edge}
       - EDGE_TTS_RATE=${EDGE_TTS_RATE:-+0%}
@@ -75,7 +74,7 @@ services:
   frontend:
     build: ./frontend
     ports:
-      - "8081:80"
+      - "8082:80"
     restart: unless-stopped
     depends_on:
       backend:

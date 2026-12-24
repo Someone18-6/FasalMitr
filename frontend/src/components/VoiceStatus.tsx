@@ -110,20 +110,6 @@ const VOICE_TEXT: Record<
     waitingPermission: 'മൈക്രോഫോൺ അനുമതിക്കായി കാത്തിരിക്കുന്നു… “Allow” അമർത്തുക.',
     understandingVoice: 'നിങ്ങളുടെ ശബ്ദം മനസ്സിലാക്കുന്നു…',
   },
-  pa: {
-    checkHeard: 'ਮੈਂ ਕੀ ਸੁਣਿਆ, ਜਾਂਚੋ',
-    unsureHeard: 'ਮੈਨੂੰ ਪੂਰਾ ਯਕੀਨ ਨਹੀਂ ਹੈ ਕਿ ਮੈਂ ਤੁਹਾਨੂੰ ਸਹੀ ਸੁਣਿਆ।',
-    correctText: 'ਜੇ ਲੋੜ ਹੋਵੇ ਤਾਂ ਲਿਖੇ ਹੋਏ ਸ਼ਬਦ ਠੀਕ ਕਰੋ।',
-    heardText: 'ਸੁਣੇ ਗਏ ਸ਼ਬਦ',
-    yesAsk: 'ਹਾਂ, ਇਹੀ ਪੁੱਛੋ',
-    recordAgain: 'ਦੁਬਾਰਾ ਰਿਕਾਰਡ ਕਰੋ',
-    listening: 'ਸੁਣ ਰਿਹਾ ਹਾਂ…',
-    speakNaturally: 'ਕੁਦਰਤੀ ਢੰਗ ਨਾਲ ਬੋਲੋ',
-    answerWhenStop: 'ਤੁਹਾਡੇ ਬੋਲਣਾ ਬੰਦ ਕਰਨ ਤੇ ਮੈਂ ਜਵਾਬ ਦੇਵਾਂਗਾ',
-    cancel: 'ਰੱਦ ਕਰੋ',
-    waitingPermission: 'ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਦੀ ਉਡੀਕ ਹੈ… ਕਿਰਪਾ ਕਰਕੇ “Allow” ਦਬਾਓ।',
-    understandingVoice: 'ਤੁਹਾਡੀ ਆਵਾਜ਼ ਸਮਝ ਰਿਹਾ ਹਾਂ…',
-  },
 }
 
 const nativeName = (c: string) => LANGUAGES.find(l => l.code === c)?.native ?? c

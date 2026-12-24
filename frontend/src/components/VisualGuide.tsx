@@ -112,20 +112,6 @@ const LABELS: Record<
     sceneLabel: 'രംഗം',
     safetyNote: 'ഡൈനാമിക് വീഡിയോ ഗൈഡ് · മരുന്നിനും അളവിനും പ്രാദേശിക KVK-യെ സമീപിക്കുക',
   },
-  pa: {
-    narrate: 'ਵੀਡੀਓ ਸੁਣੋ',
-    stop: 'ਰੋਕੋ',
-    loadingVoice: 'ਆਵਾਜ਼ ਲੋਡ ਹੋ ਰਹੀ ਹੈ…',
-    replay: 'ਦੁਬਾਰਾ',
-    pause: 'ਰੋਕੋ',
-    play: 'ਚਲਾਓ',
-    saveVideo: 'ਵੀਡੀਓ ਸੰਭਾਲੋ',
-    waterSource: 'ਪਾਣੀ ਦਾ ਸਰੋਤ / ਟਿਊਬਵੈੱਲ',
-    zoneLabel: 'ਫ਼ਸਲ ਹਿੱਸਾ',
-    cropsCount: 'ਫ਼ਸਲਾਂ',
-    sceneLabel: 'ਦ੍ਰਿਸ਼',
-    safetyNote: 'ਡਾਇਨਾਮਿਕ ਵੀਡੀਓ ਗਾਈਡ · ਦਵਾਈ ਅਤੇ ਮਾਤਰਾ ਦੀ ਪੁਸ਼ਟੀ ਸਥਾਨਕ KVK ਤੋਂ ਕਰੋ',
-  },
 }
 
 const ZONE_PALETTE: Record<string, { fill: string; stroke: string; badge: string }> = {
@@ -140,23 +126,23 @@ const SCENE_MS = 4600
 function resolveCropIcon(z: PlotZone): string {
   if (z.crop_icon) return z.crop_icon
   const n = z.name.toLowerCase()
-  if (/cotton|kapas|పత్తి|कपास|பருத்தி|ಹತ್ತಿ|പരുത്തി|ਕਪਾਹ/.test(n)) return 'cotton'
-  if (/jute|pat|జనప|जूट|சணல்|ಸೆಣಬು|ചണം|ਜੂਟ/.test(n)) return 'jute'
-  if (/sugarcane|cane|చెరకు|गन्ना|கரும்பு|ಕಬ್ಬು|കരിമ്പ്|ਗੰਨਾ/.test(n)) return 'sugarcane'
-  if (/groundnut|peanut|వేరుశనగ|मूंगफली|நிலக்கடலை|ಶೇಂಗಾ|നിലക്കടല|ਮੂੰਗਫਲੀ/.test(n)) return 'groundnut'
-  if (/tomato|టమాట|टमाटर|தக்காளி|ಟೊಮೇಟೊ|തക്കാളി|ਟਮਾਟਰ/.test(n)) return 'tomato'
-  if (/chilli|chili|mirchi|మిరప|मिर्च|மிளகாய்|ಮೆಣಸಿನಕಾಯಿ|മുളക്|ਮਿਰਚ/.test(n)) return 'chilli'
-  if (/okra|bhindi|lady|బెండ|भिंडी|வெண்டை|ಬೆಂಡೆ|വെണ്ട|ਭਿੰਡੀ/.test(n)) return 'okra'
-  if (/spinach|palak|leafy|greens|coriander|ఆకుకూర|पालक|साग|கீரை|ಸೊಪ್ಪು|ചീര|ਪਾਲਕ/.test(n)) return 'leafy_veg'
-  if (/onion|potato|radish|carrot|ఉల్లి|प्याज|आलू|வெங்காயம்|ಈರುಳ್ಳಿ|ഉള്ളി|ਪਿਆਜ਼/.test(n)) return 'onion_root'
-  if (/ragi|millet|jowar|bajra|రాగి|జొన్న|रागी|बाजरा|கேழ்வரகு|ರಾಗಿ|റாகி|ਰਾਗੀ/.test(n)) return 'ragi'
-  if (/maize|corn|మొక్కజొన్న|मक्का|மக்காச்சோளம்|ಮೆಕ್ಕೆಜೋಳ|ചോളം|ਮੱਕੀ/.test(n)) return 'maize'
-  if (/pulse|dal|gram|moong|tur|arhar|పప్పు|कంది|పెసర|दाल|मूंग|பயறு|ಬೇಳೆ|പയർ|ਦਾਲ/.test(n)) return 'pulses'
-  if (/sunflower|mustard|oilseed|పొద్దుతిరుగుడు|सूरजमुखी|சூரியகாந்தி|ಸೂರ್ಯಕಾಂತಿ|സൂര്യകാന്തി|ਸੂਰਜਮੁਖੀ/.test(n)) return 'sunflower'
-  if (/banana|papaya|guava|mango|fruit|orchard|అరటి|केला|फल|வாழை|ಬಾಳೆ|വാഴ|ਕੇਲਾ/.test(n)) return 'banana'
-  if (/turmeric|ginger|spice|పసుపు|అల్లం|हल्दी|अदरक|மஞ்சள்|ಅರಿಶಿನ|മഞ്ഞൾ|ਹਲਦੀ/.test(n)) return 'turmeric'
-  if (/marigold|flower|border|trap|బంతి|गेंदा|செண்டுமல்லி|ಚೆಂಡು|ചെണ്ടുമല്ലി|ਗੇਂਦਾ/.test(n)) return 'marigold'
-  if (/compost|manure|vermi|soil|కంపోస్ట్|खाद|உரம்|ಗೊಬ್ಬರ|കമ്പോസ്റ്റ്|ਖਾਦ/.test(n)) return 'compost'
+  if (/cotton|kapas|పత్తి|कपास|பருத்தி|ಹತ್ತಿ|പരുത്തി/.test(n)) return 'cotton'
+  if (/jute|pat|జనప|जूट|சணல்|ಸೆಣಬು|ചണം/.test(n)) return 'jute'
+  if (/sugarcane|cane|చెరకు|गन्ना|கரும்பு|ಕಬ್ಬು|കരിമ്പ്/.test(n)) return 'sugarcane'
+  if (/groundnut|peanut|వేరుశనగ|मूंगफली|நிலக்கடலை|ಶೇಂಗಾ|നിലക്കടല/.test(n)) return 'groundnut'
+  if (/tomato|టమాట|टमाटर|தக்காளி|ಟೊಮೇಟೊ|തക്കാളി/.test(n)) return 'tomato'
+  if (/chilli|chili|mirchi|మిరప|मिर्च|மிளகாய்|ಮೆಣಸಿನಕಾಯಿ|മുളക്/.test(n)) return 'chilli'
+  if (/okra|bhindi|lady|బెండ|भिंडी|வெண்டை|ಬೆಂಡೆ|വെണ്ട/.test(n)) return 'okra'
+  if (/spinach|palak|leafy|greens|coriander|ఆకుకూర|पालक|साग|கீரை|ಸೊಪ್ಪು|ചീര/.test(n)) return 'leafy_veg'
+  if (/onion|potato|radish|carrot|ఉల్లి|प्याज|आलू|வெங்காயம்|ಈರುಳ್ಳಿ|ഉള്ളി/.test(n)) return 'onion_root'
+  if (/ragi|millet|jowar|bajra|రాగి|జొన్న|रागी|बाजरा|கேழ்வரகு|ರಾಗಿ|റாகி/.test(n)) return 'ragi'
+  if (/maize|corn|మొక్కజొన్న|मक्का|மக்காச்சோளம்|ಮೆಕ್ಕೆಜೋಳ|ചോളം/.test(n)) return 'maize'
+  if (/pulse|dal|gram|moong|tur|arhar|పప్పు|कంది|పెసర|दाल|मूंग|பயறு|ಬೇಳೆ|പയർ/.test(n)) return 'pulses'
+  if (/sunflower|mustard|oilseed|పొద్దుతిరుగుడు|सूरजमुखी|சூரியகாந்தி|ಸೂರ್ಯಕಾಂತಿ|സൂര്യകാന്തി/.test(n)) return 'sunflower'
+  if (/banana|papaya|guava|mango|fruit|orchard|అరటి|केला|फल|வாழை|ಬಾಳೆ|വാഴ/.test(n)) return 'banana'
+  if (/turmeric|ginger|spice|పసుపు|అల్లం|हल्दी|अदरक|மஞ்சள்|ಅರಿಶಿನ|മഞ്ഞൾ/.test(n)) return 'turmeric'
+  if (/marigold|flower|border|trap|బంతి|गेंदा|செண்டுமல்லி|ಚೆಂಡು|ചെണ്ടുമല്ലി/.test(n)) return 'marigold'
+  if (/compost|manure|vermi|soil|కంపోస్ట్|खाद|உரம்|ಗೊಬ್ಬರ|കമ്പോസ്റ്റ്/.test(n)) return 'compost'
   return z.kind === 'veg' ? 'tomato' : z.kind === 'border' ? 'marigold' : z.kind === 'soil' ? 'compost' : 'paddy'
 }
 
@@ -795,7 +781,7 @@ export default function VisualGuide({ visual, language, speaking, busy, onNarrat
         const url = URL.createObjectURL(blob)
         const a = document.createElement('a')
         a.href = url
-        a.download = 'annadaatha-field-guide.webm'
+        a.download = 'fasalmitr-field-guide.webm'
         a.click()
         URL.revokeObjectURL(url)
       }

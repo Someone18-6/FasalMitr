@@ -12,7 +12,6 @@ const VISUAL_BTN: Record<LanguageCode, { plot: string; guide: string; hide: stri
   ta: { plot: 'பண்ணைத் திட்டம் பார்', guide: 'காட்சி வழிகாட்டி பார்', hide: 'காட்சியை மறை' },
   kn: { plot: 'ಹೊಲದ ಯೋಜನೆ ನೋಡಿ', guide: 'ದೃಶ್ಯ ಮಾರ್ಗದರ್ಶಿ ನೋಡಿ', hide: 'ದೃಶ್ಯ ಮರೆಮಾಡಿ' },
   ml: { plot: 'കൃഷിയിട പ്ലാൻ കാണുക', guide: 'ദൃശ്യ ഗൈഡ് കാണുക', hide: 'ദൃശ്യം മറയ്ക്കുക' },
-  pa: { plot: 'ਖੇਤ ਦਾ ਨਕਸ਼ਾ ਦੇਖੋ', guide: 'ਦ੍ਰਿਸ਼ ਗਾਈਡ ਦੇਖੋ', hide: 'ਦ੍ਰਿਸ਼ ਲੁਕਾਓ' },
 }
 
 export default function MessageBubble({

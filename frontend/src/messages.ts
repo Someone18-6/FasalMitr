@@ -1,4 +1,4 @@
-// Farmer-facing messages in all seven languages, keyed by a CODE. The backend sends English text plus a machine-readable `reason`; the UI shows these instead, so a regional farmer
+// Farmer-facing messages in all six languages, keyed by a CODE. The backend sends English text plus a machine-readable `reason`; the UI shows these instead, so a regional farmer
 // never sees an English error. Wording is a careful first draft and still NEEDS REVIEW BY NATIVE SPEAKERS (see docs/LANGUAGE_SUPPORT.md).
 import type { LanguageCode } from './lang'
 
@@ -12,16 +12,15 @@ export const WELCOME: Record<LanguageCode, string> = {
   ta: 'வணக்கம்! 🙏 உங்களுக்கு நான் எப்படி உதவலாம்? உங்கள் பயிர் தொடர்பான பிரச்சனைகள் அல்லது சந்தேகங்களை என்னிடம் பகிருங்கள்.',
   kn: 'ನಮಸ್ಕಾರ! 🙏 ನಾನು ನಿಮಗೆ ಹೇಗೆ ಸಹಾಯ ಮಾಡಲಿ? ನಿಮ್ಮ ಬೆಳೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಮಸ್ಯೆಗಳು ಅಥವಾ ಸಂದೇಹಗಳನ್ನು ನನ್ನೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ.',
   ml: 'നമസ്കാരം! 🙏 ഞാൻ നിങ്ങളെ എങ്ങനെ സഹായിക്കട്ടെ? നിങ്ങളുടെ വിളയുമായി ബന്ധപ്പെട്ട പ്രശ്നങ്ങളോ സംശയങ്ങളോ എന്നോട് പങ്കുവെക്കൂ.',
-  pa: 'ਸਤ ਸ੍ਰੀ ਅਕਾਲ! 🙏 ਮੈਂ ਤੁਹਾਡੀ ਕੀ ਮਦਦ ਕਰ ਸਕਦਾ ਹਾਂ? ਆਪਣੀ ਫ਼ਸਲ ਨਾਲ ਜੁੜੀਆਂ ਸਮੱਸਿਆਵਾਂ ਜਾਂ ਸਵਾਲ ਮੇਰੇ ਨਾਲ ਸਾਂਝੇ ਕਰੋ।',
 }
 
 /** Signature closing, spoken and shown only after the farmer confirms the question was answered. Owner-supplied texts: do not edit. */
 export const SIGNATURE: Record<LanguageCode, string> = {
-  en: 'Annadaatha Sukheebhava 🙏', hi: 'अन्नदाता सुखीभव 🙏', te: 'అన్నదాత సుఖీభవ 🙏', ta: 'அன்னதாதா சுகீபவ 🙏', kn: 'ಅನ್ನದಾತ ಸುಖೀಭವ 🙏', ml: 'അന്നദാതാ സുഖീഭവ 🙏', pa: 'ਅੰਨਦਾਤਾ ਸੁਖੀਭਵ 🙏',
+  en: 'Annadaatha Sukheebhava 🙏', hi: 'अन्नदाता सुखीभव 🙏', te: 'అన్నదాత సుఖీభవ 🙏', ta: 'அன்னதாதா சுகீபவ 🙏', kn: 'ಅನ್ನದಾತ ಸುಖೀಭವ 🙏', ml: 'അന്നദാതാ സുഖീഭവ 🙏',
 }
 /** Yes / No answers to "did I answer your question?" (the server sends the same words as `closing_words`; this is the offline copy). */
 export const YES_NO: Record<LanguageCode, { yes: string; no: string }> = {
-  en: { yes: 'Yes', no: 'No' }, hi: { yes: 'हाँ', no: 'नहीं' }, te: { yes: 'అవును', no: 'కాదు' }, ta: { yes: 'ஆம்', no: 'இல்லை' }, kn: { yes: 'ಹೌದು', no: 'ಇಲ್ಲ' }, ml: { yes: 'അതെ', no: 'ഇല്ല' }, pa: { yes: 'ਹਾਂ', no: 'ਨਹੀਂ' },
+  en: { yes: 'Yes', no: 'No' }, hi: { yes: 'हाँ', no: 'नहीं' }, te: { yes: 'అవును', no: 'కాదు' }, ta: { yes: 'ஆம்', no: 'இல்லை' }, kn: { yes: 'ಹೌದು', no: 'ಇಲ್ಲ' }, ml: { yes: 'അതെ', no: 'ഇല്ല' },
 }
 /** Pre-generated clips shipped in /audio (made by scripts/pregen_static_audio.py). Missing files are fine: the player falls back to live synthesis. */
 export const staticClip = (kind: 'welcome' | 'closing', language: LanguageCode) => `${import.meta.env.BASE_URL ?? '/'}audio/${kind}-${language}.wav`
@@ -119,21 +118,6 @@ export const MSG: Record<LanguageCode, Record<MsgKey, string>> = {
     fallbackBadge: 'ലളിതമായ മാർഗ്ഗനിർദ്ദേശം — ഈ മറുപടിക്ക് AI സഹായി ലഭ്യമായിരുന്നില്ല.',
     hearGreeting: 'സ്വാഗതം കേൾക്കൂ',
     greetingBlocked: 'നിങ്ങളുടെ ബ്രൗസർ സ്വയം ശബ്ദം തടഞ്ഞു. “സ്വാഗതം കേൾക്കൂ” അമർത്തൂ.',
-  },
-  pa: {
-    notHeard: 'ਮੈਨੂੰ ਕੋਈ ਸ਼ਬਦ ਸੁਣਾਈ ਨਹੀਂ ਦਿੱਤੇ। ਕਿਰਪਾ ਕਰਕੇ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਜਾਂਚੋ, ਥੋੜ੍ਹਾ ਨੇੜੇ ਹੋ ਕੇ ਬੋਲੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ — ਜਾਂ ਆਪਣਾ ਸਵਾਲ ਟਾਈਪ ਕਰੋ।',
-    wrongScript: 'ਮੈਂ ਤੁਹਾਡੀ ਗੱਲ ਤੁਹਾਡੀ ਚੁਣੀ ਹੋਈ ਭਾਸ਼ਾ ਵਿੱਚ ਨਹੀਂ ਲਿਖ ਸਕਿਆ, ਇਸ ਲਈ ਉਸ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਕੀਤੀ। ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਨਹੀਂ ਬਦਲੀ ਗਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹਾ ਹੌਲੀ ਬੋਲੋ ਜਾਂ ਸਵਾਲ ਟਾਈਪ ਕਰੋ।',
-    tooLong: 'ਰਿਕਾਰਡਿੰਗ ਬਹੁਤ ਲੰਬੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਛੋਟਾ ਸਵਾਲ ਪੁੱਛੋ।',
-    busy: 'ਆਵਾਜ਼ ਸੇਵਾ ਇਸ ਵੇਲੇ ਰੁੱਝੀ ਹੋਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਥੋੜ੍ਹੀ ਦੇਰ ਬਾਅਦ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-    network: 'ਸਰਵਰ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਰਿਹਾ। ਕਿਰਪਾ ਕਰਕੇ ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-    server: 'ਸੇਵਾ ਇਸ ਵੇਲੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-    micBlocked: 'ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਬੰਦ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਬ੍ਰਾਊਜ਼ਰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-    noMic: 'ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਕੋਈ ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਨਹੀਂ ਮਿਲਿਆ।',
-    noRecorder: 'ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਰਿਕਾਰਡਿੰਗ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਸਵਾਲ ਟਾਈਪ ਕਰੋ।',
-    generic: 'ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।',
-    fallbackBadge: 'ਸਰਲ ਮਾਰਗਦਰਸ਼ਨ — ਇਸ ਜਵਾਬ ਲਈ AI ਸਹਾਇਕ ਉਪਲਬਧ ਨਹੀਂ ਸੀ।',
-    hearGreeting: 'ਸਵਾਗਤ ਸੁਣੋ',
-    greetingBlocked: 'ਤੁਹਾਡੇ ਬ੍ਰਾਊਜ਼ਰ ਨੇ ਆਪਣੇ-ਆਪ ਆਵਾਜ਼ ਰੋਕ ਦਿੱਤੀ ਹੈ। “ਸਵਾਗਤ ਸੁਣੋ” ਦਬਾਓ।',
   },
 }
 
